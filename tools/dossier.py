@@ -120,19 +120,20 @@ def subs(t, dur, words, size=46):
         x = W / 2 - f.getlength(" ".join(w[0] for w in ln)) / 2
         for w, w0, w1 in ln:
             on = ease(seg(t, w0 - 0.04, w0 + 0.1)); ww = f.getlength(w)
-            c = tuple(int(MUTE[i] + (PAPER[i] - MUTE[i]) * on) for i in range(3))
+            c = tuple(int(205 + (PAPER[i] - 205) * on) for i in range(3))
             d.text((x, y0 + li * lh), w, font=f, fill=c + (int(255 * k),), anchor="ls")
             u = ease(seg(t, w0, w1 + 0.05)) * (1 - ease(seg(t, w1 + 0.05, w1 + 0.35)))
             if u > 0: d.line([(x, y0 + li * lh + 9), (x + ww * u, y0 + li * lh + 9)], fill=BLUE + (int(230 * k),), width=3)
             x += f.getlength(w + " ")
-    return shade(im, 8, 0.7)
+    band = layer(); ImageDraw.Draw(band).rectangle([0, y0 - size * 1.3, W, H], fill=(0, 0, 0, int(95 * k)))
+    band = band.filter(ImageFilter.GaussianBlur(30)); band.alpha_composite(shade(im, 8, 0.8)); return band
 
 
 def iname(t, dur, nm, role, where=""):
     """Lower third as a file entry: 'SUBJECT' line typed in mono, the name revealed from under a redaction bar."""
     L = min(dur, 5.0); k = ease(seg(t, 0.0, 0.45)) * (1 - inout(seg(t, L - 0.45, L)))
     if k <= 0: return layer()
-    x, y = 150, H - 240; im = layer(); d = ImageDraw.Draw(im)
+    x, y = 150, 250; im = layer(); d = ImageDraw.Draw(im)
     lab, cur = typed("SUBJECT /", ease(seg(t, 0.0, 0.35)))
     tdraw(d, x, y - 78, lab, F("m", 20), BLUE + (255,), 4)
     fN = F(SER, 74); nw = fN.getlength(nm)
@@ -142,7 +143,7 @@ def iname(t, dur, nm, role, where=""):
     if role:
         r, _ = typed(role.upper(), seg(t, 0.6, 1.3)); tdraw(d, x, yy, r, F("m", 22), PAPER + (235,), 2); yy += 32
     if where: tdraw(d, x, yy, "SOURCE / " + where.upper(), F("r", 16), MUTE + (int(230 * ease(seg(t, 1.0, 1.5))),), 3)
-    out = scrim(0.55 * k, "bottom"); out.alpha_composite(fade(shade(im), k)); return out
+    out = layer(); out.alpha_composite(fade(shade(im, 14, 0.8), k)); return out
 
 
 def name(t, dur, nm, sub, side="l"): return iname(t, dur, nm, sub, "")

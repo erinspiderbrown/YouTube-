@@ -182,7 +182,7 @@ def edl(a, S, O, number, title, name, quote, date, chapter, PART):
     O(PART[1] + 49.0, 3.6, ("wipe", ["They called them", "vitamins."], "10,000 – 15,000 athletes"))
     # 2
     O(PART[2] + 22.0, 3.6, ("quote", "Diplomats in tracksuits.", "The SED leadership, on its athletes"))
-    O(PART[2] + 36.0, 3.2, ("number", "1973", "every child screened", "ESA talent system"))
+    O(PART[2] + 36.0, 3.2, ("date", "1973", "Every child in the country screened"))
     # 3
     O(PART[3] + 3.0, 3.8, ("title", "VEB Jenapharm · Jena", "Oral-Turinabol"))
     O(PART[3] + 22.0, 3.6, ("wipe", ["\"Unterstützende Mittel\"", "supporting means."], "Secret report, 1973"))
