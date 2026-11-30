@@ -9,3 +9,4 @@ output/
 __pycache__/
 projects/banned-substances/*.mp4
 tools/sb_spk/
+projects/east-germany/preview/*.mp4
