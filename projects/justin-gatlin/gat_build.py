@@ -205,8 +205,9 @@ def timeline():
                 if y["punch"] is None: y.pop("punch")
             split.append(y)
     seq = split
+    seq = [x for x in seq if x["T"] < end - 0.3]   # nothing after the closing soundbite
     for i, x in enumerate(seq):
-        t1 = seq[i + 1]["T"] if i + 1 < len(seq) else end
+        t1 = min(seq[i + 1]["T"] if i + 1 < len(seq) else end, end)
         if t1 - x["T"] < 0.3: continue
         out.append((x, t1))
     if out: out[-1] = (dict(out[-1][0], fadeout=2.6), out[-1][1])
