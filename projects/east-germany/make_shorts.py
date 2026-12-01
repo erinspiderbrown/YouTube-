@@ -12,7 +12,7 @@ SHORTS = [
     (3, [(282.2, 380.3)], "EAST GERMANY · 1974", "The top-secret plan to dope a whole country"),
     (4, [(380.6, 481.2)], "EAST GERMANY · THE LAB", "How they never failed a drug test"),
     (5, [(554.7, 668.0)], "EAST GERMANY · THE MEDALS", "17 million people beat America"),
-    (6, [(669.0, 720.45), (769.4, 823.85)], "RICA REINISCH · AGE 15", "3 Olympic golds at 15. Then this."),
+    (6, [(669.0, 720.45), (769.4, 823.85)], "RICA REINISCH · AGE 15", "Three Olympic golds at 15. Then this."),
     (7, [(1021.9, 1135.6)], "HEIDI KRIEGER · SHOT PUT", "“They killed Heidi”"),
     (8, [(1163.2, 1275.7)], "INES GEIPEL · SPRINTER", "The sprinter the Stasi wanted “on ice”"),
 ]
