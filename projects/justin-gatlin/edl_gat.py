@@ -25,7 +25,7 @@ G = ("Justin Gatlin", "2017 world 100m champion", "")
 BOLT = ("Usain Bolt", "8-time Olympic champion", "")
 
 # cold open: the London final from the stands, natural sound (silence on 'set', the gun, the roar)
-PRE_SB = ("london_goodall", 92.0, 126.0, "London 2017 · fan video, Jon Goodall", dict(raw=1))
+PRE_SB = ("london_goodall", 92.0, 126.0, "London 2017 · fan video, Jon Goodall", dict(raw=1, crop="crop=1280:720:180:250"))   # 1.5x in on the straight
 
 SB_LIST = [  # ((insert before phrase, part), src, a, b, credit[, opts])
     (("justin gatlin was born", 2), "presser17", 776.20, 787.92, "Justin Gatlin · London 2017 press conference",
@@ -34,37 +34,37 @@ SB_LIST = [  # ((insert before phrase, part), src, a, b, credit[, opts])
      dict(subs=1, name=("Justin Gatlin", "on strike one", "Mr Jay Hill Network, 2023"))),
     (("now remember what they told him", 6), "rsg_ep1", 200.22, 240.83, "Justin Gatlin · Ready Set Go",
      dict(subs=1, name=("Justin Gatlin", "on the 2006 case", "Ready Set Go"))),
-    (("now remember what they told him", 6), "rsg_ep1", 684.48, 707.60, "Justin Gatlin · Ready Set Go", dict(subs=1, tr="none")),
-    (("most people figured he was done", 7), "bbc15", 493.43, 516.33, "Michael Johnson · BBC, 2015",
-     dict(raw=1, vsrc="ph_g40", vss=0.0, quote="It was for an ADHD drug that he had been taking for 10 years... a minor infraction.", who="Michael Johnson, BBC, 2015")),
-    (("and that's what get me", 10), "bbc15", 186.11, 198.05, "Steve Cram · BBC, 2015",
-     dict(raw=1, vsrc="ph_g06", vss=0.0, quote="The one thing he probably can never be is a hero.", who="Steve Cram, BBC, 2015")),
+    (("now remember what they told him", 6), "rsg_ep1", 684.48, 707.60, "Justin Gatlin · Ready Set Go", dict(subs=1)),
+    (("most people figured he was done", 7), "bbc15", 493.3, 517.6, "Michael Johnson · BBC, 2015",
+     dict(vsrc="ph_g40", vss=0.0, quote="It was for an ADHD drug that he had been taking for 10 years... a minor infraction. Probably wasn't trying to get away with anything.", who="Michael Johnson, BBC, 2015")),
+    (("and that's what get me", 10), "bbc15", 185.3, 199.2, "Steve Cram · BBC, 2015",
+     dict(vsrc="ph_g06", vss=0.0, quote="The one thing he probably can never be is a hero.", who="Steve Cram, BBC, 2015")),
     (("so that brings us back to london", 11), "itv", 49.40, 74.95, "Justin Gatlin · ITV News",
      dict(subs=1, name=("Justin Gatlin", "two weeks after London", "ITV News, Zurich"))),
-    (("now listen to what bolt said", 12), "london_goodall", 140.0, 156.0, "London 2017 · fan video, Jon Goodall", dict(raw=1)),
     (("now listen to what bolt said", 12), "rsg_bolt_2017", 205.15, 227.43, "Justin Gatlin · Ready Set Go, with Usain Bolt",
      dict(subs=1, name=("Justin Gatlin", "on the bow", "Ready Set Go, 2025"))),
-    (("now listen to what bolt said", 12), "presser17", 622.04, 646.52, "Usain Bolt · London 2017 press conference",
-     dict(subs=1, tr="none", name=BOLT)),
+    (("now listen to what bolt said", 12), "presser17", 622.04, 658.5, "Usain Bolt · London 2017 press conference",
+     dict(subs=1, name=BOLT)),
     (("and it ain't stop there", 13), "voice_mixed", 87.06, 105.38, "Justin Gatlin · The Voice, London 2017",
      dict(subs=1, name=("Justin Gatlin", "on what Bolt told him", "The Voice, London 2017"))),
-    (("and it ain't stop there", 13), "presser17", 1239.52, 1263.14, "Justin Gatlin · London 2017 press conference", dict(subs=1)),
-    (("now gatlin got a podcast", 14), "itv", 92.48, 112.18, "Justin Gatlin · ITV News",
-     dict(subs=1, name=("Justin Gatlin", "his first public apology", "ITV News, Aug 2017"))),
-    (("so here go my take", 15), "rsg_bolt_ended", 45.64, 58.54, "Usain Bolt · Ready Set Go", dict(subs=1, name=BOLT)),
-    (("so here go my take", 15), "rsg_bolt_ended", 101.32, 122.44, "Justin Gatlin · Ready Set Go", dict(subs=1, tr="none")),
-    (("if usain bolt can let it go", 15), "presser17", 804.90, 825.58, "Justin Gatlin · London 2017 press conference", dict(subs=1)),
+    (("and it ain't stop there", 13), "presser17", 1239.52, 1275.3, "Justin Gatlin · London 2017 press conference", dict(subs=1)),
+    (("now gatlin got a podcast", 14), "itv", 92.33, 111.8, "Justin Gatlin · ITV News",
+     dict(raw=1, subs=1, name=("Justin Gatlin", "his first public apology", "ITV News, Aug 2017"))),
+    (("so here go my take", 15), "rsg_bolt_ended", 45.49, 60.42, "Usain Bolt · Ready Set Go", dict(raw=1, subs=1, name=BOLT)),
+    (("so here go my take", 15), "rsg_bolt_ended", 101.17, 126.98, "Justin Gatlin · Ready Set Go", dict(raw=1, subs=1)),
+    (("END", 15), "presser17", 804.90, 825.58, "Justin Gatlin · London 2017 press conference", dict(subs=1)),
 ]
 
 POOL = {
-    1: [("london_danp", 4.0, dict(amb=1)), ("london_goodall", 20.0, dict(amb=1)), ("london_danp", 30.0, dict(amb=1)),
-        ("london_goodall", 160.0, dict(amb=1)), ("fannery_bolt", 2.0, dict(amb=1)), ("london_goodall", 60.0, dict(amb=1)),
-        ("london_danp", 55.0, dict(amb=1)), ("london_goodall", 200.0, dict(amb=1)), ("fannery_react", 1.0, dict(amb=1)),
-        ("london_goodall", 236.0, dict(amb=1)), ("presser17", 690.0, {}), ("presser17", 1262.0, dict(bw=1))],
-    2: [("wsre16", 2058.0, {}), ("wsre16", 2253.0, {}), ("wsre17", 2058.0, {}), ("wsre16", 2449.0, {}), ("wear26", 220.0, {}),
-        ("wsre17", 2351.0, {}), ("wsre16", 3037.0, {}), ("wear26", 300.0, {}), ("wsre17", 2428.0, {})],
+    1: [("london_danp", 4.0, {}), ("london_goodall", 20.0, {}), ("london_danp", 30.0, {}),
+        ("london_goodall", 160.0, {}), ("fannery_bolt", 2.0, {}), ("london_goodall", 60.0, {}),
+        ("london_danp", 55.0, {}), ("london_goodall", 200.0, {}), ("fannery_react", 1.0, {}),
+        ("london_goodall", 236.0, {}), ("presser17", 690.0, {}), ("presser17", 1262.0, dict(bw=1))],
+    2: [("wsre16", 2018.0, {}), ("wsre16", 2025.0, {}), ("wsre16", 2003.0, {}), ("wsre16", 2097.0, {}), ("wsre16", 2295.0, {}),
+        ("wsre16", 2150.0, {}), ("wsre16", 2175.0, {}), ("wsre16", 2243.0, {}), ("wsre16", 2443.0, {}), ("wsre16", 2418.0, {}),
+        ("wsre16", 2463.0, {}), ("wsre16", 3019.0, {}), ("wsre16", 2265.0, {})],
     3: [("jayhill", 60.0, {}), ("hardtalk05", 40.0, {}), ("jayhill", 300.0, dict(bw=1)), ("hardtalk05", 320.0, {}),
-        ("wsre16", 2050.0, {}), ("jayhill", 520.0, {})],
+        ("wsre16", 2296.0, {}), ("jayhill", 520.0, {})],
     4: [("hardtalk05", 100.0, {}), ("ph_g40", 0.0, {}), ("hardtalk05", 520.0, {}), ("ph_g30", 0.0, {}), ("hardtalk05", 700.0, {}),
         ("ph_g38", 0.0, {}), ("hardtalk05", 900.0, {})],
     5: [("rsg_ep1", 60.0, {}), ("hardtalk05", 1000.0, dict(bw=1)), ("rsg_ep1", 140.0, {}), ("jayhill", 180.0, dict(bw=1)),
@@ -78,17 +78,17 @@ POOL = {
     9: [("rsg_bolt_2015", 120.0, {}), ("ph_g07", 0.0, {}), ("rsg_bolt_2015", 400.0, {}), ("ph_g06", 0.0, {}), ("rsg_bolt_2015", 450.0, {})],
     10: [("ph_g19", 0.0, {}), ("ph_g20", 0.0, {}), ("ph_g21", 0.0, {}), ("ph_g22", 0.0, {}), ("ph_g23", 0.0, {}), ("itv", 30.0, {}),
          ("ph_g11", 0.0, dict(bw=1)), ("itv", 120.0, {})],
-    11: [("london_goodall", 60.0, dict(amb=1)), ("london_danp", 70.0, dict(amb=1)), ("london_goodall", 100.0, dict(amb=1)),
-         ("london_danp", 88.0, dict(amb=1, slow=0.6)), ("london_goodall", 128.0, dict(amb=1, slow=0.6)), ("london_goodall", 170.0, dict(amb=1)),
-         ("london_goodall", 205.0, dict(amb=1)), ("trackalerts_bet", 7.5, {})],
-    12: [("presser17", 600.0, {}), ("trackalerts_bet", 14.0, {}), ("london_goodall", 250.0, dict(amb=1)), ("presser17", 700.0, {}),
-         ("voice_mixed", 20.0, {}), ("london_goodall", 300.0, dict(amb=1)), ("presser17", 1100.0, {}), ("wsre17", 2449.0, {})],
+    11: [("london_goodall", 60.0, {}), ("london_danp", 70.0, {}), ("london_goodall", 100.0, {}),
+         ("london_danp", 88.0, dict(slow=0.6)), ("london_goodall", 128.0, dict(slow=0.6)), ("london_goodall", 170.0, {}),
+         ("london_goodall", 205.0, {}), ("trackalerts_bet", 7.5, {})],
+    12: [("presser17", 600.0, {}), ("trackalerts_bet", 14.0, {}), ("london_goodall", 250.0, {}), ("presser17", 700.0, {}),
+         ("voice_mixed", 20.0, {}), ("london_goodall", 300.0, {}), ("presser17", 1100.0, {}), ("wsre17", 2449.0, {})],
     13: [("ztv_haters", 100.0, dict(bw=1)), ("presser17", 1290.0, dict(bw=1)), ("ph_g17", 0.0, {}), ("ph_g18", 0.0, {}),
          ("wear26", 400.0, {}), ("foundation", 10.0, {})],
     14: [("rsg_bolt_ended", 10.0, {}), ("rsg_bolt_2017", 60.0, {}), ("rsg_bolt_ended", 140.0, {})],
-    15: [("london_goodall", 330.0, dict(amb=1)), ("foundation", 20.0, {}), ("wsre17", 2440.0, {}), ("london_danp", 95.0, dict(amb=1, slow=0.6)),
-         ("foundation", 40.0, {}), ("rsg_bolt_2017", 120.0, {}), ("london_goodall", 380.0, dict(amb=1)), ("wsre16", 3037.0, {}),
-         ("foundation", 55.0, {}), ("london_goodall", 400.0, dict(amb=1, bw=1))],
+    15: [("london_goodall", 330.0, {}), ("foundation", 20.0, {}), ("wsre16", 2443.0, {}), ("london_danp", 95.0, dict(slow=0.6)),
+         ("foundation", 40.0, {}), ("rsg_bolt_2017", 120.0, {}), ("london_goodall", 380.0, {}), ("wsre16", 2152.0, {}),
+         ("foundation", 55.0, {}), ("london_goodall", 400.0, dict(bw=1))],
 }
 
 
@@ -160,6 +160,18 @@ def edl(a, S, O, number, title, name, quote, date, chapter, PART):
     O(a("ready set go", PART[14]) - 0.2, 3.2, ("title", "Ready Set Go · with Rodney Green", "The podcast"))
     # 15
     O(a("he wore a wire", PART[15]) - 0.2, 3.0, ("wipe", ["He served", "every day."], ""))
+    # added 1 Dec 2026 (user: graphics can be better): more story beats on screen
+    O(a("booed him on the track", PART[1] + 20) - 0.2, 3.6, ("wipe", ["Booed on the track.", "Booed on the podium."], "London · August 5, 2017"))
+    O(a("brooklyn", PART[2]) + 1.6, 3.2, ("title", "Born in Brooklyn · 1982", "Raised in Pensacola"))
+    O(a("attention deficit", PART[2]) - 0.3, 3.4, ("stamp", "Age 9", "Diagnosed: attention deficit disorder"))
+    O(a("hurdler", PART[2] + 10) - 0.4, 3.0, ("title", "Woodham High School · Pensacola", "A hurdler first"))
+    O(a("trevor graham in north", PART[4]) - 0.2, 3.2, ("title", "New coach · North Carolina", "Trevor Graham"))
+    O(a("federal court", PART[6] + 30) - 0.3, 3.4, ("title", "U.S. federal court · 2008", "Suing to run in Beijing"))
+    O(a("world record too", PART[6] + 40) - 1.8, 3.0, ("stamp", "9.77 · Doha 2006", "World record: erased"))
+    O(a("two whole years", PART[8]) - 0.3, 3.4, ("wipe", ["Almost 2 years.", "Unbeaten."], "2013 – 2015"))
+    O(a("dennis mitchell", PART[13]) - 0.2, 3.2, ("title", "His coach · served a ban in the '90s", "Dennis Mitchell"))
+    O(a("40th birthday", PART[13] + 20) - 1.4, 3.4, ("title", "February 10, 2022 · his 40th birthday", "Retired"))
+    O(a("ended my career", PART[14]) - 1.6, 3.6, ("quote", "You literally could have ended my career.", "Justin Gatlin to Usain Bolt, 2025"))
     # ambience: the stadium under London, natural sound rides on the fan clips (amb=1)
-    AMB(PART[1], PART[2], "amb_stadium", 0.10)
-    AMB(PART[11], PART[12], "amb_stadium", 0.10)
+    AMB(PART[1], PART[2], "amb_stadium", 0.05)
+    AMB(PART[11], PART[12], "amb_stadium", 0.05)

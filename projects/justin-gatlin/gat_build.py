@@ -91,6 +91,7 @@ def snap(src, a, b):
     SNAPLOG.append((src, a, b, round(a2, 2), round(b2, 2), " ".join(w["w"].strip() for w in ws[i0:i1 + 1])))
     return round(max(0, a2), 2), round(max(b2, a2 + 1), 2)
 
+BEAT = 0.4   # a breath of silence after every soundbite fades out, before the voiceover comes back (user, 1 Dec 2026)
 PAD = 0.05   # snap() already leaves the speaker's own pause at both ends; fades handle the edges
 from edl_gat import PRE_SB, SB_LIST, TAGS as _T, edl
 try: from edl_gat import SPLIT_AT
@@ -117,20 +118,20 @@ def _sb():
     for ph, src, a, b, cr, *opt in SB_LIST:
         o = dict(opt[0]) if opt else {}
         if not o.pop("raw", 0): a, b = snap(src, a, b)   # raw: times checked by ear/medium.en, keep as given
-        t = SPLIT_AT[ph[0]] if ph[0] in SPLIT_AT else gap_point(A(ph[0], PART[ph[1]] - 0.5, win=1e9))
+        t = VO_END + 0.25 if ph[0] == "END" else SPLIT_AT[ph[0]] if ph[0] in SPLIT_AT else gap_point(A(ph[0], PART[ph[1]] - 0.5, win=1e9))
         SOUNDBITES.append(dict(t=round(t, 3), src=src, ss=a, dur=round(b - a, 3), tag=cr, **o))
     SOUNDBITES.sort(key=lambda s: s["t"]); _CUR[0] = keep
 PRE = (PRE_SB[2] - PRE_SB[1]) + 2 * PAD + 0.6
 def FT(t):
     sh = PRE
     for s in SOUNDBITES:
-        if s["t"] <= t + 1e-6: sh += s["dur"] + 2 * PAD
+        if s["t"] <= t + 1e-6: sh += s["dur"] + 2 * PAD + BEAT
     return t + sh
 def SB_START(s):
     sh = PRE
     for o in SOUNDBITES:
         if o is s: break
-        sh += o["dur"] + 2 * PAD
+        sh += o["dur"] + 2 * PAD + BEAT
     return s["t"] + sh
 
 def run(cmd, **kw):
@@ -162,6 +163,7 @@ def timeline():
         for s in SOUNDBITES:
             if 0 < s["t"] - v["t"] < 0.8: v["t"] = s["t"] + 0.001
     for s in SOUNDBITES:   # after each soundbite the previous shot continues where it left off
+        if s["t"] >= VO_END - 0.3: continue   # the closing soundbite ends the video
         if any(abs(v["t"] - s["t"]) < 0.3 or (s["t"] < v["t"] < s["t"] + 0.6) for v in vo_shots): continue
         prev = max((v for v in vo_shots if v["t"] < s["t"]), key=lambda v: v["t"])
         cont = dict(prev); cont["t"] = s["t"] + 0.001; cont.pop("flash", None); cont.pop("punch", None)
@@ -183,6 +185,8 @@ def timeline():
         keep.append(x)
     seq = keep
     end = FT(VO_END) + 4.0; out = []
+    last = SOUNDBITES[-1] if SOUNDBITES else None
+    if last and last["t"] >= VO_END - 0.3: end = SB_START(last) + last["dur"] + 2 * PAD + 3.0   # hold, then fade to black
     if os.environ.get("TEST"):   # style test: stop at the start of part TEST (+2 s)
         end = FT(PART[int(os.environ["TEST"])]) + 2.0; seq = [x for x in seq if x["T"] < end - 0.3]
     # keep cuts every 2-5 s: split any non-soundbite shot longer than 6 s into parts, jumping ahead in the same clip
@@ -205,6 +209,7 @@ def timeline():
         t1 = seq[i + 1]["T"] if i + 1 < len(seq) else end
         if t1 - x["T"] < 0.3: continue
         out.append((x, t1))
+    if out: out[-1] = (dict(out[-1][0], fadeout=2.6), out[-1][1])
     ov = []
     for a0, a1, spec in OVER:
         f0, f1 = FT(a0), FT(a1)
@@ -288,7 +293,7 @@ def render_shot(i, sh, T1, OV):
         base = (f"[0:v]setpts=PTS-STARTPTS,{DL}{FILL},setsar=1,"
                 f"eq=contrast=1.04:saturation=1.05,tpad=stop_mode=clone:stop_duration=30")
     else:
-        p = sh.get("punch"); z = f"(1+0.035*t/{dur:.3f}"
+        p = sh.get("punch"); z = f"(1+{0.10 if src.startswith('ph_') else 0.035}*t/{dur:.3f}"
         if p is not None: z += f"+0.06*min(1,max(0,(t-{p:.3f})/0.6))"
         z += ")"
         sp = (f"setpts='if(lt(T,{rp[0]:.3f}),PTS-STARTPTS,({rp[0]:.3f}+(T-{rp[0]:.3f})/{rp[1]:.3f})/TB)'" if rp else f"setpts={1 / slow:.4f}*(PTS-STARTPTS)")
@@ -318,16 +323,19 @@ def render_shot(i, sh, T1, OV):
     if vsb and sh.get("quote"):
         mov = ov_mov(("quote", sh["quote"], sh.get("who", "")), dur); k += 1; ins += ["-i", mov]
         vf.append(f"[{k}:v]setpts=PTS-STARTPTS,format=rgba[o{k}];[b{k - 1}][o{k}]overlay=0:0:eof_action=pass[b{k}]")
+    if sh.get("fadeout"): vf.append(f"[b{k}]fade=t=out:st={max(0, dur - sh['fadeout']):.3f}:d={sh['fadeout']:.3f}[b{k}f]"); k = f"{k}f"
     vf.append(f"[b{k}]format=yuv420p[v]")
     ins += ["-f", "lavfi", "-t", f"{dur:.3f}", "-i", "anullsrc=r=48000:cl=stereo"]; amap = f"{k + 1}:a"
     if vsb:
         ins += ["-ss", f"{max(0, ass):.3f}", "-t", f"{dur + 0.2:.3f}", "-i", f"{REAL}/{asrc}.mp4"]
-        vf.append(f"[{k + 2}:a]aresample=48000,loudnorm=I=-17:TP=-2:LRA=11,afade=t=in:d=0.15,afade=t=out:st={max(0, dur - 0.45):.3f}:d=0.45,apad=whole_dur={dur:.3f}[a]"); amap = "[a]"
+        ae = min(dur, sh["_sbend"] - ass + PAD) if sh.get("_sbend") else dur
+        vf.append(f"[{k + 2}:a]aresample=48000,atrim=0:{ae:.3f},loudnorm=I=-17:TP=-2:LRA=11,afade=t=in:d=0.15,afade=t=out:st={max(0, ae - 0.45):.3f}:d=0.45,apad=whole_dur={dur:.3f}[a]"); amap = "[a]"
     vol = 1.0 if sb else (0.16 if sh.get("amb") else 0.0)
     if vol > 0:
         hp = ",loudnorm=I=-17:TP=-2:LRA=11" if sb else ",highpass=f=120"
         at = "" if slow == 1 else f",atempo={max(0.5, slow):.3f}"
-        fd = f",afade=t=in:d=0.15,afade=t=out:st={max(0, dur - 0.45):.3f}:d=0.45" if sb else ""
+        ae = min(dur, sh["_sbend"] - sh["ss"] + PAD) if (sb and sh.get("_sbend")) else dur
+        fd = f",atrim=0:{ae:.3f},afade=t=in:d=0.15,afade=t=out:st={max(0, ae - 0.45):.3f}:d=0.45" if sb else ""
         vf.append(f"[0:a]aresample=48000{at},volume={vol}{hp}{fd},apad=whole_dur={dur:.3f}[a]"); amap = "[a]"
     cmd = ["ffmpeg", "-v", "error", "-y"] + ins + ["-filter_complex", ";".join(vf), "-map", "[v]", "-map", amap,
            "-t", f"{dur:.3f}", "-r", "24", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-c:a", "aac", "-ar", "48000", "-ac", "2", out]
@@ -365,19 +373,22 @@ def stage_concat():
     run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", f"{R}/picture.mp4"])
     print("concat", run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f"{R}/picture.mp4"]).stdout.strip(), "END", round(end, 2))
 
+ROT = ["zoom", "push", "luma", "whip", "bloom", "vpush", "rgb", "blur"]
 def trans_cuts():
     shots, ov, end = TL(); cuts = []
     for i, (sh, t1) in enumerate(shots):
         if i == 0: continue
         k = sh.get("tr", "blur" if sh.get("sb") else ("dip" if shots[i - 1][0].get("sb") else None))   # smooth in AND out of every interview
-        if k == "none": k = None
+        if k == "none": k = "blur"
+        if sh.get("sb") and shots[i - 1][0].get("sb"): k = "dip"   # interview to interview: dip through black, never a hard cut
+        if not k and not sh.get("sb") and i % 3 == 0: k = ROT[(i // 3) % len(ROT)]   # B-roll: a varied cut every ~3rd shot
         if k: cuts.append((sh["T"], k))
-    for o0, o1, spec in ov:
-        if spec[0] == "chapter": cuts.append((o0, "leak"))
+    for n, (o0, o1, spec) in enumerate(o for o in ov if o[2][0] == "chapter"): cuts.append((o0, ("leak", "bloom", "luma")[n % 3]))
     cuts = sorted({round(c, 2): (c, k) for c, k in cuts}.values())
     clean = []
     for c, k in cuts:
         if clean and c - clean[-1][0] < 1.2: continue
+        if clean and k == clean[-1][1] and k not in ("blur", "dip"): k = ROT[(ROT.index(k) + 1) % len(ROT)] if k in ROT else "zoom"   # never the same twice in a row
         clean.append((c, k))
     return clean
 
@@ -391,7 +402,7 @@ def vo_track(end):
     x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", VO, "-ac", "2", "-ar", "48000", "-f", "f32le", "-"], capture_output=True).stdout, np.float32).reshape(-1, 2)
     SR = 48000; parts = [np.zeros((int(PRE * SR), 2), np.float32)]; last = 0
     for s in SOUNDBITES:
-        cut = int(s["t"] * SR); parts.append(x[last:cut]); parts.append(np.zeros((int((s["dur"] + 2 * PAD) * SR), 2), np.float32)); last = cut
+        cut = int(s["t"] * SR); parts.append(x[last:cut]); parts.append(np.zeros((int((s["dur"] + 2 * PAD + BEAT) * SR), 2), np.float32)); last = cut
     parts.append(x[last:]); y = np.concatenate(parts)
     if os.environ.get("TEST"): y = y[:int(end * SR)].copy(); y[-int(1.5 * SR):] *= np.linspace(1, 0, int(1.5 * SR))[:, None]
     y = np.concatenate([y, np.zeros((max(0, int(end * SR) - len(y)), 2), np.float32)])[:int(end * SR)]
