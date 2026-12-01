@@ -323,8 +323,8 @@ def render_shot(i, sh, T1, OV):
     if vsb and sh.get("quote"):
         mov = ov_mov(("quote", sh["quote"], sh.get("who", "")), dur); k += 1; ins += ["-i", mov]
         vf.append(f"[{k}:v]setpts=PTS-STARTPTS,format=rgba[o{k}];[b{k - 1}][o{k}]overlay=0:0:eof_action=pass[b{k}]")
-    if sh.get("fadeout"): vf.append(f"[b{k}]fade=t=out:st={max(0, dur - sh['fadeout']):.3f}:d={sh['fadeout']:.3f}[b{k}f]"); k = f"{k}f"
-    vf.append(f"[b{k}]format=yuv420p[v]")
+    if sh.get("fadeout"): vf.append(f"[b{k}]fade=t=out:st={max(0, dur - sh['fadeout']):.3f}:d={sh['fadeout']:.3f},format=yuv420p[v]")
+    else: vf.append(f"[b{k}]format=yuv420p[v]")
     ins += ["-f", "lavfi", "-t", f"{dur:.3f}", "-i", "anullsrc=r=48000:cl=stereo"]; amap = f"{k + 1}:a"
     if vsb:
         ins += ["-ss", f"{max(0, ass):.3f}", "-t", f"{dur + 0.2:.3f}", "-i", f"{REAL}/{asrc}.mp4"]
