@@ -8,4 +8,4 @@
 - YouTube: https://www.youtube.com/watch?v=AADkTpetLcA (vidIQ post 440a545b, upload 436f4c91). Private + publishAt 2026-12-02T13:00:00Z, category 17, 14 tags, user thumbnail.
 - Captions: pending (Composio YouTube quota exceeded 1 Dec 05:15 UTC; reminder set for 08:10 UTC).
 - Facebook (E.Diamondz): video 4427682264209152, scheduled 2026-12-02T13:00Z, thumbnail set.
-- TikTok: vertical render GDR_tiktok.mp4 + thumbs/tiktok_cover.jpg (first 1.2 s).
+- TikTok (Erin Spider Brown): vidIQ post 181dfe27 (media 502b5497, vertical GDR_tiktok.mp4 with thumbs/tiktok_cover.jpg on the first 1.2 s), scheduled 2026-12-02T13:00Z, public, comments on, music confirmed; caption starts #5MinutePlus.
