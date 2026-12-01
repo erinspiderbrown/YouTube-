@@ -5,7 +5,7 @@
 - No video of Kevin or his family exists online; photos: Penn State Athletics headshot, Eric Dare (StateCollege.com 2017).
 - Title: He Died At A Track Meet... In Front Of His Parents (user pick, vidIQ 98). Thumbnail: thumbnail_user_dead_at_19.jpg (user, "dead at 19", colorized Penn State headshot).
 - Description: description.txt (chapters filled). Tags: Kevin Dare, Penn State, pole vault, pole vault death, pole vault safety, Big Ten, track and field tragedy, Ed Dare, box collar, pole vault helmet
-- Scheduled Wednesday 2 Dec 2026 6:00 AM MT (13:00 UTC) (moved from Sun 29 Nov on 28 Nov so Gout Gout could go first; YouTube, TikTok and Facebook all moved):
+- Scheduled Thursday 3 Dec 2026 6:00 AM MT (13:00 UTC). Moved on 1 Dec so the East Germany video could take 2 Dec (earlier moved from Sun 29 Nov for Gout Gout). YouTube publishAt 2026-12-03T13:00Z, Facebook 1191133003923621 scheduled 2026-12-03T13:00Z, TikTok post 1c70430b rescheduled 2026-12-03T13:00Z:
   - YouTube: https://www.youtube.com/watch?v=mW50vmjxdIE (vidIQ post ebf11b6f; v2 render with clean NPR cuts; private + publishAt, category 17, tags, user thumbnail). Captions uploaded 27 Nov (id AUieDaYfYrU4CDyiFDM_Kxv5YUCxZrWIXRHuEK7AA5oYMop9Fiyeu3Hk). publishAt moved to 2026-12-02T13:00:00Z on 28 Nov, category 17, 12 tags, thumbnail.
   - Old first upload nQW7eP45Y5s (tiny NPR narrator leaks): renamed "[old copy - do not publish]", set private; no longer on the channel (27 Nov 08:22 UTC check: the YouTube API returns nothing for it).
   - Facebook (E.Diamondz): video 1191133003923621 (v2), scheduled_publish_time 1796216400 (2 Dec), thumbnail set. (v1 2535423406982299 deleted.)

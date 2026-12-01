@@ -1,0 +1,11 @@
+# East Germany: upload package (1 Dec 2026)
+- Video: scratchpad/output/GDR_2026.mp4 (32:19, -16.8 LUFS). Preview: preview/GDR_2026_web.mp4 (not in git).
+- Title: What Happened to East Germany's Steroid Athletes? (user pick, shortened #1, modelled on Into the Shadows qZ5T3U6eHbo)
+- Thumbnail: thumbs/final_user_thumb.jpg (user's own; Krieger 1986 pose, "the cost of doping")
+- Description: description.txt (chapters from gdr_build FT(), sourced facts, clip links). Captions: captions.srt (script text, standard spelling, timed to the final cut via FT()).
+- Tags: East Germany doping, East German athletes, State Plan 14.25, Oral-Turinabol, Heidi Krieger, Andreas Krieger, Marita Koch, Kornelia Ender, Ines Geipel, Stasi, steroids, track and field, doping scandal, GDR
+## Scheduled: Wednesday Dec 2, 2026, 6:00 AM MT (13:00 UTC), in Kevin Dare's slot (Dare moved to Thu Dec 3, same time)
+- YouTube: https://www.youtube.com/watch?v=AADkTpetLcA (vidIQ post 440a545b, upload 436f4c91). Private + publishAt 2026-12-02T13:00:00Z, category 17, 14 tags, user thumbnail.
+- Captions: pending (Composio YouTube quota exceeded 1 Dec 05:15 UTC; reminder set for 08:10 UTC).
+- Facebook (E.Diamondz): video 4427682264209152, scheduled 2026-12-02T13:00Z, thumbnail set.
+- TikTok: vertical render GDR_tiktok.mp4 + thumbs/tiktok_cover.jpg (first 1.2 s).
