@@ -19,6 +19,7 @@ def background():
     court = Image.open(f"{src}/k/court.jpg").convert("L").crop((0, 40, 560, 360))  # drop AP bug at top-right
     court = court.resize((1400, 800), Image.LANCZOS).filter(ImageFilter.GaussianBlur(5))
     c = np.zeros((H, W), np.float32); c[280:1080, 520:1920] = np.asarray(court, np.float32)
+    c = np.asarray(Image.fromarray(c.astype(np.uint8)).filter(ImageFilter.GaussianBlur(1)), np.float32) * np.clip((np.arange(W)[None, :] - 520) / 300, 0, 1) * np.clip((np.arange(H)[:, None] - 280) / 250, 0, 1)
     base += (c * 0.16)[..., None]
     n = Image.fromarray((rng.normal(128, 40, (H // 8, W // 8))).clip(0, 255).astype(np.uint8)).resize((W, H), Image.BICUBIC)
     base *= (0.85 + 0.3 * np.asarray(n, np.float32) / 255)[..., None]
@@ -47,13 +48,16 @@ def distressed_text(lines, max_w, max_h):
     return t
 
 
-def subject(name, h_frac, x_right, y_off, flip=False):
+def subject(name, h_frac, x_right, y_off, flip=False, keep=1.0):
     c = Image.open(f"{src}/k/{name}_cut.png").convert("RGBA")
     if flip: c = c.transpose(Image.FLIP_LEFT_RIGHT)
-    c = c.crop(c.getbbox())
+    c = c.crop(c.getbbox()); c = c.crop((0, 0, c.width, int(c.height * keep)))
     a = c.split()[-1]; rgb = c.convert("RGB")
-    rgb = ImageEnhance.Contrast(rgb).enhance(1.18); rgb = ImageEnhance.Color(rgb).enhance(0.92)
-    rgb = rgb.filter(ImageFilter.UnsharpMask(3, 90, 2)); rgb.putalpha(a); c = rgb
+    if name == 'koch':
+        rgb = rgb.filter(ImageFilter.GaussianBlur(1.2)); rgb = ImageEnhance.Contrast(rgb).enhance(1.05)
+    else:
+        rgb = ImageEnhance.Contrast(rgb).enhance(1.18); rgb = ImageEnhance.Color(rgb).enhance(0.92)
+        rgb = rgb.filter(ImageFilter.UnsharpMask(3, 90, 2)); rgb.putalpha(a); c = rgb
     s = H * h_frac / c.height; c = c.resize((int(c.width * s), int(c.height * s)), Image.LANCZOS)
     al = np.asarray(c.split()[-1], np.float32); hh, ww = al.shape
     yy = np.arange(hh)[:, None]; xx = np.arange(ww)[None, :]
@@ -79,9 +83,9 @@ def grain(im):
     return Image.fromarray(a.clip(0, 255).astype(np.uint8))
 
 
-def make(name, lines, cut, h_frac, x_right, y_off, tip, flip=False, ang=145, tw=940):
+def make(name, lines, cut, h_frac, x_right, y_off, tip, flip=False, ang=145, tw=940, keep=1.0):
     im = background()
-    c, (x, y) = subject(cut, h_frac, x_right, y_off, flip)
+    c, (x, y) = subject(cut, h_frac, x_right, y_off, flip, keep)
     glow = Image.new("RGBA", c.size, (0, 0, 0, 0)); glow.putalpha(c.split()[-1].filter(ImageFilter.GaussianBlur(30)).point(lambda v: int(v * 0.5)))
     t = distressed_text(lines, tw, 980)
     im.alpha_composite(t, (60, (H - t.height) // 2))
@@ -94,4 +98,7 @@ def make(name, lines, cut, h_frac, x_right, y_off, tip, flip=False, ang=145, tw=
 make("v2_A_she_was_16", ["SHE WAS", "16."], "k_60", 1.05, 40, 0, (1580, 300))
 make("v2_B_just_vitamins", ["JUST", "VITAMINS."], "k_27", 1.0, 60, 0, (1520, 170), tw=880)
 make("v2_C_they_killed_heidi", ["THEY", "KILLED", "HEIDI."], "k_510", 1.0, 120, 0, (1440, 170), tw=760)
+# user's photo (Dec 2026): East German runner in the GDR vest, bib 120 (photographer: Clarkson Creative; license before use)
+make("v3_A_just_vitamins", ["JUST", "VITAMINS."], "koch", 1.45, 40, 0, (1745, 300), tw=900, keep=0.62, ang=120)
+make("v3_B_41_years", ["41", "YEARS."], "koch", 1.45, 40, 0, (1745, 300), tw=900, keep=0.62, ang=120)
 print("ok")
