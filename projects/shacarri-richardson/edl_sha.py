@@ -57,7 +57,7 @@ POOL = {
         ("boogie", 560.0, {}), ("star_lila", 50.0, {})],
     9: [("boogie", 420.0, dict(bw=1)), ("vlog26", 99.0, {}), ("trackday", 200.0, {}), ("boogie", 640.0, {}), ("vlog26", 192.0, {})],
     10: [("fox4track", 20.0, {}), ("trackday", 300.0, {}), ("vlog26", 311.0, {}), ("fox4track", 120.0, {}), ("trackday", 520.0, {}),
-         ("vlog26", 456.0 - 6, dict(bw=1)), ("stawell", 15.0, {}), ("vlog26", 443.0, dict(bw=1))],
+         ("vlog26", 438.0, dict(bw=1)), ("stawell", 15.0, {}), ("vlog26", 443.0, dict(bw=1))],
 }
 
 
