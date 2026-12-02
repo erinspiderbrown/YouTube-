@@ -34,7 +34,7 @@ def _tok(w):
     return _NUMW[int(t)] if t.isdigit() and int(t) <= 20 else t
 TOK = [_tok(x["w"]) for x in WORDS]
 VO_END = WORDS[-1]["e"]
-PART = {1: 0, 2: 39.56, 3: 77.88, 4: 116.12, 5: 139.98, 6: 172.8, 7: 213.68, 8: 249.2, 9: 281.46, 10: 308.28}   # vo_sha.mp3 (2 Dec 2026)
+PART = {1: 0, 2: 35.64, 3: 73.2, 4: 111.42, 5: 133.0, 6: 163.18, 7: 200.78, 8: 235.28, 9: 265.54, 10: 291.0}   # vo_sha.mp3 (2 Dec 2026)
 _CUR = [0.0]
 def A(phrase, after=None, end=False, win=45):
     """First match of `phrase` at/after the running cursor; tolerant of whisper misspellings."""
