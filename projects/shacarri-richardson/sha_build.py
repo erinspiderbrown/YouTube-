@@ -224,7 +224,7 @@ def timeline():
 SFXEV = []
 
 CROPS = {}
-BANNED = {"vlog26": [(0, 17), (452, 9999)], "trackday": [(18, 46)], "mjw_pre26": [(120, 9999)]}   # Olympic / World Champs TV inserts, DL end card
+BANNED = {"vlog26": [(0, 17), (452, 9999)], "trackday": [(18, 46)], "mjw_pre26": [(136.5, 9999)]}   # Olympic / World Champs TV inserts, DL end card
 NOSPLIT = {"usatf23", "stawell", "miramar23"}   # short fan clips: never jump ahead inside them
 CLIPLEN = {}
 def _cliplen(src):
