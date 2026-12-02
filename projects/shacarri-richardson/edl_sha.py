@@ -32,9 +32,9 @@ SB_LIST = [  # ((insert before phrase, part), src, a, b, credit[, opts])
      dict(subs=1, name=("Christian Coleman", "her boyfriend · training partner", "CITIUS MAG, 2025"))),
     (("she did win nationals", 7), "bodycam", 187.31, 195.6, "FHP bodycam · via FOX 4 Dallas", dict(raw=1, subs=1)),
     (("and at the ultimate championship", 7), "mjw_pre26", 122.1, 132.4, "LetsRun · 2026",
-     dict(subs=1, name=("Melissa Jefferson-Wooden", "2025 world 100m & 200m champion", "LetsRun, Eugene 2026"))),
+     dict(vsrc="vlog26", vss=271.0, quote="Y'all don't understand the type of mental warfare I be going through on a regular day basis.", who="Melissa Jefferson-Wooden, July 2026")),
     (("one race she looked like", 7), "mjw_ultimate", 191.0, 214.52, "LetsRun · 2026",
-     dict(raw=1, vsrc="mjw_pre26", vss=20.0, quote="Everybody's fast. If I take out time to just focus on one specific person, then I'm not focused on what I need to do.", who="Melissa Jefferson-Wooden, Sept 2026")),
+     dict(raw=1, vsrc="vlog26", vss=390.0, quote="Everybody's fast. If I take out time to just focus on one specific person, then I'm not focused on what I need to do.", who="Melissa Jefferson-Wooden, Sept 2026")),
     (("END", 10), "vlog26", 196.0, 199.75, "Sha'Carri Richardson · YouTube, 2026", dict(raw=1, subs=1)),
 ]
 
@@ -47,17 +47,17 @@ POOL = {
         ("star_lila", 20.0, dict(bw=1)), ("vlog26", 85.0, dict(bw=1)), ("citius22a", 25.0, dict(bw=1)), ("vlog26", 245.0, dict(bw=1))],
     4: [("usatf23", 0.5, {}), ("miramar23", 10.0, {}), ("usatf23", 12.0, {}), ("better23", 150.0, {}), ("miramar23", 24.0, dict(slow=0.6)),
         ("better23", 200.0, {}), ("usatf23", 20.0, {})],
-    5: [("vlog26", 112.0, {}), ("vlog26", 205.0, {}), ("mjw_pre26", 10.0, {}), ("vlog26", 271.0, {}), ("vlog26", 390.0, {}),
-        ("mjw_pre26", 60.0, {}), ("vlog26", 33.0, {}), ("star_lila", 40.0, {})],
-    6: [("vlog26", 59.0, dict(bw=1)), ("coleman", 380.0, {}), ("vlog26", 152.0, dict(bw=1)), ("mjw_pre26", 40.0, {}), ("vlog26", 245.0, dict(bw=1)),
-        ("mjw_pre26", 85.0, {}), ("coleman", 420.0, {}), ("vlog26", 416.0, dict(bw=1))],
-    7: [("bodycam", 100.0, {}), ("bodycam", 30.0, {}), ("stawell", 2.0, {}), ("mjw_pre26", 30.0, {}), ("vlog26", 337.0, {}),
-        ("mjw_pre26", 100.0, {}), ("stawell", 12.0, dict(slow=0.6)), ("vlog26", 350.0, {})],
+    5: [("vlog26", 112.0, {}), ("vlog26", 205.0, {}), ("vlog26", 140.0, {}), ("vlog26", 271.0, {}), ("vlog26", 390.0, {}),
+        ("vlog26", 296.0, {}), ("vlog26", 33.0, {}), ("star_lila", 40.0, {})],
+    6: [("vlog26", 59.0, dict(bw=1)), ("coleman", 380.0, {}), ("vlog26", 152.0, dict(bw=1)), ("vlog26", 324.0, dict(bw=1)), ("vlog26", 245.0, dict(bw=1)),
+        ("vlog26", 165.0, dict(bw=1)), ("coleman", 420.0, {}), ("vlog26", 416.0, dict(bw=1))],
+    7: [("bodycam", 100.0, {}), ("bodycam", 30.0, {}), ("vlog26", 66.0, {}), ("vlog26", 360.0, {}), ("vlog26", 337.0, {}),
+        ("trackday", 150.0, {}), ("trackday", 250.0, {}), ("vlog26", 350.0, {})],
     8: [("vlog26", 218.0, {}), ("boogie", 60.0, {}), ("vlog26", 377.0, {}), ("boogie", 300.0, {}), ("vlog26", 430.0, {}),
         ("boogie", 560.0, {}), ("star_lila", 50.0, {})],
     9: [("boogie", 420.0, dict(bw=1)), ("vlog26", 99.0, {}), ("trackday", 200.0, {}), ("boogie", 640.0, {}), ("vlog26", 192.0, {})],
     10: [("fox4track", 20.0, {}), ("trackday", 300.0, {}), ("vlog26", 311.0, {}), ("fox4track", 120.0, {}), ("trackday", 520.0, {}),
-         ("vlog26", 438.0, dict(bw=1)), ("stawell", 15.0, {}), ("vlog26", 443.0, dict(bw=1))],
+         ("vlog26", 438.0, dict(bw=1)), ("trackday", 420.0, {}), ("vlog26", 443.0, dict(bw=1))],
 }
 
 
