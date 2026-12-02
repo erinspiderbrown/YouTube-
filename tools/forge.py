@@ -366,7 +366,7 @@ if __name__ == "__main__":
              ("title", 4, ("title", "NCAA Championships · Austin · June 2019", "10.75"), 0.8),
              ("number", 4, ("number", "10.65", "world champion", "Budapest · August 21, 2023"), 2.4),
              ("chapter", 4, ("chapter", "03", "The New Queen"), 0.95), ("wipe", 4, ("wipe", ["Same camp.", "New queen."], "2025"), 2.6),
-             ("h2h", 6, ("h2h", "2026 · 100m head to head", "Sha'Carri", "Melissa", [("Prefontaine Classic", "10.79", "10.78", "b"), ("Silesia", "10.96", "10.9x", "b"), ("Ultimate Championship", "10.76", "10.62", "b")], "Melissa 3, Sha'Carri 0"), 4.5),
+             ("h2h", 6, ("h2h", "2026 · 100m head to head", "Sha'Carri", "Melissa", [("Prefontaine Classic", "10.79", "10.78", "b"), ("Silesia", "10.96", "10.78", "b"), ("Ultimate Championship", "10.76", "10.62", "b")], "Melissa 3, Sha'Carri 0"), 4.5),
              ("quote", 5, ("quote", "Iron sharpens iron.", "Sha'Carri Richardson, 2026"), 3.5),
              ("stamp", 4, ("stamp", "On the record", "Not confirmed by Richardson or Star Athletics"), 2.0)]
     for nm, dur, spec, at in tests:

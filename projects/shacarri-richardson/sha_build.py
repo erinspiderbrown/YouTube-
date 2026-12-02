@@ -34,7 +34,7 @@ def _tok(w):
     return _NUMW[int(t)] if t.isdigit() and int(t) <= 20 else t
 TOK = [_tok(x["w"]) for x in WORDS]
 VO_END = WORDS[-1]["e"]
-PART = {1: 0, 2: 60.33, 3: 98.6, 4: 140.65, 5: 179.1, 6: 226.05, 7: 288.9, 8: 319.67, 9: 361.32, 10: 391.24, 11: 441.47, 12: 478.73, 13: 516.24, 14: 562.51, 15: 581.69}   # vo_gat.mp3 (1 Dec 2026)
+PART = {1: 0, 2: 39.56, 3: 77.88, 4: 116.12, 5: 139.98, 6: 172.8, 7: 213.68, 8: 249.2, 9: 281.46, 10: 308.28}   # vo_sha.mp3 (2 Dec 2026)
 _CUR = [0.0]
 def A(phrase, after=None, end=False, win=45):
     """First match of `phrase` at/after the running cursor; tolerant of whisper misspellings."""
@@ -206,6 +206,7 @@ def timeline():
             split.append(y)
     seq = split
     seq = [x for x in seq if x["T"] < end - 0.3]   # nothing after the closing soundbite
+    if last and last["t"] >= VO_END - 0.3: seq = [x for x in seq if x.get("sb") or x["T"] < SB_START(last) - 0.05]
     for i, x in enumerate(seq):
         t1 = min(seq[i + 1]["T"] if i + 1 < len(seq) else end, end)
         if t1 - x["T"] < 0.3: continue
