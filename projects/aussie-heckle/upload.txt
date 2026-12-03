@@ -2,3 +2,4 @@ YouTube (unlisted, uploaded 3 Dec 2026 via vidIQ): https://www.youtube.com/watch
 Title: I Heckled Australia's Fastest Men
 Category 17 (Sports). Thumbnail: user adds manually.
 Facebook (E.Diamondz, user 3 Dec 2026): video 2338107167044862, published now, title "I Heckled Australia's Fastest Men", description + YouTube link, YouTube thumbnail set as preferred.
+TikTok (Erin Spider Brown, user 3 Dec 2026): vidIQ post 5eaa7c2e (upload bd093270), published now, public, comments on, music confirmed; vertical blurred fill, tiktok_cover.jpg (make_tiktok_cover.py) on the first 1.2 s; caption starts #5MinutePlus.
