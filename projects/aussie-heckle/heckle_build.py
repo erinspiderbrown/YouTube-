@@ -172,11 +172,11 @@ replay(121.542, 126.542)
 # ---- P5: Connor Bond
 still_seq(5, [
     (0, bg("r141", 0.55, 3), "in", [(png("ch3", g.chapter(3, "CONNOR BOND", "MIXED RELAY SPECIALIST")), 0.3, NEVER, "drop")]),
-    (at(5, "conor", 2), bg("s17"), "in", [(R("bond_pb", "CONNOR BOND, 23", [("100m PB", "10.18"), ("WIND", "+1.9"), "-", ("LEGAL LIMIT", "+2.0")], total=("MARGIN", "0.1 m/s"), stamp_txt="CLOSE CALL"), at(5, "best"), NEVER, "drop")]),
+    (at(5, "connor", 2), bg("s17"), "in", [(R("bond_pb", "CONNOR BOND, 23", [("100m PB", "10.18"), ("WIND", "+1.9"), "-", ("LEGAL LIMIT", "+2.0")], total=("MARGIN", "0.1 m/s"), stamp_txt="CLOSE CALL"), at(5, "best"), NEVER, "drop")]),
     (at(5, "at"), bg("s18"), "out", [(R("bond_nats", "NORMAL WIND", [("NATIONALS 2026", "10.33"), ("PLACE", "4th"), "-", ("WORLD UNI GAMES", "7th")]), at(5, "at"), NEVER, "drop")]),
     (at(5, "where"), bg("s19"), "in", [(R("bond_relay", "WHERE HE SHINES", [("WORLD RELAYS", "MIXED 4x1"), ("TOKYO 4x1 HEAT", "LEADOFF")]), at(5, "relays"), NEVER, "drop")]),
     (at(5, "and", 1, after=at(5, "tokyo")), bg("s20"), "in", []),
-    (at(5, "so", 1, after=at(5, "australia")), bg("r141"), "out", []),
+    (at(5, "so", 1, after=at(5, "tokyo")), bg("r141"), "out", []),
 ], music="m2")
 
 # ---- cartoon: Bond race, replay of the "???" moment, then the rest
