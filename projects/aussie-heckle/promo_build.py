@@ -1,10 +1,10 @@
-"""~33 s commercial for "I Heckled Australia's Fastest Men".
+"""~35 s commercial (v2: the rawest stands / drag-out moments, bleeped like the main edit) for "I Heckled Australia's Fastest Men".
 Picture comes from the finished edit (captions/receipts baked in); audio is re-mixed from the parts so one music bed
 runs under the whole spot: cartoon dialogue from src.mp4, narration from vo/proc, CTA line (accent-gated take Qe8).
 Structure: cold-open roast -> setup (2 narration lines) -> 3 rapid heckles with HECKLE #n flashes -> "Same energy next
 year!" -> end card + CTA.  Writes promo_16x9.mp4 and promo_9x16.mp4.
 usage: python3 promo_build.py"""
-import os, subprocess, numpy as np
+import os, re, json, subprocess, numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
 import heckle_gfx as g
 
@@ -32,17 +32,14 @@ def run(cmd): subprocess.run(cmd, check=True)
 
 # ------------------------------------------------------------- shots
 # kind: clip (src dialogue), vo (narration p1), card (HECKLE flash on frozen first frame), end
-SHOTS = [
-    dict(kind="clip", a=48.50, b=54.40),                                    # chicken sandwich / heat lamp
-    dict(kind="vo", a=5.40, b=9.80, cap=[(0.0, 2.2, "Da problem is, half dem times"), (2.2, 4.4, "came wit' a [hurricane] at dey back")]),
-    dict(kind="vo", a=19.45, b=24.35, cap=[(0.0, 2.4, "So I packed my cooler,"), (2.4, 4.9, "grabbed my [megaphone] and pulled up")]),
-    dict(kind="card", n=1, next_a=16.00),
-    dict(kind="clip", a=16.00, b=19.45),                                    # wind gauge in a bird house
-    dict(kind="card", n=2, next_a=128.70),
-    dict(kind="clip", a=128.70, b=131.60),                                  # climbin' hurdles like a fence
-    dict(kind="card", n=3, next_a=155.80),
-    dict(kind="clip", a=155.80, b=159.05),                                  # quit runnin' open races
-    dict(kind="clip", a=189.95, b=191.45, crop=True, cap=[(0.0, 1.5, "SAME ENERGY NEXT [YEAR!]")]),   # same energy next year!
+SHOTS = [   # v2 (user: "use the most provocative, outlandish parts"; loved the stands / dragged-out / "rolled" bits)
+    dict(kind="clip", a=167.30, b=174.10),     # Look at y'all. Uncoordinated ass Neanderthals. Rolled as a [bleep]! ...never be [bleep]!
+    dict(kind="clip", a=0.00, b=3.50),         # Good morning, Gold Coast. Y'all ready to get embarrassing?
+    dict(kind="clip", a=19.75, b=22.80),       # Y'all Australians always run in fraudulent times.
+    dict(kind="clip", a=110.80, b=113.45),     # The first two? [bleep], it's 10 hurdles!
+    dict(kind="clip", a=152.50, b=155.10),     # Bro! Bro, keep yo ass on the mixed relays!
+    dict(kind="clip", a=178.10, b=182.95),     # security: I'm about to peel yo ass up outta here...
+    dict(kind="clip", a=184.65, b=191.45),     # dragged out: Uncoordinated Neanderthals! Rolled! Y'all rolled as a [bleep]! Same energy next year!
     dict(kind="end", dur=5.6),
 ]
 CARD = 0.7
@@ -123,10 +120,23 @@ def put(x, t0, gain=1.0, fade=0.03, track_voice=False):
     mix[i:i + len(x)] += x * gain
     if track_voice: voice[i:i + len(x)] = np.maximum(voice[i:i + len(x)], 1)
 
+TX = json.load(open(f"{S}/tx.json"))
+BLEEP = re.compile(r"nigg|bitch|shit", re.I)          # same words the main edit bleeps
+def bleeped(a, D):
+    x = wav(SRC, a, D); ws = [w for seg in TX for w in seg["words"]]
+    for k, (w0, w1, w) in enumerate(ws):
+        if a <= w0 < a + D and BLEEP.search(w):
+            nxt = ws[k + 1][0] if k + 1 < len(ws) else w1 + 0.1
+            i0, i1 = int((w0 - 0.03 - a) * SR), int((min(nxt, w1 + 0.15) - a) * SR)
+            i0, i1 = max(0, i0), min(len(x), i1)
+            tt = np.arange(i1 - i0) / SR
+            x[i0:i1] = (0.32 * np.sin(2 * np.pi * 1000 * tt))[:, None]
+    return x
+
 cta = wav(f"{VO}/cta.wav")
 for s, t0 in zip(SHOTS, starts):
     D = dur(s)
-    if s["kind"] == "clip": put(wav(SRC, s["a"], D), t0, 1.0, track_voice=True)
+    if s["kind"] == "clip": put(bleeped(s["a"], D), t0, 1.0, track_voice=True)
     elif s["kind"] == "vo": put(wav(f"{VO}/p1.wav", s["a"], D), t0, 1.0, track_voice=True)
     elif s["kind"] == "end": put(cta, t0 + 0.55, 1.0, track_voice=True)
 
@@ -138,12 +148,10 @@ gain[-int(1.2 * SR):] *= np.linspace(1, 0, int(1.2 * SR))
 mix[:len(mus)] += mus * gain[:len(mus), None]
 put(wav(f"{AUD}/stadium.mp3", 0, TOTAL)[:N], 0, 0.10, fade=0.5)
 
-# SFX: scratch into the setup, wind under "hurricane", pops on HECKLE cards, rim shot after the hurdle line,
-# crowd "ooh" after Bond, boing on the end card
-sfx = [("scratch", starts[1] - 0.15, 0.9), ("wind", starts[1] + 2.0, 0.55), ("slide", starts[2] + 2.6, 0.5)]
-for i, s in enumerate(SHOTS):
-    if s["kind"] == "card": sfx.append(("pop", starts[i], 0.9))
-sfx += [("rim", starts[7] - 0.05, 0.7), ("ooh", starts[9] - 0.4, 0.45), ("boing", starts[10] + 0.25, 0.8)]
+# SFX (sparse): crowd "ooh" after the cold open, record scratch into "Good morning", rim shot after the hurdle line,
+# crowd "ooh" as security walks up, boing on the end card
+sfx = [("ooh", starts[1] - 0.5, 0.45), ("scratch", starts[1] - 0.12, 0.8), ("rim", starts[4] - 0.1, 0.6),
+       ("ooh", starts[5] + 0.2, 0.35), ("boing", starts[-1] + 0.25, 0.8)]
 for name, t0, gn in sfx:
     x = wav(f"{AUD}/{name}.mp3"); x = x[: int((3.0 if name != "ooh" else 2.2) * SR)]
     put(x, t0, gn, fade=0.02 if name != "ooh" else 0.3)
