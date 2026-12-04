@@ -27,6 +27,8 @@ PAPER = (240, 234, 219); INK = (22, 30, 52); GREEN = (0, 150, 98); GILT = (200, 
 def F(path, size): return ImageFont.truetype(path, int(size))
 def SER(s): return F(FR, s)
 def MONO(s): return F(CO, s)
+def NUM(s): return F(f"{FD}/PlayfairDisplay-Black.ttf", s)  # lining figures: Fraunces 3 reads like a 5
+LN = ["lnum"]
 def SANS(s): return F(LF, s)
 
 
@@ -198,10 +200,10 @@ def title(t, dur, kicker, headline, pos="bl", code=None):
 def number(t, dur, value, label, sub=""):
     """A figure printed big in Fraunces, rolling then stamped; Courier label over a gilt double rule."""
     k = life(t, dur, 0.45, 0.45); out = scrim(0.68 * k)
-    f = SER(250)
-    while f.getlength(value) > W - 360: f = SER(f.size - 10)
+    f = NUM(250)
+    while f.getlength(value, features=LN) > W - 360: f = NUM(f.size - 10)
     im = layer(); d = ImageDraw.Draw(im)
-    tx = layer(); ImageDraw.Draw(tx).text((W / 2, H / 2 + 60), _roll(value, ease(seg(t, 0.05, 0.85))), font=f, fill=WHITE + (255,), anchor="ms")
+    tx = layer(); ImageDraw.Draw(tx).text((W / 2, H / 2 + 60), _roll(value, ease(seg(t, 0.05, 0.85))), font=f, fill=WHITE + (255,), anchor="ms", features=LN)
     im.alpha_composite(ink(tx, seg(t, 0.0, 0.8), seed=7))
     g = ease(seg(t, 0.3, 0.9)); rule(d, W / 2 - 280 * g, W / 2 + 280 * g, H / 2 + 100, g)
     tdraw(d, W / 2, H / 2 + 166, label.upper(), MONO(32), GREEN + (int(255 * ease(seg(t, 0.4, 0.9))),), 3, "c")
@@ -281,13 +283,13 @@ def board(t, dur, kicker, rows, note=""):
     n = len(rows); rh = min(92, int(600 / max(1, n))); pw = 1240; ph = n * rh + 210 + (40 if note else 0)
     pl = paper(pw, ph, seed=n % 5); d = ImageDraw.Draw(pl); x0, x1, x2 = 64, 700, pw - 64
     tdraw(d, x0, 84, kicker.upper(), MONO(28), INK + (255,), 2); rule(d, x0, x2, 106, 1)
-    fl = MONO(int(rh * 0.30)); fv = SER(int(rh * 0.56)); fn = MONO(int(rh * 0.24))
+    fl = MONO(int(rh * 0.30)); fv = NUM(int(rh * 0.52)); fn = MONO(int(rh * 0.24))
     for i, (a, b, c, hi) in enumerate(rows):
         kr = ease(seg(t, 0.35 + i * 0.25, 0.7 + i * 0.25))
         if kr <= 0: continue
         y = 146 + i * rh + rh * 0.66; col = GREEN if hi else INK
         tdraw(d, x0, y - 4, a.upper(), fl, col + (int(255 * kr),), 1)
-        d.text((x1, y + 6), b, font=fv, fill=col + (int(255 * kr),), anchor="ls")
+        d.text((x1, y + 6), b, font=fv, fill=col + (int(255 * kr),), anchor="ls", features=LN)
         tdraw(d, x2, y - 4, c.upper(), fn, MUTE + (int(255 * kr),), 0, "r")
         d.line([(x0, 146 + (i + 1) * rh), (x2, 146 + (i + 1) * rh)], fill=INK + (int(40 * kr),), width=1)
     if note: tdraw(d, x0, ph - 36, note.upper(), MONO(19), MUTE + (int(255 * ease(seg(t, 0.6 + n * 0.25, 1.1 + n * 0.25))),), 0)
@@ -348,14 +350,14 @@ def h2h(t, dur, kicker, a_name, b_name, rows, note=""):
     pl = paper(pw, ph, seed=3); d = ImageDraw.Draw(pl); xm, xa, xb = 64, 760, 1080
     tdraw(d, xm, 84, kicker.upper(), MONO(28), INK + (255,), 2); rule(d, xm, pw - 64, 106, 1)
     tdraw(d, xa, 168, a_name.upper(), MONO(24), INK + (255,), 1, "c"); tdraw(d, xb, 168, b_name.upper(), MONO(24), INK + (255,), 1, "c")
-    fv = SER(46); fl = SANS(30)
+    fv = NUM(44); fl = SANS(30)
     for i, (m, a_, b_, win) in enumerate(rows):
         kr = ease(seg(t, 0.4 + i * 0.3, 0.75 + i * 0.3))
         if kr <= 0: continue
         y = 200 + i * rh + rh * 0.62
         d.text((xm, y), m, font=fl, fill=INK + (int(255 * kr),), anchor="ls")
-        d.text((xa, y + 4), a_, font=fv, fill=(GREEN if win == "a" else INK) + (int(255 * kr),), anchor="ms")
-        d.text((xb, y + 4), b_, font=fv, fill=(GREEN if win == "b" else INK) + (int(255 * kr),), anchor="ms")
+        d.text((xa, y + 4), a_, font=fv, fill=(GREEN if win == "a" else INK) + (int(255 * kr),), anchor="ms", features=LN)
+        d.text((xb, y + 4), b_, font=fv, fill=(GREEN if win == "b" else INK) + (int(255 * kr),), anchor="ms", features=LN)
         d.line([(xm, 200 + (i + 1) * rh), (pw - 64, 200 + (i + 1) * rh)], fill=INK + (int(40 * kr),), width=1)
     if note: tdraw(d, xm, ph - 34, note.upper(), MONO(19), MUTE + (255,), 0)
     im = layer(); yy = H / 2 - ph / 2 + (1 - ease(seg(t, 0, 0.55))) * 40; im.alpha_composite(pl, (int(W / 2 - pw / 2), int(yy)))

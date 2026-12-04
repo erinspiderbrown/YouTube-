@@ -15,19 +15,19 @@ import passport  # TWO PASSPORTS identity (4 Dec 2026)
 SCR = "/tmp/claude-0/-home-user/9c604270-316e-5b2c-b8cd-3de373b077b3/scratchpad"
 CS = f"{SCR}/yaseen"; REAL = f"{CS}/clips"; R = f"{CS}/render"
 for d in ("ov", "shots", "sfx", "tags"): os.makedirs(f"{R}/{d}", exist_ok=True)
-VO = f"{P}/vo_yas.mp3"
-OUT = f"{SCR}/output/Yaseen_2026.mp4"; os.makedirs(os.path.dirname(OUT), exist_ok=True)
+VO = f"{P}/vo_yas_v2.mp3"   # v2 (4 Dec 2026): "Erin Brown Real" PVC voice, chill, no y'all/bruh
+OUT = f"{SCR}/output/Yaseen_2026_v2.mp4"; os.makedirs(os.path.dirname(OUT), exist_ok=True)
 W, Hh, FPS = 1920, 1080, 24
 
 # ------------------------------------------------------------------ voiceover words + phrase finder
-WORDS = [w for sg in json.load(open(f"{P}/words_raw.json")) for w in sg["words"]]
+WORDS = [w for sg in json.load(open(f"{P}/words_raw_v2.json")) for w in sg["words"]]
 _NUMW = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split()
 def _tok(w):
     t = "".join(ch for ch in w.lower() if ch.isalnum())
     return _NUMW[int(t)] if t.isdigit() and int(t) <= 20 else t
 TOK = [_tok(x["w"]) for x in WORDS]
 VO_END = WORDS[-1]["e"]
-PART = {1: 0.0, 2: 37.28, 3: 88.6, 4: 112.11, 5: 147.52, 6: 195.76, 7: 223.27, 8: 260.8, 9: 300.21, 10: 350.35}   # vo_yas.mp3 (4 Dec 2026)
+PART = {1: 0.0, 2: 39.04, 3: 83.02, 4: 105.34, 5: 136.82, 6: 195.74, 7: 221.81, 8: 254.55, 9: 287.15, 10: 342.13}   # vo_yas_v2.mp3
 _CUR = [0.0]
 def A(phrase, after=None, end=False, win=60):
     """First match of `phrase` at/after the running cursor; tolerant of whisper misspellings."""
@@ -421,44 +421,51 @@ def bed(path, t0, t1, vol, end, fin=1.5, fout=2.5, offset=0.0):
          f"volume={vol},afade=t=in:st=0:d={fin},afade=t=out:st={max(0, L - fout):.2f}:d={fout},adelay={dl}|{dl},apad=whole_dur={end:.2f}",
          "-ar", "48000", "-ac", "2", out]); return out
 
-SFXD = f"{ROOT}/projects/shacarri-richardson/sfx"   # no ElevenLabs credits left: reuse the stamp/file/typewriter library
+SFXD = f"{P}/sfx"   # fresh library for this video (ElevenLabs sound effects v3, flow Ee5VQBhBjDCFkbIn2aRQ, "YS" nodes)
+# user, 4 Dec 2026: "sound effects ... not repetitive transitions, high-quality edits". Every graphic type gets its OWN matched
+# sound (stamp -> rubber stamp, passport card -> page flip, numbers/boards -> data ticks, headline -> typing, quote -> shutter,
+# chapter -> sub hit). Whooshes only on interview entrances, >= 7 s apart, rotated through 5 different files. Plain cuts: silent.
+SFXSET = {"whoosh": ["air_a", "swish_a", "swell_a", "air_b", "swish_b"], "glitch": ["glitch_a", "glitch_b"], "chapter": ["sub_a", "sub_b"],
+          "ticks": ["ticks_a", "ticks_b"], "stamp": ["stamp_a", "stamp_b"], "pages": ["pages_a", "pages_b"], "typing": ["typing_a", "typing_b"],
+          "shutter": ["shutter"], "swell": ["swell_b", "swell_a"]}
 def sfx_plan(shots, ov):
-    """User, 28 Nov 2026 (v3 review): the whip/whoosh noises happened "too consistently... too repetitive". Most cuts and
-    transitions are now SILENT. A sound only lands on: interview entrances, chapter cards, rgb glitches, data graphics,
-    and explicit EDL cues. Whooshes >= 7 s apart, never the same file twice in a row, softer."""
     shot_at = {round(sh["T"], 2): sh for sh, _ in shots}
-    cand = []
+    cand = []   # (t, kind, gain, priority, group)
     for c, k in trans_cuts():
         sh = shot_at.get(round(c, 2), {})
-        if k == "rgb": cand.append((c - 0.1, "glitch", 0.20, 2, "w"))
-        elif sh.get("sb") or k == "leak": cand.append((c - 0.3, "whoosh_deep", 0.20, 2, "w"))
+        if k == "rgb": cand.append((c - 0.08, "glitch", 0.22, 2, "g"))
+        elif sh.get("sb"): cand.append((c - 0.35, "whoosh", 0.26, 2, "w"))
     for o0, o1, spec in ov:
         k = spec[0]
-        if k == "chapter": cand.append((o0 + 0.05, "file_open", 0.40, 3, "b"))
-        elif k in ("board", "medals", "number"): cand.append((o0 + 0.2, "typewriter", 0.22, 1, "d"))
-        elif k == "headline": cand.append((o0 + 0.1, "file_open", 0.32, 2, "d"))
-        elif k == "bio": cand.append((o0 + 2.05, "stamp", 0.35, 3, "s"))
-        elif k == "stamp": cand.append((o0 + 0.4, "stamp", 0.35, 3, "s"))
+        if k == "chapter": cand.append((o0 + 0.02, "chapter", 0.42, 3, "b"))
+        elif k in ("number", "board", "h2h"): cand.append((o0 + 0.15, "ticks", 0.34, 1, "d"))
+        elif k == "headline": cand.append((o0 + 0.1, "typing", 0.40, 2, "d"))
+        elif k in ("bio", "date"): cand.append((o0 + 0.1, "typing", 0.36, 1, "d"))
+        elif k == "stamp": cand.append((o0 + 0.35, "stamp", 0.38, 3, "s"))
+        elif k == "title" and len(spec) > 4: cand.append((o0 + 0.1, "pages", 0.40, 2, "p"))   # passport-style name cards
+        elif k == "quote": cand.append((o0 + 0.05, "shutter", 0.30, 1, "q"))
+        elif k == "wipe": cand.append((o0, "swell", 0.20, 1, "w"))
     for o0, o1, spec in SFXEV:
         if spec[0] == "sfx": cand.append((o0, spec[1], spec[2] if len(spec) > 2 else 0.35, 9, "x"))
     cand.sort(key=lambda c: (-c[3], c[0])); kept = []
     for t, nm, g, pri, grp in cand:
         if t < 0 or any(abs(t - u) < 2.5 for u, *_ in kept): continue
         if grp == "w" and any(abs(t - u) < 7.0 for u, _, _, _, gg in kept if gg == "w"): continue
+        if pri < 9 and any(abs(t - u) < 8.0 for u, nn, *_ in kept if nn == nm): continue   # same kind of sound never within 8 s
         kept.append((t, nm, g, pri, grp))
-    kept.sort(); out = []; rot = {"whoosh_deep": ["whoosh_deep1", "whoosh_deep3", "whoosh_fast2", "whoosh_deep2", "whoosh_fast1", "whoosh_fast3"]}; last = None; i = 0
+    kept.sort(); out = []; idx = {}; last = None
     for t, nm, g, pri, grp in kept:
-        if nm in rot:
-            opts = [x for x in rot[nm] if x != last]; nm2 = opts[i % len(opts)]; i += 1
-        else: nm2 = nm
-        last = nm2; out.append((t, f"{SFXD}/{nm2}.mp3", g))
+        opts = SFXSET.get(nm, [nm]); i = idx.get(nm, 0)
+        f = opts[i % len(opts)]
+        if f == last and len(opts) > 1: i += 1; f = opts[i % len(opts)]
+        idx[nm] = i + 1; last = f; out.append((t, f"{SFXD}/{f}.mp3", g))
     return out
 
 def amb_beds(end):
-    """Room tone of the story: a low stadium bed under everything, plus wind/rain/heartbeat/clock beds from ("amb", name, vol) cues."""
-    b = [bed(f"{SFXD}/amb_stadium.mp3", 0, end, 0.05, end, 2.0, 3.0)]
+    """Room tone under everything (dark studio air), plus a road-race street bed under the Valencia scenes, from ("amb", name, vol) cues."""
+    b = [bed(f"{SFXD}/amb_room_a.mp3", 0, end, 0.55, end, 2.0, 3.0)]
     for o0, o1, spec in SFXEV:
-        if spec[0] == "amb": b.append(bed(f"{SFXD}/{spec[1]}.mp3", o0, o1, spec[2] if len(spec) > 2 else 0.2, end, 1.2, 1.5))
+        if spec[0] == "amb": b.append(bed(f"{SFXD}/{spec[1]}.mp3", o0, o1, spec[2] if len(spec) > 2 else 0.2, end, 1.5, 2.0))
     return [x for x in b if x]
 
 def stage_audio():
