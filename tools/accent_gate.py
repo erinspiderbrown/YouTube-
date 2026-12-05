@@ -18,7 +18,12 @@ from speechbrain.inference.speaker import EncoderClassifier as Spk
 HERE = os.path.dirname(os.path.abspath(__file__))
 acc = EncoderClassifier.from_hparams(source="Jzuluaga/accent-id-commonaccent_ecapa", savedir=os.path.join(HERE, "accent_id"))
 spk = Spk.from_hparams(source="speechbrain/spkrec-ecapa-voxceleb", savedir=os.path.join(HERE, "sb_spk"))
-REF = np.load(os.path.join(HERE, "ref_approved_emb.npy"))   # built by voice_sim2.py from the approved VOs
+# Reference = the CURRENT approved voice (user, 5 Dec 2026, Kalen Walker: "Switch reference"). "Erin Brown Real"
+# (ytB8ZMjXry6NxKh7GC5Q) since the Yaseen v2 redo the user approved and posted: ref_ebreal_emb.npy is built from
+# projects/yaseen-abdalla/vo_yas_v2.mp3 (processed audio, so slightly conservative). The old A3b reference
+# (Kejelcha/Lyles/Dare/Cooper, voice uBqz...) scored the approved Yaseen VO itself at only 0.801. Thresholds unchanged.
+# GATE_REF=old selects the old reference (for the old A3b voice only).
+REF = np.load(os.path.join(HERE, "ref_approved_emb.npy" if os.environ.get("GATE_REF") == "old" else "ref_ebreal_emb.npy"))
 SR = 16000
 
 
