@@ -151,7 +151,7 @@ def edl(a, S, O, number, title, name, quote, date, chapter, PART):
     O(a("never ran a 200", PART[6]) - 0.1, 2.8, ("stamp", "0", "200s at an NCAA meet"))
     O(a("he did win the big", PART[6]) + 0.4, 3.0, ("number", "10.17", "Big Ten 100 title", "May 18, 2025"))
     # 7
-    O(a("2022", PART[7]) - 0.1, 22.0, ("board", "Hurt every year", [("2022", "early season", "missed nationals", 0), ("2023", "surgery", "", 0), ("2024", "~6 weeks out", "before Olympic Trials", 0), ("2025", "hurt fall + winter", "no indoor races", 0), ("2026", "hamstring", "missed training + meets", 1)], "5 seasons · 5 with an injury", ("Year", "", "")))
+    O(a("2022", PART[7]) - 0.1, 22.0, ("board", "Hurt every year", [("2022", "hurt", "missed nationals", 0), ("2023", "surgery", "", 0), ("2024", "hurt", "out pre-Trials", 0), ("2025", "hurt", "no indoor races", 0), ("2026", "hamstring", "missed meets", 1)], "5 seasons · 5 with an injury", ("Year", "", "")))
     O(a("11 60 meter races", PART[7]) - 0.1, 3.0, ("number", "11", "60 m races · Jan 24 – Mar 14, 2026"))
     O(a("his last 200", PART[7]) - 0.1, 3.6, ("number", "21.37", "his last 200", "April 6, 2024 · none since"))
     O(a("no 200s", PART[7]) + 0.1, 2.6, ("stamp", "No 200s · 300s · 400s", "since April 2024"))
