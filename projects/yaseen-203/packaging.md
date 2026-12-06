@@ -1,7 +1,7 @@
 # Yaseen Abdalla 2:03:30, packaging
 
 ## Title
-Yaseen Abdalla Doesn't Need The American Record
+Yaseen Abdalla Just Ran 2:03 For Sudan
 
 ## Thumbnail
 thumbnail.jpg (the user's own "I WAS WRONG", resized to 1280x720)
