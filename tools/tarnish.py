@@ -329,6 +329,20 @@ def _paper(w, h, seed=0):
     return im
 
 
+_EMO = {}
+def _isemo(w): return any(ord(c) > 0x2500 for c in w)
+def emoji_img(w, size):
+    """Colour emoji word (Noto Color Emoji only renders at 109 px): draw at 109, scale to `size`."""
+    key = (w, size)
+    if key not in _EMO:
+        f = ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", 109)
+        ch = [c for c in w if ord(c) > 0x2500 and c not in "\ufe0f\u200d"]
+        im = Image.new("RGBA", (int(136 * len(ch)) + 10, 140), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        for i, c in enumerate(ch): d.text((i * 136, 0), c, font=f, embedded_color=True)
+        im = im.crop(im.getbbox() or (0, 0, 1, 1)); r = size / 109
+        _EMO[key] = im.resize((max(1, int(im.width * r)), max(1, int(im.height * r))), Image.LANCZOS)
+    return _EMO[key]
+
 def post(t, dur, who, handle, text, when="", mark=None, note=""):
     """Her post, recreated: ivory paper card, gilt left edge, avatar initial in a medal ring, Space Grotesk text.
     mark = a phrase inside text to underline in gilt as it is read; note = small caps line under the card."""
@@ -352,6 +366,8 @@ def post(t, dur, who, handle, text, when="", mark=None, note=""):
             if ms >= 0 and ms <= i < ms + len(mw):
                 u = ease(seg(t, 0.6 + (ms + len(mw)) * per, 1.1 + (ms + len(mw)) * per))
                 if u > 0: d.rectangle([x - 4, y + li * lh + 8, x + (ww + f.getlength(" ") if i < ms + len(mw) - 1 else ww) * u + 2, y + li * lh + 14], fill=GM + (int(230 * u),))
+            if _isemo(wd):
+                em = emoji_img(wd, 40); pl.alpha_composite(fade(em, a), (int(x), int(y + li * lh - 38))); x += em.width + f.getlength(" "); i += 1; continue
             d.text((x, y + li * lh), wd, font=f, fill=INK + (int(255 * a),), anchor="ls"); x += f.getlength(wd + " "); i += 1
     if when: tdraw(d, 60, ph - 34, when, SG(24, 400), (118, 112, 102, 255), 0)
     im = layer(); px = int(W / 2 - pw / 2); py = int(H / 2 - ph / 2 - (24 if note else 0))
@@ -395,15 +411,16 @@ def tally(t, dur, kicker, rows, note=""):
     im = layer(); d = ImageDraw.Draw(im); g = ease(seg(t, 0.05, 0.7))
     tdraw(d, x0, top - 64, kicker.upper(), SG(24, 600), GFLAT + (int(255 * g),), 5)
     fN = SER(int(rh * 0.72)); fR = SG(int(rh * 0.24), 500)
-    for i, (nm, why) in enumerate(rows):
-        t0 = 0.4 + i * 0.55; kr = seg(t, t0, t0 + 0.5)
+    for i, row in enumerate(rows):   # row = (name, reason[, appear-at seconds]) so each name lands when the VO says it
+        nm, why = row[:2]; t0 = row[2] if len(row) > 2 else 0.4 + i * 0.55; kr = seg(t, t0, t0 + 0.5)
         if kr <= 0: continue
         y = top + i * rh + rh * 0.7; wN = fN.getlength(nm)
         im.alpha_composite(paint(foil(tmask((x0, y), nm, fN), kr), "ivory"))
         tdraw(d, x0 + wN + 40, y - 8, why.upper(), fR, DIM + (int(255 * ease(kr)),), 3)
         s = ease(seg(t, t0 + 0.45, t0 + 0.85))
         if s > 0: d.line([(x0 - 10, y - fN.size * 0.27), (x0 - 10 + (wN + 20) * s, y - fN.size * 0.27)], fill=TT + (240,), width=4)
-    if note: tdraw(d, x0, top + n * rh + 50, note.upper(), SG(24, 600), GFLAT + (int(255 * ease(seg(t, 0.6 + n * 0.55, 1.1 + n * 0.55))),), 4)
+    tn = max((r[2] if len(r) > 2 else 0.4 + i * 0.55) for i, r in enumerate(rows)) + 0.9 if rows else 0
+    if note: tdraw(d, x0, top + n * rh + 50, note.upper(), SG(24, 600), GFLAT + (int(255 * ease(seg(t, tn, tn + 0.5))),), 4)
     out.alpha_composite(fade(shade(im, 18, 0.6), k * fo)); return out
 
 
