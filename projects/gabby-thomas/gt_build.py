@@ -222,9 +222,9 @@ CROPS = {}
 # howi994 / recap2024 / b1g60_2024 screen-share NCAA or B1G broadcasts: audio only (vsrc)
 BANNED = {"usatf23": [(0, 9999)], "gst_philly": [(0, 9999)], "nbcnews": [(0, 9999)],   # NBC/Peacock
           "heckler_own": [(95, 9999)],   # his upload replays the Peacock GST broadcast after 1:35: audio only (vsrc) past that
-          "ult_trackzone": [(5, 12), (140, 158), (178, 200), (286, 298), (312, 335)],   # Paris WA graphic, DL interview, GST?, Tokyo WC, USATF/NBC
+          "ult_trackzone": [(7.5, 12), (140, 158), (178, 200), (286, 298), (312, 335)],   # Paris WA graphic, DL interview, GST?, Tokyo WC, USATF/NBC
           "texrel22": [(0, 330), (352, 383), (393, 425), (465, 9999)],   # broadcast; only the photo stills
-          "paris_fan": [(70, 96)], "paris_reup": [(6.5, 10), (15, 20), (22, 25.5)]}   # Omega photo-finish still, results pages
+          "paris_fan": [(70, 96)], "paris_reup": [(0, 4.5), (6.5, 10), (15, 20), (22, 25.5)]}   # Omega photo-finish still, results pages
 NOSPLIT = {"lonestar_fan", "paris_reup", "gma"}
 CLIPLEN = {}
 def _cliplen(src):
