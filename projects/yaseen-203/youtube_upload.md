@@ -8,3 +8,4 @@
 - Facebook (E.Diamondz): video 2371538013621347, YouTube thumbnail set as preferred (6 Dec 2026).
 - TikTok: cover tiktok_cover.jpg (make_tiktok_cover.py), vertical scratchpad output/Yaseen_203_vertical.mp4 (10:07, cover on first 1.2 s).
   vidIQ uploadId 0ae70c10-9f54-43bc-8e7f-c1c35224a6d1, post c75aed12-13f0-4d9a-8061-4321e815bfa9 (Erin Spider Brown, public, comments on), published 6 Dec 2026.
+- TikTok live: https://www.tiktok.com/@erinspiderbrown/video/7716177694450289934
