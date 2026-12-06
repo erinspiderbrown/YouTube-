@@ -28,7 +28,8 @@ def _tok(w):
 TOK = [_tok(x["w"]) for x in WORDS]
 VO_END = WORDS[-1]["e"]
 _PO = json.load(open(f"{P}/parts_off.json"))
-PART = {1: _PO["1a"], 2: _PO["2a"], 3: _PO["3"], 4: _PO["4"], 5: _PO["5"], 6: _PO["6a"], 7: _PO["7a"], 8: _PO["8"]}   # vo_y.mp3
+PART = dict(_PO); PART.update({1: _PO["1a"], 2: _PO["2a"], 3: _PO["3"], 4: _PO["4"], 5: _PO["5"], 6: _PO["6a"], 7: _PO["7a"], 8: _PO["8"]})   # vo_y.mp3; also "2b2", "D1".."T2"
+PORDER = [1, "2b2", "D1", "D2", "D3", 3, "Y1", "Y2", "Y3", 4, 5, 6, "6b", 7, "7b", "T1", "T2", 8]   # VO order (TEST=<label> stops there)
 _CUR = [0.0]
 def A(phrase, after=None, end=False, win=100):
     """First match of `phrase` at/after the running cursor; tolerant of whisper misspellings."""
@@ -169,7 +170,7 @@ def timeline():
         d = dict(v); d["T"] = round(FT(v["t"]), 3); seq.append(d)
     for s in SOUNDBITES:
         seq.append(dict(T=round(SB_START(s), 3), src=s["src"], ss=round(s["ss"] - PAD, 3), tag=s["tag"], sb=1, _sbend=round(s["ss"] + s["dur"], 3),
-                        **{k: s[k] for k in ("vsrc", "vss", "quote", "who", "crop", "name", "subs", "tr", "subfix") if k in s}))
+                        **{k: s[k] for k in ("vsrc", "vss", "quote", "who", "crop", "name", "subs", "tr", "subfix", "lb") if k in s}))
     seq.sort(key=lambda x: x["T"])
     # no flash cuts: drop any non-soundbite shot shorter than 0.9 s (the previous shot runs on instead)
     keep = []
@@ -182,7 +183,7 @@ def timeline():
     last = SOUNDBITES[-1] if SOUNDBITES else None
     if last and last["t"] >= VO_END - 0.3: end = SB_START(last) + last["dur"] + 2 * PAD + 3.0   # hold, then fade to black
     if os.environ.get("TEST"):   # style test: stop at the start of part TEST (+2 s)
-        end = FT(PART[int(os.environ["TEST"])]) + 2.0; seq = [x for x in seq if x["T"] < end - 0.3]
+        _k = os.environ["TEST"]; end = FT(PART[int(_k) if _k.isdigit() else _k]) + 2.0; seq = [x for x in seq if x["T"] < end - 0.3]
     # keep cuts every 2-5 s: split any non-soundbite shot longer than 6 s into parts, jumping ahead in the same clip
     split = []
     for i, x in enumerate(seq):
@@ -300,6 +301,8 @@ def render_shot(i, sh, T1, OV):
         if sh.get("bw"): base += ",hue=s=0.15,eq=contrast=1.08:brightness=-0.02"   # muted, not full B&W
         if sh.get("blur"): base += ",gblur=sigma=18,eq=brightness=-0.12"
         if sh.get("flash"): base += ",fade=t=in:st=0:d=0.35"   # soft fade-in from black instead of a white flash
+    if sh.get("lb") or (not sb and slow < 1):   # cinematic 2.39:1 matte on slow-motion moments and natural-sound beats
+        base += ",drawbox=x=0:y=0:w=iw:h=138:color=black@1:t=fill,drawbox=x=0:y=ih-138:w=iw:h=138:color=black@1:t=fill"
     vf = [base + ",fps=24,format=yuva420p[b0]"]; k = 0
     if not sb or True:
         k = 1; ins += ["-loop", "1", "-t", f"{dur:.3f}", "-i", tag_png(sh.get("tag", ""))]
@@ -419,7 +422,7 @@ def make_sfx(kind, seed):
 def bed(path, t0, t1, vol, end, fin=1.5, fout=2.5, offset=0.0):
     if t0 >= end - 0.5: return None
     t1 = min(t1, end)
-    out = f"{R}/bed_{os.path.basename(path)}_{t0:.1f}.wav"; L = t1 - t0; dl = int(t0 * 1000)
+    out = f"{R}/bed_{os.path.basename(path)}_{t0:.1f}_{offset:.0f}.wav"; L = t1 - t0; dl = int(t0 * 1000)
     run(["ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-ss", str(offset), "-i", path, "-t", f"{L:.2f}", "-af",
          f"volume={vol},afade=t=in:st=0:d={fin},afade=t=out:st={max(0, L - fout):.2f}:d={fout},adelay={dl}|{dl},apad=whole_dur={end:.2f}",
          "-ar", "48000", "-ac", "2", out]); return out
@@ -475,10 +478,15 @@ def stage_audio():
     shots, ov, end = TL(); vo = vo_track(end)
     Pt = {k: FT(v) for k, v in PART.items()}
     MU = f"{P}/music"   # own score M1-M4 (ElevenLabs music, flow vjTsiBPXB7OV1ZQQlLkN)
-    beds = [bed(f"{MU}/M1.mp3", 0, Pt[3] + 0.4, 0.46, end, 1.0, 1.5),
-            bed(f"{MU}/M2.mp3", Pt[3] - 0.2, Pt[5] + 0.4, 0.45, end, 0.8, 1.5),
+    # one track per chapter (M5-M7 added for the 10-12 min cut: Deriba, the walk-on, the text + 2028)
+    beds = [bed(f"{MU}/M1.mp3", 0, Pt["D1"] + 0.4, 0.46, end, 1.0, 1.5),
+            bed(f"{MU}/M5.mp3", Pt["D1"] - 0.2, Pt[3] + 0.4, 0.45, end, 0.8, 1.5),
+            bed(f"{MU}/M2.mp3", Pt[3] - 0.2, Pt["Y1"] + 0.4, 0.45, end, 0.8, 1.5),
+            bed(f"{MU}/M6.mp3", Pt["Y1"] - 0.2, Pt[4] + 0.4, 0.45, end, 0.8, 1.5),
+            bed(f"{MU}/M2.mp3", Pt[4] - 0.2, Pt[5] + 0.4, 0.45, end, 0.8, 1.5, offset=45.0),
             bed(f"{MU}/M3.mp3", Pt[5] - 0.2, Pt[7] + 0.4, 0.45, end, 0.8, 1.5),
-            bed(f"{MU}/M4.mp3", Pt[7] - 0.2, end, 0.48, end, 0.8, 3.5)]
+            bed(f"{MU}/M4.mp3", Pt[7] - 0.2, Pt["T1"] + 0.4, 0.48, end, 0.8, 1.5),
+            bed(f"{MU}/M7.mp3", Pt["T1"] - 0.2, end, 0.48, end, 0.8, 3.5)]
     beds = [b for b in beds if b] + amb_beds(end)
     S_ = sfx_plan(shots, ov)
     ins, fl = [], []; nb = len(beds); base = 2 + nb

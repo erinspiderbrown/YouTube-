@@ -141,6 +141,8 @@ The user said viewers notice the AI voice and that it "doesn't really sound like
 - Composio's own YouTube upload (`YOUTUBE_MULTIPART_UPLOAD_VIDEO`) shares a daily upload quota that is usually used up; don't rely on it.
 - **Upload-Post's free plan allows 10 uploads a month** (hit on 17 Nov 2026). When it refuses, upload with `YOUTUBE_MULTIPART_UPLOAD_VIDEO` (privacy private) right after its quota resets at 08:00 UTC, then set `publishAt` and the thumbnail with vidIQ.
 
+- **Length (user, 6 Dec 2026): every YouTube video is at least 8 minutes** (the Yaseen 2:03 video: 10–12 min). Reach it with real content (more story, soundbites), never padding.
+
 - **Titles (user, 20 Nov 2026): short, simple, to the point** (e.g. "Is Rocky Hansen About To Get EXPOSED?"). No long two-part titles with "..." setups.
 
 - **Evergreen topics (user, 5 Dec 2026):** when the user asks for a new viral video, pick evergreen stories (classic prodigy downfalls, "What Went Wrong?", legends) over news of the week, and check the channel's full upload list first so nothing is repeated (Erriyon Knighton is already done).
