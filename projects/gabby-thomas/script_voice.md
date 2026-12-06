@@ -1,7 +1,7 @@
 # Gabby Thomas: "the fall off" clone-voice script v1 (Erin Brown Real recipe)
 
 Stance (user, Dec 5): it's over for her. The Paris gold came with the best women missing; she can't break 21.8 outside Eugene; her one fast time outside Oregon came on a tailwind in a first-year Texas A&M meet; MJW ran away from her at the Ultimate; online she's a hypocrite who plays the victim (user's opinion).
-Facts from research.md. Inconvenient facts said once, plainly: Julien Alfred ran and took silver 0.25 back; the Lone Star wind was +0.7, legal. "Fraudulent" and "Karen" stay the user's opinion.
+Facts from research.md. Inconvenient facts said once, plainly: Julien Alfred ran and took silver 0.25 back; the Lone Star wind was +0.7, legal. "Fraudulent" stays the user's opinion. Karen/TeeTee dropped (user, Dec 6).
 No place names except Eugene (the claim needs it) and Texas A&M (a school). No "y'all"/"bruh".
 [SB ...] = a real soundbite with its own sound.
 
@@ -61,7 +61,7 @@ But da man was heckling at da men's races too. Dat's what he do, he do it at eve
 [SB: his "Gabby Thomas lies" video: "saying that I followed her around the stadium ... all lies" / "I talk to all the fans, talk to the athletes ... boo the ones that I want to boo"]
 
 ## Part 14
-And she always da victim. A fan yell somethin' at her, he a weirdo. Somebody talk 'bout her times, she act like it's harassment. Every time somebody bring up facts, she turn it into somebody bullyin' her. And it ain't just me. Twenty twenty-three, after da relay girls won gold at worlds, TeeTee Terry posted da team picture and cropped Gabby right out of it. Word around track was TeeTee called her a Karen on Twitter. And da story out of relay camp was Gabby and da Star Athletics group damn near got into it over who was gon' run da relay. Now dat part da rumor, but when your own teammates cuttin' you out da picture, dat tell you somethin'. Her own peers think she a Karen. Somethin' don't go her way, she want da manager.
+And dat's how it always go wit' her. A fan yell somethin' at her, he a weirdo. Somebody talk 'bout her times, she act like it's harassment. I talk 'bout her races, I'm obsessed. Every time somebody bring up facts, she turn it into somebody bullyin' her. Somethin' don't go her way, it's always somebody else fault.
 
 ## Part 15
 So here da truth. Gabby Thomas won one Olympics wit' da best women missin', her best times live in one stadium, and da one time a real sprinter ran at her full speed, she got left. Melissa da best in da world now, Julien Alfred runnin' twenty-one fifty-one, and Gabby out here runnin' twenty-one eighties and fightin' wit' people online. Da fall off already happened. It's over.
