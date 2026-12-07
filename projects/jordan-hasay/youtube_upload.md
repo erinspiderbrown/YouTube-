@@ -8,3 +8,4 @@
 - Upload-Post: 0/10 left for December.
 - TikTok (Erin Spider Brown): vidIQ post 98af4c29 (media 6899e2c1, vertical Jordan_Hasay_TikTok.mp4 with tiktok_cover.jpg on the first 1.2 s), published 7 Dec ~15:02 UTC, public, comments on, music confirmed; caption starts #5MinutePlus.
 - YouTube went public 13:00 UTC 7 Dec.
+- TikTok live: https://www.tiktok.com/@erinspiderbrown/video/7716578343683968270
