@@ -44,3 +44,9 @@ Opinions in this video are mine, drawn from the public record shown on screen. J
 
 ## Tags
 Jordan Hasay, Jordan Hogan, where did Jordan Hasay go, what happened to Jordan Hasay, Jordan Hasay Chicago Marathon, Jordan Hasay 2:20:57, Nike Oregon Project, Alberto Salazar, Oregon Ducks track, Foot Locker cross country, high school phenom, American marathon, Boston Marathon 2017, Deena Kastor, Mary Cain, Olympic Marathon Trials 2020, running documentary, track and field
+
+## TikTok
+- Vertical: `make_tiktok.sh` (blurred background, 16:9 centred, `tiktok_cover.jpg` on the first 1.2 s). Cover from the user's thumbnail photo: `make_tiktok_cover.py`.
+- Caption:
+
+#5MinutePlus At 16 she ran 4:14.50 at the Olympic Trials. At 26 she ran 2:20:57, the 2nd fastest American woman ever. Then 3 miles into the 2019 Chicago Marathon she stepped off the course and never made an Olympic team. Where did Jordan Hasay go? #JordanHasay #Marathon #TrackAndField #Running #WhatHappened
