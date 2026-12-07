@@ -1,7 +1,7 @@
 """Captions for the Hasay video: VO whisper words (fixed spellings), short cues, mapped onto the final timeline (soundbites inserted)."""
 import json, re, hasay_build as B
 B.TL()
-FIX = [("Jordan Hussein", "Jordan Hasay"), ("Jordan Hussey", "Jordan Hasay"), ("2 2057", "2:20:57"), ("two 2057", "2:20:57"), ("4 14 50", "4:14.50"),
+FIX = [("and Back when", "and Galen Rupp, back when"), ("In pen, and then", "In pen. And then"), ("Jordan Hussein", "Jordan Hasay"), ("Jordan Hussey", "Jordan Hasay"), ("2 2057", "2:20:57"), ("two 2057", "2:20:57"), ("4 14 50", "4:14.50"),
        ("before 14,", "4:14,"), ("Yousada Ban", "USADA bans"), ("Dina Kaster than", "Deena Kastor"), ("Mary Kane", "Mary Cain"), ("223 flat", "2:23 flat"),
        ("225 top", "2:25, top"), ("237 .57,", "2:37:57,"), ("Semi -final", "Semi-final"), ("Four time All -American", "4-time All-American"),
        ("low -key", "low-key"), ("10 ,000", "10,000"), ("saying road", "saying wrote"), ("to be a shining", "'To Be A Shining"), ("star.", "Star.'"),
