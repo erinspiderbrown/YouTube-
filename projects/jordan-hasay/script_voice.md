@@ -1,65 +1,67 @@
-# Jordan Hasay: "Where Did Jordan Hasay Go?" clone-voice script v1 (Erin Brown Real recipe)
+# Jordan Hasay: clone-voice script v2 (ElevenLabs "Erin Brown Real")
 
-Stance: she was the most hyped American girl distance runner of her generation, and she did come through once (2:20:57). Then her body broke down in the Salazar years and she never got an Olympics. The opinion: that system did her wrong. It stays the user's opinion ("I really feel like"), since no source says Salazar caused her injuries.
-Facts come from research.md. Inconvenient fact, said once: she did run 2:20:57, and she's happy now (married, coaching, a son).
-No "y'all" or "bruh". Few place names: Boston and Chicago are race names. Years and times are written as words for the clone.
-[SB ...] marks a real soundbite with its own sound. Target: ~1,500 words of VO plus ~12 soundbites, 10+ min.
+User, Dec 7: "don't make it super proper, use my normal dialect. All the scripts follow the same structure, they say the same things. Really switch it up, give it a new feel."
 
-[COLD OPEN SB: 2008 Trials, the crowd chanting "Go to Oregon" as the 16-year-old finishes (fan or archive footage, no NBC)]
+New shape for this one, not used on the channel before: **out of order, built like a mystery.**
+1. Start in the middle of the worst moment (Chicago 2019, she stops at 5K) with no explanation.
+2. Rewind to the 16-year-old, so the viewer knows what was lost.
+3. Run the peak and the fall as one stretch.
+4. Come back to the cold-open moment, now that the viewer understands it.
+5. End on where she is now, a quiet, open ending. No "fair one time" chapter, no "break it down" setup, no comments ask.
+
+Phrases dropped because they repeat across recent scripts: "I ain't gon' hold you", "I'ma break down", "here go da thing", "to be fair one time", "start from da beginnin'", "dat's da moment", "da talent was real", "on paper".
+Facts come from research.md. Years and times are written as words. No "y'all"/"bruh". Boston and Chicago are race names.
+[SB ...] = a real soundbite with its own sound.
+
+[COLD OPEN, picture only: Chicago 2019 start, elite women going out; hold on a runner pulling to the side]
 
 ## Part 1
-A sixteen year old girl ran so fast at da Olympic Trials dat a whole stadium started chantin' at her to come to dey school. Her name Jordan Hasay, and back then everybody was sure she was gon' be da next great American distance runner. Not maybe. Sure. Everybody in track knew her name before she could even drive. And then fifteen years later, she ain't got no Olympics, no world medals, and most people who used to watch track can't even tell you what happened to her. I ain't gon' hold you, dis one of da saddest ones I done covered, 'cause da talent was real. So I'ma break down how da girl everybody said was gon' run in da Olympics just kinda disappeared.
+Three miles. Dat's all she made it. October twenty nineteen, Chicago Marathon, and da second fastest American woman in history just step off da course and stop. Two years before, on dis exact same course, she ran two twenty fifty-seven and folks was talkin' 'bout her like she already had a Olympic medal. Now she can't even get to mile four. And da crazy part, it wasn't even da worst thing that happened to her dat month. To get why dis hurt so bad, you gotta see who she was at sixteen.
 
 ## Part 2
-Start from da beginnin'. Before she even got to high school, she already broke da Junior Olympics record in da fifteen hundred twice. Then as a freshman she won Foot Locker, da high school cross country nationals, against girls three and four years older than her. Came back her senior year and won it again. She the first girl ever to win her Foot Locker regional four times. Every meet she showed up to, people was there just to watch her.
+Jordan Hasay was what everybody call a phenom, and I don't use dat word a lot. Lil girl win da Foot Locker high school cross country nationals as a freshman, beatin' seniors, and then come back and win it again her senior year. Before high school she already done broke da Junior Olympics record in da fifteen hundred, twice. Wherever she raced, folks pulled up just to see her run, like she was a celebrity, and she wasn't even old enough to drive yet.
 
 ## Part 3
-Then come twenty oh eight. She sixteen years old, and she ain't runnin' against high schoolers no more, she at da Olympic Trials wit' grown professional women. And in da semi she run four fourteen fifty. National high school record, broke da old one by almost two seconds. Made da final. Da only high schooler in it. And dat's when da crowd started chantin' "go to Oregon" at a teenager. She finished tenth in da final, but nobody cared 'bout dat. Track and Field News made her da high school girl athlete of da year. Unanimous.
+Then twenty oh eight, Olympic Trials. She sixteen, and she out there in da fifteen hundred wit' grown women who run for a livin'. Semi final, she run four fourteen fifty, and dat's da national high school record, she broke da old one by almost two whole seconds. She da only high schooler in da final. And while she comin' across da line, da whole stadium start chantin' at her.
 
-[SB: Hasay as a teen, interview about the Trials (fan / local news / her own channel)]
+[SB: 2008 Trials crowd, "Go to Oregon!" (fan/archive audio, no NBC)]
 
 ## Part 4
-And she did go to Oregon. And to be fair, she was good there. She won a national title indoors, she helped da Ducks win dey first cross country title in twenty-five years, she the first woman ever to be All-American four times in cross country. Today she in dey Hall of Fame. But here go da thing. She was supposed to be unbeatable, and in college she was more like top three. Third, second, third at cross country nationals. Third in da five thousand her last race. Good. Real good. But da girl who ran four fourteen at sixteen? She ain't really get much faster on da track after dat. And dat's da first sign somethin' was off.
+Can you imagine bein' sixteen and a whole stadium beggin' you to come to dey school? So of course she went. And she was good at Oregon, she won a national title indoors, she helped da Ducks win dey first cross country national title in twenty-five years, four time All-American in cross country, first woman to ever do dat. She in dey Hall of Fame now. But lowkey she wasn't winnin' like everybody thought. Third, second, third at nationals. She just wasn't runnin' away from people no more, and da four fourteen she ran at sixteen, she barely got faster than dat da whole time.
 
 ## Part 5
-Da day of her last college race, Nike signed her. And she went straight to da Nike Oregon Project. Alberto Salazar. Da most famous coach in America back then, Mo Farah, Galen Rupp, all dem. On paper, dat's da best place on earth for a young distance runner. And at first it kinda looked like it. She made da world championship team in da ten thousand her first year. But then da injuries started. Plantar fasciitis, tendinitis, she pulled out of nationals. Twenty sixteen, Olympic year, she finished thirteenth in da five thousand and ninth in da ten at da Trials. No Rio. Da girl dey said was gon' be da next one missed da Olympics before she even turned twenty-five.
+Da same day she ran her last college race, Nike signed her. Straight to da Nike Oregon Project wit' Alberto Salazar, da coach wit' Mo Farah and Galen Rupp, back when everybody thought dat was da best group in da world. First year, she make da world championship team in da ten thousand. Then da injuries start showin' up. Plantar fasciitis, tendinitis, she pull out of nationals. Twenty sixteen Trials she thirteenth in da five and ninth in da ten, and Rio come and go without her. She twenty-four.
 
 ## Part 6
-And then in November twenty sixteen, her mom died. Out of nowhere. Fifty-six years old. Her mom was a swimmer, and she was Jordan first trainin' partner, da one who got her into runnin' in da first place. And what Jordan did next is da reason I respect her. She moved up to da marathon, and her very first one was Boston. April twenty seventeen. She finished third, two twenty-three flat. Fastest debut by an American woman ever. Beat da old record by almost three minutes.
+And dat November her mama passed. Outta nowhere, fifty-six years old. Her mama was a swimmer, and she was da one who used to go run wit' Jordan when she was little, her first trainin' partner. So what Jordan do? She go run a marathon. Her first one ever, Boston, April twenty seventeen, and she come in third in two twenty-three flat, fastest debut by an American woman ever, by almost three minutes.
 
-[SB: Hasay after Boston 2017: "It's definitely for her ... I love her so much. She'll always be with me." (WBZ/CBS, not NBC)]
+[SB: Hasay after Boston 2017: "It's definitely for her ... I love her so much. She'll always be with me." (WBZ/CBS)]
 
 ## Part 7
-Six months later, she went to Chicago. She wrote her mom sayin' on da inside of her shoe. "To be a shining star." And she ran two twenty fifty-seven. Third place. Second fastest American woman in history. Only Deena Kastor ever ran faster. She broke Joan Benoit Samuelson course record. Dat's da moment. Dat's da Jordan Hasay everybody was waitin' on since she was sixteen. She twenty-six, she just ran two twenty, and da next Olympics was a little over two years away. Everybody, and I mean everybody, had her on dat team.
+Six months later, Chicago. She got her mama sayin' wrote on da inside of her shoe, "To be a shining star," and she go out there and run two twenty fifty-seven. Only Deena Kastor done ever ran faster as a American woman. She took Joan Benoit Samuelson course record. Twenty-six years old, and da next Olympics was 'bout two years out, so everybody had her on dat team already. In pen.
 
-[SB: Hasay after Chicago 2017 on her mom / the shoe (CBS/ABC local or LetsRun interview)]
+[SB: Hasay after Chicago 2017, about her mom and the shoe]
 
 ## Part 8
-And dat's where it fall apart. April twenty eighteen, da night before Boston, she pull out. Da MRI showed a stress reaction in her heel. Then she pull out of Chicago too. Now it's a fracture in da heel bone. Two big marathons in five months, gone. She ain't even get to da startin' line. She came back to Boston in twenty nineteen and ran two twenty-five twenty, third again, top American. So people was like, okay, she back. She just needed time.
+And den her body just start givin' out on her. Night before Boston twenty eighteen, she pull out, stress reaction in her heel. Few months later she pull out of Chicago, and now it's a straight up fracture, in da heel bone. She came back to Boston da next year and ran two twenty-five, top American, and everybody was like okay, she good, she back. She wasn't back.
 
 ## Part 9
-But then September thirtieth, twenty nineteen. USADA banned Alberto Salazar for four years. A week and a half later, Nike shut da whole Oregon Project down. Her coach, her team, gone overnight. And Chicago was two weeks after da ban. She lined up, and she ain't make it past five K. Da MRI showed she tore two out of da three tendons in her hamstring. Two out of three. Dat's da type of injury dat take people years to come back from, and da Olympic Trials was four months away.
+September thirtieth, twenty nineteen, USADA ban Salazar four years. Not even two weeks later Nike shut da whole Oregon Project down, so her coach and her team just gone, like dat. And Chicago was two weeks after da ban.
 
-[SB: Hasay at 2019 Chicago media day on the Salazar ban (LetsRun interview)]
+[SB: Hasay at 2019 Chicago media day, on having no contact with Salazar since the ban]
 
 ## Part 10
-And da same fall, Mary Cain came out in da New York Times and told everybody what it was like in dat same program. Da pressure to be thinner, da broken bones, she said she had five. Now I'ma be clear, Mary was talkin' 'bout herself, and Jordan ain't never said nothin' like dat 'bout her own time there. Dat's a fact. But I really feel like you can't ignore it. A young girl walk in dere healthy, and a few years later her bones keep crackin'. Heel stress reaction, heel fracture. Dat ain't normal for somebody in dey twenties.  Dat's just my opinion, but I don't think dat program was built for young women.
+So now you know what you was lookin' at in da beginnin'. Dat's her steppin' off at three miles. She tore two of da three tendons in her hamstring, two out of three, and da Olympic Trials was four months away. Dat fall Mary Cain came out in da New York Times talkin' 'bout her own time in dat same group, da pressure to get thinner and da bones she broke. Jordan ain't never said nothin' like dat 'bout herself, and I wanna be clear on dat. But you got a girl who came in dere healthy and a few years later her heel bone crackin', and I really feel like dat ain't no coincidence. Dat's me talkin', dat ain't a fact.
 
 [SB: Mary Cain, NYT Op-Doc: "I was caught in a system designed by Alberto and endorsed by Nike"]
 
 ## Part 11
-February twenty twenty, da Olympic Marathon Trials. Four months after tearin' dat hamstring, she lined up anyway. And it was hard to watch. Hamstring, back, everything hurtin'. She finished twenty-sixth. Two thirty-seven fifty-seven. Seventeen minutes slower than her best. Da woman who was supposed to make dat team easy was jus' tryna finish. And she did finish. I'll give her dat, she gutted it out. But dat was it. Dat was da last real shot.
+She still showed up to da Trials. February twenty twenty, hamstring messed up, back messed up, and she out there anyway, and she finish twenty-sixth in two thirty-seven fifty-seven, seventeen minutes off her best. And dat's da last time most people seen Jordan Hasay in a real race. Ain't no retirement, ain't no last lap, nobody gave her flowers. Every year somebody on da forums ask is she ever comin' back, and nobody know.
 
 ## Part 12
-After dat, you barely seen her race again. Every year people on da forums asking, is Jordan Hasay ever gon' race again? Is she hurt? Is she retired? Nobody knew. Her name pop up on a start list, and then she pull out. Da girl everybody knew at sixteen just kinda faded away, and most fans ain't even notice when it happened. No retirement race. No farewell. Just gone.
+She Jordan Hogan now. Got married in twenty twenty-three, moved out east, started a coachin' business wit' her husband, and in twenty twenty-five she had a baby boy. When she talk on podcasts she sound happy, and she still say she ain't retired, she just stepped back.
+
+[SB: Hogan on a podcast about stepping back, not retiring (audio over photos)]
 
 ## Part 13
-Now here's da part where I gotta be fair one more time. She doin' good. In twenty twenty-three she got married, she Jordan Hogan now, and she started her own coachin' business wit' her husband, helpin' other runners. In twenty twenty-five she had a son. She talk on podcasts 'bout it, and she sound happy. She say she stepped back, but she ain't retired. So dis ain't one of dem stories where da person life fell apart. Her life is fine. It's her career dat never got finished.
-
-[SB: Hogan on a podcast about stepping back / not retiring (Ali on the Run, audio over photos)]
-
-## Part 14
-And dat's what get me. Fastest debut ever by an American woman. Two twenty fifty-seven, second fastest ever at da time. She did dat at twenty-six, while grievin' her mom. Ain't no tellin' what she run at twenty-nine, thirty, wit' a healthy body and a coach who ain't get banned. She never ran a single Olympics. Not one. And I really feel like she got let down by da people who was supposed to protect her. Da talent came through. Da system ain't.
-
-## Part 15
-So dat's what happened to Jordan Hasay. Not a choke artist. Not lazy. Da girl a whole stadium begged to come to Oregon gave dem everything she had, and her body ran out before her talent did. And to me, dat's worse than if she never was good at all. And if she ever do come back for one more marathon, I'm gon' be right there watchin'.
+And I'm happy for her, for real. But I can't stop thinkin' 'bout dat sixteen year old wit' a stadium chantin' at her, and how da one time her body let her really go, she ran two twenty fifty-seven grievin' her mama. She never made one Olympic team. Not one. Somebody wit' dat kinda talent is supposed to have a whole career, and she got like six months of it. If she ever do line up for one more, I'ma be watchin'.
