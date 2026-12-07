@@ -329,7 +329,7 @@ def render_shot(i, sh, T1, OV):
     if sh.get("subs"):
         ws = sub_words(sh.get("_asrc", src), sh.get("_ass", sh["ss"]), dur, sh.get("_sbend"), sh.get("subfix"))
         if ws:
-            mov = ov_mov(("subs", ws), dur); k += 1; ins += ["-i", mov]
+            mov = ov_mov(("subs", ws) if sh["subs"] == 1 else ("subs", ws, 44, 96), dur); k += 1; ins += ["-i", mov]
             vf.append(f"[{k}:v]setpts=PTS-STARTPTS,format=rgba[o{k}];[b{k - 1}][o{k}]overlay=0:0:eof_action=pass[b{k}]")
     if vsb and sh.get("quote"):
         mov = ov_mov(("quote", sh["quote"], sh.get("who", ""), sh.get("qtone", "ice")), dur); k += 1; ins += ["-i", mov]

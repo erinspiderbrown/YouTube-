@@ -25,9 +25,9 @@ SB_LIST = [  # ((insert before phrase, part), src, a, b, credit[, opts])
     (("that same summer", "5a"), KEE4, 36.95, 65.35, TAGS[KEE4], dict(raw=1, subs=1)),          # "so much fun to watch ... total control"
     (("that same summer", "5a"), KEE4, 73.2, 78.35, TAGS[KEE4], dict(raw=1, subs=1)),           # "by about 10 yards"
     (("that same summer", "5a"), KEE4, 144.85, 149.6, TAGS[KEE4], dict(raw=1, subs=1, name=(CN, "Dunbar High School", "ESPN · June 1990"))),
-    (("so everybody already", "5b"), SUN, 99.6, 109.6, TAGS[SUN], dict(raw=1, subs=1)),        # "most decorated junior athlete ever"
+    (("so everybody already", "5b"), SUN, 99.6, 109.6, TAGS[SUN], dict(raw=1, subs=2)),        # "most decorated junior athlete ever"
     (("went to ohio state", "6a"), KEE, 95.75, 106.3, TAGS[KEE], dict(raw=1, subs=1, name=(CN, "age 18", "ESPN · June 1990"))),
-    (("and by 1992", "6a"), SUN, 25.35, 35.1, TAGS[SUN], dict(raw=1, subs=1, name=(CN, "Ohio State freshman", "ESPN · January 1991"))),
+    (("and by 1992", "6a"), SUN, 25.35, 35.1, TAGS[SUN], dict(raw=1, subs=2, name=(CN, "Ohio State freshman", "ESPN · January 1991"))),
     (("and by 1992", "6a"), SUN, 184.95, 192.2, TAGS[SUN], dict(raw=1, subs=1)),               # "Antonio McKay beating the upstart"
     (("that summer he wore", "10"), WUG, 73.55, 78.85, TAGS[WUG], dict(raw=1, subs=1)),       # "feels lucky to be alive"
     (("less than 3 weeks", "11a"), WUG, 137.1, 149.85, TAGS[WUG], dict(raw=1, subs=1)),       # "runs with such inspiration after all he's been through"
@@ -132,9 +132,9 @@ def edl(a, S, O, number, title, name, quote, date, chapter, PART):
     t = a("chris ran 2023", PART["11b"] - 0.5); number(t + 0.4, 3.6, "20.23", "200 m · lifetime best", "Zurich · Aug 4, 1993 · 3rd, ahead of Marsh")
     t = a("national indoor title", PART["12a"] - 0.5); O(t, 3.2, ("title", "USA Indoor Championships · 1994", "200 m national champion"))
     t = a("he took a job as", PART["12b"] - 0.5); O(t, 3.2, ("title", "Wilberforce University · Ohio", "Assistant track coach"))
-    t = a("then may 1998", PART["13"] - 0.5); O(t + 0.6, 3.2, ("date", "May 1998", "Arrested · Dayton, Ohio", "red"))
+    t = a("then may 1998", PART["13"] - 0.5); O(t + 3.6, 3.2, ("date", "May 1998", "Arrested · Dayton, Ohio", "red"))
     t = a("january 1999", PART["14a"] - 0.5); O(t, 3.6, ("date", "January 8, 1999", "Montgomery County Common Pleas Court", "red"))
-    t = a("seven counts", PART["14a"] - 0.5); O(t, 4.6, ("title", "Verdict · guilty", "7 counts rape of a child under 13, 1 count felonious sexual penetration", "red"))
+    t = a("seven counts", PART["14a"] - 0.5); O(t, 4.6, ("title", "7 counts rape of a child under 13 · 1 count felonious sexual penetration", "Guilty", "red"))
     SFX(a("the jury came back", PART["14a"] - 0.5) + 1.2, "door", 0.38)
     t = a("40 years to life", PART["14b"] - 0.5); RN(t, 3.4, "40", "years to life", "sentenced Feb 12, 1999")
     t = a("in 2006 he told", PART["15a"] - 0.5); O(t + 0.5, 3.2, ("title", "Dayton Daily News · 2006", "Interview from prison"))

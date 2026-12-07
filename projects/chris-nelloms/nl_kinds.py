@@ -123,7 +123,7 @@ def title(t, dur, kicker, headline, color="amber"):
     return im
 
 # ---------------------------------------------------------------- soundbite subtitles (lower centre, phrase at a time)
-def subs(t, dur, words, size=44):
+def subs(t, dur, words, size=44, y=930):
     im = blank()
     if not words: return im
     f = syne(size, 600); d = ImageDraw.Draw(im)
@@ -136,7 +136,7 @@ def subs(t, dur, words, size=44):
     for gr in groups:
         if gr[0][1] - 0.1 <= t <= gr[-1][2] + 0.6: g = gr
     if g is None: return im
-    txt = " ".join(x[0] for x in g); tw = d.textlength(txt, font=f); x = (W - tw) / 2; y = 930
+    txt = " ".join(x[0] for x in g); tw = d.textlength(txt, font=f); x = (W - tw) / 2
     shade = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(shade).rounded_rectangle((x - 30, y - 16, x + tw + 30, y + size + 22), 10, fill=(0, 0, 0, 120))
     im.alpha_composite(shade.filter(ImageFilter.GaussianBlur(14)))
     for w_, s, e in g:
