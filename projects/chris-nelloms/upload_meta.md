@@ -1,7 +1,7 @@
 # Upload metadata — Chris Nelloms
 
-**Title:** What Happened To Chris Nelloms?
-(alt: America's Best High School Athlete... What Went Wrong?)
+**Title:** America's Best High School Athlete Ever... What Went Wrong?
+(chosen by the user, 7 Dec 2026)
 
 **Thumbnail:** thumbnail.jpg (1280x720), thumbnail_HD.jpg — "WHERE DID HE GO?" / AMERICA'S BEST · 1990
 
