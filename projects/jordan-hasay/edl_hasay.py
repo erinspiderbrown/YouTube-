@@ -26,7 +26,7 @@ GREEN = "colorbalance=rm=0.10:gm=-0.14:bm=0.06:rs=0.04:gs=-0.06:bs=0.03,eq=satur
 CROPS_ = {C19: RWC, "chi19r": RWC, RW19: RWC, C17: "crop=iw*0.9:ih*0.82:iw*0.05:0", "chi17hl2": "crop=iw*0.9:ih*0.82:iw*0.05:0",
           WBZ: "crop=iw:ih*0.80:0:0", B19: "crop=iw:ih*0.86:0:0", KSBY: "crop=iw*0.80:ih*0.80:iw*0.05:ih*0.03",
           VAL: GREEN + ",crop=iw*0.9:ih*0.9:iw*0.05:ih*0.05", FL8: "crop=iw*0.9:ih*0.88:iw*0.02:ih*0.08", FL6: "crop=iw*0.92:ih*0.9:iw*0.04:ih*0.06",
-          BPC: "crop=iw*0.5:ih*0.55:iw*0.25:ih*0.12", AW: "crop=iw*0.62:ih*0.62:iw*0.19:ih*0.2", NYT: "crop=iw:ih*0.80:0:ih*0.10"}
+          BPC: "crop=iw*0.5:ih*0.55:iw*0.25:ih*0.12", AW: "crop=iw*0.62:ih*0.62:iw*0.19:ih*0.2,colorbalance=rs=0.18:gs=-0.2:bs=-0.06:rm=0.16:gm=-0.22:bm=-0.02:rh=0.08:gh=-0.12:bh=-0.04,eq=saturation=0.75:contrast=1.05", NYT: "crop=iw:ih*0.80:0:ih*0.10"}
 WBOX = "crop=iw*0.49:ih*0.53:0:ih*0.05"                # WBZ 2017: her interview box, not the race picture or the ticker
 AWSL = "crop=iw*0.72:ih*0.8:iw*0.12:ih*0.1"          # USATF 2008 youth athlete slide
 LAND = set()
@@ -60,7 +60,7 @@ BEATS = {
            ("and folks was talking", "ph_04", 0.0, {})],
     "1b": [("now she cant even", CFAN, 420.0, BWS), ("and the crazy part", NYT, 92.0, BW), ("to get why this", FL8, 98.0, SL),
            ("was at 16", AW, 89.0, dict(crop=AWSL, slow=0.5))],
-    "2a": [("jordan hussein was what", VAL, 64.0, {}), ("that word a lot", VAL, 86.0, SL), ("little girl went to", FL6, 302.0, {}),
+    "2a": [("jordan hussein was what", VAL, 64.0, {}), ("that word a lot", VAL, 86.0, SL), ("little girl went to", FL6, 324.0, {}),
            ("a freshman beating seniors", FL6, 455.0, {}), ("and then come back", FL8, 100.0, SL), ("her senior year", FL8, 120.0, {})],
     "2b": [("before high school she", VAL, 108.0, {}), ("twice", VAL, 128.0, SL), ("wherever she raced folks", VAL, 150.0, {}),
            ("she was a celebrity", FL8, 274.0, {}), ("and she wasnt even", GRAD, 153.0, SL)],
@@ -82,10 +82,10 @@ BEATS = {
            ("and she was the", FL6, 1500.0, BWS), ("her first training partner", GRAD, 284.0, BW)],
     "6b": [("she go run a", "ph_00", 0.0, {}), ("her first one ever", WBZ, 115.0, {}), ("and she come in", "ph_04", 4.0, {}),
            ("fastest debut by an", "ph_05", 0.0, {}), ("by almost three minutes", "ph_02", 0.0, {})],
-    "7a": [("six months later chicago", C17, 0.0, {}), ("she got her mama", C17, 7.5, BL), ("and she go out", C17, 21.5, {})],
-    "7b": [("only dina", C17, 28.5, {}), ("she took joan benoit", C17, 36.0, {}), ("26 years old and", RW19, 82.0, {}),
+    "7a": [("six months later chicago", C17, 3.0, {}), ("she got her mama", C17, 7.5, BL), ("and she go out", C17, 21.5, {})],
+    "7b": [("only dina", C17, 28.5, {}), ("she took joan benoit", C17, 36.0, {}), ("26 years old and", RW19, 101.0, {}),
            ("so everybody had her", C19, 54.0, SL)],
-    "8":  [("night before boston 2018", RW19, 100.0, BW), ("few months later she", C17, 50.0, BW), ("and now its a", RW19, 86.0, BWS),
+    "8":  [("night before boston 2018", RW19, 100.0, BW), ("few months later she", C17, 50.0, BW), ("and now its a", RW19, 104.0, BWS),
            ("she came back to", B19, 1.0, {}), ("american", "ph_01", 0.0, {}), ("she back", B19, 140.0, {}),
            ("she wasnt back", B19, 60.0, dict(bw=1, slow=0.5))],
     "9":  [("september 30th", NYT, 357.0, BW), ("not even two weeks", NYT, 98.0, BW), ("so her coach and", NYT, 106.0, dict(bw=1, blur=1)),

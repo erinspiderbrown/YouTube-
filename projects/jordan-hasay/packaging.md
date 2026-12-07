@@ -1,7 +1,7 @@
 # Jordan Hasay: packaging
 
 ## Title
-Where Did Jordan Hasay Go?
+America's Greatest Teen Runner... What Went Wrong?
 
 ## Description
 At 16 she ran 4:14.50 at the Olympic Trials and a whole stadium begged her to come to Oregon. At 26 she ran 2:20:57 in Chicago, the 2nd fastest American woman ever, wearing her late mama's words inside her shoe. Then her body gave out, her coach got banned, and at 3 miles into the 2019 Chicago Marathon she stepped off the course. She never made an Olympic team. So where did Jordan Hasay go?
