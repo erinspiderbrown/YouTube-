@@ -16,7 +16,7 @@ WORDS = {"S": SC + "/src_words.json", "L": SC + "/tt/lookme.json", "GA": SC + "/
 LSTRIP = (0, 350, 576, 324)
 def sfull(cx=960): return (int(cx - 304), 0, 608, 1080)          # 9:16 crop of the 1920x1080 show master
 GA_TOP = (90, 0, 540, 960)        # talking head above the burned-in caption (0-3 s)
-GA_FULL = (150, 40, 460, 818)      # 46-58 s talking head
+GA_FULL = (0, 190, 720, 690)      # 46-58 s talking head
 GA_SPLIT = (0, 0, 720, 620)       # top half of split-screen parts
 OS_TOP = (0, 0, 720, 600)
 
@@ -47,16 +47,16 @@ BLOCKS = [
  dict(kind="vo", vo="6a2", vis=[V("L", 97.0, 5.0, "panel", LSTRIP), V("L", 110.0, None, "panel", LSTRIP)]),
  dict(kind="bite", src="L", a=163.48, b=177.55, spk="ME  /  DR. PHIL"),
  dict(kind="bite", src="L", a=177.55, b=195.18, spk="DR. PHIL  /  ME"),
- dict(kind="vo", vo="6b1", vis=[V("S", 61.0, 3.2, "full", sfull(960), "bw"), V("GA", 46.5, None, "full", GA_FULL, "now")]),
+ dict(kind="vo", vo="6b1", vis=[V("S", 61.0, 3.2, "full", sfull(960), "bw"), V("GA", 46.5, None, "panel", GA_FULL, "now")]),
  dict(kind="vo", vo="6b2", vis=[V("OS", 24.0, 3.0, "panel", OS_TOP, "now"), V("GA", 4.5, 3.0, "panel", GA_SPLIT, "now"), V("L", 22.0, 2.6, "panel", LSTRIP),
-      V("GA", 50.0, 3.0, "full", GA_FULL, "now"), V("OS", 36.0, None, "panel", OS_TOP, "now")]),
+      V("GA", 50.0, 3.0, "panel", GA_FULL, "now"), V("OS", 36.0, None, "panel", OS_TOP, "now")]),
  dict(kind="vo", vo="7a", vis=[V("color", 0, None, "color", None, "none")]),
  dict(kind="vo", vo="7b", vis=[V("color", 0, None, "color", None, "none")]),
- dict(kind="vo", vo="8", vis=[V("GA", 52.0, 4.0, "full", GA_FULL, "now"), V("S", 45.0, 3.0, "full", sfull(960), "bw"), V("OS", 40.0, 4.0, "panel", OS_TOP, "now"),
-      V("S", 62.0, 3.0, "full", sfull(960), "bw"), V("GA", 55.0, None, "full", GA_FULL, "now")]),
- dict(kind="vo", vo="9a", vis=[V("OS", 28.0, 4.0, "panel", OS_TOP, "now"), V("GA", 47.0, None, "full", GA_FULL, "now")]),
- dict(kind="vo", vo="9b", vis=[V("GA", 8.0, 3.2, "panel", GA_SPLIT, "now"), V("OS", 44.0, 4.0, "panel", OS_TOP, "now"), V("GA", 50.5, None, "full", GA_FULL, "now")]),
- dict(kind="vo", vo="10", vis=[V("S", 0.0, 2.4, "full", sfull(830)), V("GA", 53.0, None, "full", GA_FULL, "now")]),
+ dict(kind="vo", vo="8", vis=[V("GA", 52.0, 4.0, "panel", GA_FULL, "now"), V("S", 45.0, 3.0, "full", sfull(960), "bw"), V("OS", 40.0, 4.0, "panel", OS_TOP, "now"),
+      V("S", 62.0, 3.0, "full", sfull(960), "bw"), V("GA", 55.0, None, "panel", GA_FULL, "now")]),
+ dict(kind="vo", vo="9a", vis=[V("OS", 28.0, 4.0, "panel", OS_TOP, "now"), V("GA", 47.0, None, "panel", GA_FULL, "now")]),
+ dict(kind="vo", vo="9b", vis=[V("GA", 8.0, 3.2, "panel", GA_SPLIT, "now"), V("OS", 44.0, 4.0, "panel", OS_TOP, "now"), V("GA", 50.5, None, "panel", GA_FULL, "now")]),
+ dict(kind="vo", vo="10", vis=[V("S", 0.0, 2.4, "full", sfull(830)), V("GA", 53.0, None, "panel", GA_FULL, "now")]),
  dict(kind="bite", src="GA", a=0.20, b=3.15, vis=[V("GA", 0.20, None, "full", GA_TOP, "now")], spk="", pad=0.6, end=True),
 ]
 
@@ -267,10 +267,10 @@ def build_audio(tl, total):
     fc = (f"[0:a]atrim=0:{c2 - c1 + 2:.3f},afade=t=in:d=1.5,afade=t=out:st={c2 - c1:.3f}:d=2,adelay={int(c1 * 1000)}|{int(c1 * 1000)}[m1];"
           f"[1:a]atrim=0:{c3 - c2 + 1.5:.3f},afade=t=in:d=1.5,afade=t=out:st={c3 - c2:.3f}:d=1.5,adelay={int(c2 * 1000)}|{int(c2 * 1000)}[m2];"
           f"[2:a]atrim=0:{end - c3:.3f},afade=t=in:d=0.6,afade=t=out:st={end - c3 - 3:.3f}:d=3,adelay={int(c3 * 1000)}|{int(c3 * 1000)}[m3];"
-          f"[m1][m2][m3]amix=inputs=3:normalize=0,volume=0.5,apad=whole_dur={total:.3f}[mus];"
-          f"[3:a]asplit[sc][vv];[mus][sc]sidechaincompress=threshold=0.02:ratio=8:attack=40:release=450:makeup=1[duck];"
+          f"[m1][m2][m3]amix=inputs=3:normalize=0,volume=0.4,apad=whole_dur={total:.3f}[mus];"
+          f"[mus][3:a]sidechaincompress=threshold=0.02:ratio=8:attack=40:release=450:makeup=1[duck];"
           f"[duck]atrim=0:{total:.3f}[out]")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", M + "M1.mp3", "-i", M + "M2.mp3", "-i", M + "M3.mp3", "-i", f"{OUT}/voice.wav",
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-stream_loop", "1", "-i", M + "M1.mp3", "-i", M + "M2.mp3", "-i", M + "M3.mp3", "-i", f"{OUT}/voice.wav",
                     "-filter_complex", fc, "-map", "[out]", "-ar", "48000", "-ac", "2", f"{OUT}/music.wav"], check=True)
     # sfx
     SF = f"{P}/sfx/"; ev = []
