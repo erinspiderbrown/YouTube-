@@ -3,7 +3,7 @@ Every take PASSED tools/accent_gate.py (vo_takes.md). 14a: repeated sentence cut
 import subprocess, json, numpy as np
 V = "/tmp/claude-0/s/851109951036/scratchpad/martin"
 SR = 48000
-LABS = ["1a", "1b", "2a", "2b", "3", "4", "5a", "5b", "6", "7", "8", "9a", "9b", "10a", "10b", "11a", "11b", "12", "13a", "13b", "14a", "14b", "15", "16", "17", "18a", "18b", "19", "20", "21a", "21b"]
+LABS = ["1a", "1b", "1c", "2a", "2b", "3", "4", "5a", "5b", "6", "7", "8", "9a", "9b", "10a", "10b", "11a", "11b", "12", "13a", "13b", "14a", "14b", "15", "16", "17", "18a", "18b", "19", "20", "20b", "20c", "21a", "21b"]
 def load(f): return np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f,"-af","loudnorm=I=-16:TP=-1.5","-ac","1","-ar",str(SR),"-f","f32le","-"],capture_output=True).stdout,np.float32)
 def trim(x):
     e = np.sqrt(np.convolve(x**2, np.ones(480)/480, mode="same")); on = np.where(e > 0.01)[0]

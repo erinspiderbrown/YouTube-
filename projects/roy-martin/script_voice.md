@@ -86,7 +86,7 @@ Think about dat. Da man dat held da national record for thirty-one years can't e
 [SB: Fox 4 — Roy: "Please bring it back. No questions asked. Just bring it back, all is forgiven ... that's my legacy, that's my history." (stolen 464.5–476.0)]
 
 ## Part 20b (user's own tie-in, Dec 8: entered Dallas Roosevelt as a freshman in 2017 and started track there)
-And I'ma keep it real, dis one personal for me. Thirty-two years after Roy ran dat twenty point one three, in twenty seventeen, I walked into dat same school, Dallas Roosevelt, as a freshman. Same school, same track, and dat's where my track career started.
+And I'ma keep it real, dis one personal for me. In twenty seventeen, thirty-two years after Roy ran dat twenty point one three, I walked into dat same school, Dallas Roosevelt, as a freshman. Same school he ran for, and dat's where my own track career started, right dere where his started.
 
 ## Part 21
 So when you see Tate Taylor runnin' nineteen seventy-five, and you think about Noah Lyles breakin' dat record back in twenty sixteen, I just want you to remember who was holdin' dat baton first. Da kid from Roosevelt High dat Michael Johnson couldn't catch, da one dey called da Robot. His name Roy Martin.
