@@ -28,7 +28,7 @@ SB_LIST = [  # ((insert before phrase, part), src, a, b, credit[, opts])
     (("and it aint start", "3"), ABC, 1074.5, 1094.95, TAGS[ABC], dict(raw=1, subs=1)),                       # "take a look at lane two ... he's a high schooler"
     (("and the name", "4"), HOF, 7.86, 24.04, TAGS[HOF], dict(subs=1, crop=HOFCROP, name=(RM, "Roosevelt High School, class of 1985", ""))),
     (("robot", "5a"), HOF, 24.68, 44.94, TAGS[HOF], dict(subs=1, crop=HOFCROP, name=("Olanders Johnson", "classmate · gave him the name", ""))),
-    (("his teammates say", "7"), HOLD, 0.0, 6.0, "", dict(raw=1, vsrc=MJ, vss=24.5, bw=1,
+    (("his teammates say", "7"), HOLD, 0.0, 6.0, "", dict(raw=1, vsrc=MJ, vss=21.0, bw=1,
         quote="You knew first place was gone. You tried to beat out the other guys for second.", who="Michael Johnson, Skyline High School")),
     (("now here go", "8"), HOF, 90.24, 115.82, TAGS[HOF], dict(subs=1, crop=HOFCROP, name=("Aaron Wallace", "Roosevelt teammate · 9 NFL seasons, Raiders", ""))),
     (("he finished 4th", "9a"), ABC, 1121.3, 1156.45, TAGS[ABC], dict(raw=1, subs=1)),               # the final, live

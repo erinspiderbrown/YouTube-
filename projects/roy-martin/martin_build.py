@@ -219,6 +219,7 @@ def timeline():
 SFXEV = []
 
 CROPS = dict(_CR)
+PHOTO_CUTS = {"disd": [7.0, 59.0, 85.0, 117.0, 143.0], "fox4": [50.5, 61.0, 79.0, 101.5, 130.5]}
 # banned: NCAA broadcast in 994/1028/ticket (whole clips), broadcast seconds inside starts, a slur in rawroom (27-29 s);
 # howi994 / recap2024 / b1g60_2024 screen-share NCAA or B1G broadcasts: audio only (vsrc)
 # usatf08 92-141: NBC Olympic Trials footage inside the awards tribute; trials08/trials08b are NBC broadcasts; cain_nyt opens on a
@@ -284,6 +285,10 @@ def render_shot(i, sh, T1, OV):
     tin = (rp[0] + (dur - rp[0]) * rp[1]) if rp else dur * slow
     for b0, b1 in BANNED.get(src, ()):   # Netflix/Olympic/IOC inserts inside TV specials: never render them
         if sh["ss"] < b1 and sh["ss"] + tin > b0: raise SystemExit(f"shot {i} uses banned footage: {src} {sh['ss']:.1f}-{sh['ss'] + tin:.1f} overlaps {b0}-{b1}")
+    if not sb and not rp and src in PHOTO_CUTS:   # photo montages: never run on into the next interview shot
+        lim = min((c for c in PHOTO_CUTS[src] if c > sh["ss"] + 0.5), default=None)
+        if lim and sh["ss"] + tin > lim - 0.2:
+            slow = max(0.2, (lim - 0.2 - sh["ss"]) / dur); tin = dur * slow; sh = dict(sh, slow=slow)
     L_ = CLIPLEN.get(src, 0)
     if L_ and sh["ss"] + tin > L_ - 0.1: sh = dict(sh, ss=max(0.0, L_ - tin - 0.3))   # never seek past the clip's end (empty shot = broken timestamps)
     ins = ["-ss", f"{max(0, sh['ss']):.3f}", "-t", f"{tin + 0.2:.3f}", "-i", f"{REAL}/{src}.mp4"]
