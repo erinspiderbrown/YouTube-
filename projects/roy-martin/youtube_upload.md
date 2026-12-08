@@ -1,0 +1,8 @@
+# Roy Martin: YouTube upload (8 Dec 2026)
+
+- Video: https://youtu.be/qwY8j6Ae1n4 (The Erin Brown), title "The Fastest High Schooler America Forgot", category 17, tags from upload_meta.md.
+- Uploaded with Composio YOUTUBE_MULTIPART_UPLOAD_VIDEO (account youtube_orison-shawy), privacy private, because Upload-Post's free plan hit its 10-uploads-a-month limit.
+- Thumbnail: the user's own (thumbnail_user.jpg), set with YOUTUBE_UPDATE_THUMBNAIL.
+- Captions: captions.srt (191 cues, from make_captions_martin.py), uploaded 11:12 UTC, status serving.
+- Processing: succeeded.
+- Release: 6:00 AM Mountain = 2026-12-08 13:00 UTC. YouTube's own publishAt could not be set (the Composio proxy uses the other YouTube account and got 403; YOUTUBE_UPDATE_VIDEO has no publishAt field), so scheduled task trig_01HHnMtxouU8pGkJNtFpSkb4 sets the video public at 13:00 UTC and reports back.
