@@ -172,10 +172,11 @@ def cap_spec(tl):
     for B in tl:
         if not B["words"] or B.get("nocap"): continue
         spk = B.get("spk") if B["kind"] == "bite" else None
-        C.append((B, G.chunks(B["words"], 24), spk, 1470, 74))
+        face = any(v["src"] in ("ST", "GF") for v in B["vis"])   # my TikToks: face cam sits at the bottom
+        C.append((B, G.chunks(B["words"], 24), spk, 1250 if face else 1470, 74))
     return C
 def overlay(tl, src, out, stills=None):
-    spec = gfx_spec(tl); caps = cap_spec(tl); bot = G.grad_bottom(1.0, 0.6, 200)
+    spec = gfx_spec(tl); caps = cap_spec(tl); bot = G.grad_bottom(1.0, 0.6, 200); band = G.scrim(1.0, 0.585, 0.70, 150)
     total = tl[-1]["t0"] + (tl[-1]["t1"] - tl[-1]["t0"]) + tl[-1]["pad"]
     from PIL import Image
     if stills:
@@ -200,7 +201,7 @@ def overlay(tl, src, out, stills=None):
             if cb["t0"] - 0.1 <= t <= cb["t1"] + cb["pad"]:
                 cap = G.caption(t, cards, y=y, speaker=spk, scol=G.RED if spk and spk.startswith("DR") else G.PAPER, size=sz)
                 if cap: break
-        if cap is not None: im.alpha_composite(bot)
+        if cap is not None: im.alpha_composite(bot if y > 1400 else band)
         for t0, d, fn in spec:
             if t0 <= t < t0 + d:
                 L = fn(t - t0, d)
