@@ -148,7 +148,7 @@ def cut_list(tl):
 def gfx_spec(tl):
     S = []; vo = {B.get("vo"): B for B in tl if B["kind"] == "vo"}
     b = vo["1"]
-    S.append((b["t0"] + 0.2, 4.6, lambda t, d: G.headline(t, d, "PART 2 · DR. PHIL SHOW", ["The rest of", "the story."], y=1000, size=150)))
+    S.append((b["t0"] + 0.2, 4.6, lambda t, d: G.headline(t, d, "PART 2 · DR. PHIL SHOW", ["The rest of", "the story."], y=560, size=150)))
     S.append((b["t0"] + 0.2, b["t1"] - b["t0"], lambda t, d: G.stamp(t, d, "PART 2", "2021")))
     b = vo["2"]; S.append((b["t0"] + 0.3, b["t1"] - b["t0"], lambda t, d: G.stamp(t, d, "HOW I GOT ON THE SHOW", "AGE 19")))
     b = vo["3"]; S.append((b["t0"] + 0.3, b["t1"] - b["t0"], lambda t, d: G.headline(t, d, "WEDNESDAY: THE CALL", ["Friday:", "practice."], y=330, size=140, kcol=G.RED)))
