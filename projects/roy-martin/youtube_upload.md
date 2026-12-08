@@ -6,3 +6,4 @@
 - Captions: captions.srt (191 cues, from make_captions_martin.py), uploaded 11:12 UTC, status serving.
 - Processing: succeeded.
 - Release: 6:00 AM Mountain = 2026-12-08 13:00 UTC. YouTube's own publishAt could not be set (the Composio proxy uses the other YouTube account and got 403; YOUTUBE_UPDATE_VIDEO has no publishAt field), so scheduled task trig_01HHnMtxouU8pGkJNtFpSkb4 sets the video public at 13:00 UTC and reports back.
+- **Published 2026-12-08 13:00 UTC** by the scheduled task: YOUTUBE_UPDATE_VIDEO privacy public; confirmed public and processed.
