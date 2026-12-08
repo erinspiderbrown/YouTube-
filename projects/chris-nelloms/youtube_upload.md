@@ -13,3 +13,4 @@
 - Captions: captions.srt uploaded as "English" (en), track status "serving". Done.
 - Status check: the video is NOT private/scheduled. YouTube reports privacyStatus "public", publishedAt 2026-12-08T03:30:28Z,
   so it went live at upload instead of 2026-12-09 13:00 UTC. Left as is and flagged to the user (making it private now would hide a live video).
+- TikTok (Erin Spider Brown): vidIQ post 23817e2a (media 1de87808), vertical with tiktok_cover.jpg (from the user's thumbnail, tools/thumb_to_tiktok_cover.py), scheduled 8 Dec 17:30 UTC.
