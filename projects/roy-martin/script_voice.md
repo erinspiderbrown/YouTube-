@@ -6,7 +6,7 @@ Facts: RESEARCH.md. Years and times as words. No "y'all"/"bruh". No foreign plac
 [SB ...] = real soundbite with its own sound. [QUOTE ...] = printed quote on screen, no audio.
 
 ## Part 1
-Before dere was Noah Lyles, who broke Roy Martin record, and then a Tate Taylor, who broke Noah Lyles record, you had Roy Martin. Dat's da order. Tate Taylor ran nineteen seventy-five dis summer and da whole world went crazy, and dey should. Noah Lyles went on to be da fastest man in da world. But da man who held dat record first? Most people never even heard his name.
+Before dere was Noah Lyles, who broke Roy Martin record, and then a Tate Taylor, who broke Noah Lyles record, you had Roy Martin. Dat's da order. Tate Taylor ran nineteen seventy-five dis summer and da whole world went crazy, and dey should. Noah Lyles went on to be da fastest man in da world. But da man who held dat record first? Most people never even heard his name. And dis story hit different for me, and I'ma tell you why at da end.
 
 ## Part 2
 Nineteen eighty-five, Dallas, Texas. A senior from Roosevelt High School ran twenty point one three in da two hundred, and dat record sat dere for thirty-one years. Thirty-one. Michael Johnson came up right behind him, a whole generation came and went, and nobody in high school touched it till Noah Lyles in twenty sixteen.
@@ -84,6 +84,9 @@ Then in twenty twenty-four, somebody broke into his storage unit in Dallas. He k
 Think about dat. Da man dat held da national record for thirty-one years can't even pull out one medal to show nobody. And all he askin' for is to get it back.
 
 [SB: Fox 4 — Roy: "Please bring it back. No questions asked. Just bring it back, all is forgiven ... that's my legacy, that's my history." (stolen 464.5–476.0)]
+
+## Part 20b (user's own tie-in, Dec 8: entered Dallas Roosevelt as a freshman in 2017 and started track there)
+And I'ma keep it real, dis one personal for me. Thirty-two years after Roy ran dat twenty point one three, in twenty seventeen, I walked into dat same school, Dallas Roosevelt, as a freshman. Same school, same track, and dat's where my track career started.
 
 ## Part 21
 So when you see Tate Taylor runnin' nineteen seventy-five, and you think about Noah Lyles breakin' dat record back in twenty sixteen, I just want you to remember who was holdin' dat baton first. Da kid from Roosevelt High dat Michael Johnson couldn't catch, da one dey called da Robot. His name Roy Martin.
