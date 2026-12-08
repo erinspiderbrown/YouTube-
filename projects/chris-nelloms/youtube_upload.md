@@ -7,3 +7,9 @@
   (thumbnail.jpg); swapping to the user's one failed on 8 Dec ~02:25 UTC: vidIQ out of credits, Composio YouTube quota exceeded.
   Retry scheduled 08:10 UTC 8 Dec (quota reset), together with the captions.
 - Captions: captions.srt (198 cues, make_captions_nelloms.py), pending upload (same quota).
+
+## 8 Dec 2026, 08:12 UTC (scheduled follow-up)
+- Thumbnail: set to the user's thumbnail_user.jpg via Composio YOUTUBE_UPDATE_THUMBNAIL (account youtube_orison-shawy). Done.
+- Captions: captions.srt uploaded as "English" (en), track status "serving". Done.
+- Status check: the video is NOT private/scheduled. YouTube reports privacyStatus "public", publishedAt 2026-12-08T03:30:28Z,
+  so it went live at upload instead of 2026-12-09 13:00 UTC. Left as is and flagged to the user (making it private now would hide a live video).
