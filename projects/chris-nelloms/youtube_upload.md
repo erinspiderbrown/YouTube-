@@ -14,3 +14,4 @@
 - Status check: the video is NOT private/scheduled. YouTube reports privacyStatus "public", publishedAt 2026-12-08T03:30:28Z,
   so it went live at upload instead of 2026-12-09 13:00 UTC. Left as is and flagged to the user (making it private now would hide a live video).
 - TikTok (Erin Spider Brown): vidIQ post 23817e2a (media 1de87808), vertical with tiktok_cover.jpg (from the user's thumbnail, tools/thumb_to_tiktok_cover.py), scheduled 8 Dec 17:30 UTC.
+- TikTok post 23817e2a moved to 2026-12-08 23:00 UTC (4:00 PM Mountain) at the user's request.
