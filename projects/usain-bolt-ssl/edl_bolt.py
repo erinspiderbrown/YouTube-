@@ -24,7 +24,7 @@ CROPS_ = {ULT: TV, BIL: TV, CLO: TV, FSC: TV, COE: TV, F19: TV, EXE: TV, BRK: TV
 VERTCROP = set()
 LAND = set()
 BANNED_ = {BEI: [(78, 99999)], "fan_berlin_958_sidecam": [(0, 99999)], BRK: [(66, 91)], ULT: [(0, 13.3), (24.1, 31)], BIL: [(0, 34), (62, 90), (98, 130)],
-           CLO: [(0, 27)], FSC: [(0, 34)], COE: [(0, 19), (134, 99999)], F19: [(0, 31)], EXE: [(0, 38)], ARR: [(0, 104), (200, 99999)],
+           CLO: [(0, 27)], FSC: [(0, 34)], COE: [(0, 19), (134, 99999)], F19: [(0, 12.7), (30.5, 31)], EXE: [(0, 9.5), (21.8, 38)], ARR: [(0, 104), (200, 99999)],
            JBN: [(0, 5), (214, 99999)], AMG: [(0, 99999)]}
 
 PRE_SB = (CUT, 2113.40, 2117.40, TAGS[CUT], dict(raw=1, subs=1, subfix=[("somebody", "Somebody")]))
