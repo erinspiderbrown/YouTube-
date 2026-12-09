@@ -13,7 +13,12 @@ Everyone named in this video is presumed innocent. Jean-Ann Panton has been char
 
 Chapters
 0:00 Cold open
-(fill from render: The Fastest Man / The Statement / My Clients Trust Me / The Regulator / One Lady? / Where The Money At)
+0:48 The Fastest Man
+1:35 The Statement
+2:26 My Clients Trust Me
+5:00 The Regulator
+6:58 One Lady?
+8:40 Where The Money At
 
 Sources and footage
 - TVJ News / TVJ Sports (Television Jamaica), January 2023 – 2026 reports
