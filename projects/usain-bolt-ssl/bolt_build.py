@@ -180,7 +180,7 @@ def timeline():
     seq = keep
     end = FT(VO_END) + 4.0; out = []
     last = SOUNDBITES[-1] if SOUNDBITES else None
-    if last and last["t"] >= VO_END - 0.3: end = SB_START(last) + last["dur"] + 2 * PAD + 3.0   # hold, then fade to black
+    if last and last["t"] >= VO_END - 0.3: end = SB_START(last) + last["dur"] + 2 * PAD + 0.4   # short hold (BRK cuts to Peart at 66 s), then fade to black
     if os.environ.get("TEST"):   # style test: stop at the start of part TEST (+2 s)
         _k = os.environ["TEST"]; end = FT(PART[_k]) + 2.0; seq = [x for x in seq if x["T"] < end - 0.3]
     # keep cuts every 2-5 s: split any non-soundbite shot longer than 6 s into parts, jumping ahead in the same clip
