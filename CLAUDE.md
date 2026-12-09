@@ -152,6 +152,7 @@ The user said viewers notice the AI voice and that it "doesn't really sound like
 - Tuohy "America's Greatest High School Runner Ever... What Went Wrong?": 196.4K views in 3 days, CTR 8.7%, AVD 3:42 (of 9:54).
 - Boling "America's Fastest High Schooler... What Went Wrong?": 136.2K in 6 days, CTR 5.7%, AVD 3:40.
 - Abby Steiner 36.2K (CTR 6.3%), Candace Hill 32.3K (CTR 6.3%), Jane 9.7K in day 1 (CTR 7.7%, AVD 4:13), Alan Webb 4.2K in 2 days (CTR 4.5%, AVD 4:17).
+- Sydney McLaughlin "The Dark Side Of Sydney McLaughlin" (9 Dec 2026, clone voice C, user's own "IT GETS WORSE" thumbnail): 1,184 views, 81 likes, 28 comments in its first hours; the user said it's "doing really well". A polarizing angle on a famous athlete (opinion from her own videos and words, opening on her crying-in-the-car video) drives comments.
 - Takeaways: famous American prodigy + "America's ___ Ever... What Went Wrong?" titles win. The best CTRs come from the clean thumbnails: one sharp real photo,
   big cream condensed question (WHERE DID SHE GO? / NEXT TO FALL?). Retention sits around 40%, so the first minute and the middle need the most work.
 
