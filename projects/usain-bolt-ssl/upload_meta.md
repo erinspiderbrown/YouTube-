@@ -1,9 +1,9 @@
-# Upload metadata: Is Usain Bolt Broke?
+# Upload metadata: How Usain Bolt Went Broke
 
-**Title:** Is Usain Bolt Broke?
+**Title:** How Usain Bolt Went Broke (user's pick, reposted 10 Dec 2026)
 (alternatives: "How Usain Bolt Lost $12 Million" / "Usain Bolt Got Robbed And Nobody Went To Jail")
 
-**Thumbnail:** thumbnail.jpg ("WHO ROBBED BOLT?", statement slip $12,700,000 struck → $12,000)
+**Thumbnail:** thumbnail_user.jpg (user's own: Bolt with gold medal, phone balance $27). Old draft: thumbnail.jpg ("WHO ROBBED BOLT?", statement slip $12,700,000 struck → $12,000)
 
 **Description:**
 
