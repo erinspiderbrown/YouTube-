@@ -1,7 +1,7 @@
-# Upload metadata: Usain Bolt Got Robbed
+# Upload metadata: Is Usain Bolt Broke?
 
-**Title:** Usain Bolt Got Robbed
-(alternatives: "Who Robbed Usain Bolt?" / "How Usain Bolt Lost $12.7 Million")
+**Title:** Is Usain Bolt Broke?
+(alternatives: "How Usain Bolt Lost $12 Million" / "Usain Bolt Got Robbed And Nobody Went To Jail")
 
 **Thumbnail:** thumbnail.jpg ("WHO ROBBED BOLT?", statement slip $12,700,000 struck → $12,000)
 
