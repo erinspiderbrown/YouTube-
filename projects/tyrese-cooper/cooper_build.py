@@ -274,7 +274,7 @@ def render_shot(i, sh, T1, OV):
     out = f"{R}/shots/{i:04d}.mp4"; T0 = sh["T"]
     dur = (round(T1 * FPS) - round(T0 * FPS)) / FPS
     mine = [o for o in OV if o[0] < T1 - 0.05 and o[1] > T0 + 0.05]
-    key = json.dumps([sh, dur, GRADE, mine, 3], sort_keys=True, default=str); stamp_ = f"{out}.key"
+    key = json.dumps([sh, dur, GRADE, mine, 3, CROPS.get(sh["src"]), CROPS.get(sh.get("vsrc"))], sort_keys=True, default=str); stamp_ = f"{out}.key"
     if os.path.exists(out) and os.path.exists(stamp_) and open(stamp_).read() == key: return out
     src = sh["src"]; slow = sh.get("slow", 1.0); sb = sh.get("sb")
     vsb = sb and sh.get("vsrc")   # audio-only soundbite: her voice over clean B-roll with the words on screen
