@@ -9,9 +9,9 @@ Chapters
 0:00 Wrong place, wrong time
 0:43 The Next Bolt
 3:24 The Chase
-5:27 Mobile One
-6:48 The Feds
-8:25 The Comeback?
+5:23 Mobile One
+6:45 The Feds
+8:22 The Comeback?
 
 Sources
 - United States v. Tyrese Cooper, U.S. District Court, Southern District of Florida: detention hearing transcript (March 9, 2021), indictment (March 18, 2021), factual proffer and plea agreement (December 10, 2021), judgment (January 6, 2022). Public court records.
