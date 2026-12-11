@@ -26,7 +26,15 @@ In this video:
 - Le'Ezra Brown matching his 12.72 and Ja'Kobe Tharp's 12.75
 
 Chapters:
-CHAPTERS_HERE
+0:00 Cold open
+0:55 The Kid Who Could Do Everything
+2:07 A Once-in-a-Generation Prodigy
+3:48 Australia vs. France
+5:18 The Race That Changed Everything
+7:41 The Brutal Reality of Professional Athletics
+9:21 The Olympics Were Supposed to Be His Moment
+13:21 Where Did Sasha Zhoya Go?
+14:58 Is the Story Really Over?
 
 Sources: World Athletics athlete profile and results; World Athletics news reports (Nairobi 2021 U20, Oregon 2026 U20, Tharp 12.75); ABC News and ABC 7.30 (Australia); Athletics Weekly; CITIUS Mag; Making Of Champs; Eurosport (Ladji Doucouré, Dec 2024); L'Équipe; franceinfo; Média Langue de Butte; France 3 / France TV Sport; Athlé TV (FFA); European Athletics; Grand Slam Track.
 Photos: Filip Bossuyt, CC BY 2.0, via Wikimedia Commons.
