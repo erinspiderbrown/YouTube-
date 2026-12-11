@@ -4,7 +4,7 @@ Each window is snapped to whole sentences (whisper segments of the master, cut i
 burned word captions under the picture (French soundbites keep their own burned English subs),
 end line "FULL STORY ON MY CHANNEL".
 python3 make_shorts.py MASTER.mp4 OUTDIR [N ...]"""
-import sys, os, json, subprocess, wave
+import sys, os, re, json, subprocess, wave
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); FONTS = os.path.join(HERE, "../../tools/fonts")
 master, out = sys.argv[1], sys.argv[2]; only = [int(x) for x in sys.argv[3:]]
@@ -14,7 +14,7 @@ SHORTS = [
     (2, (337.0, 425.0), "NAIROBI · AUGUST 2021 · AGE 19", "The 12.72 that stopped the sport"),
     (3, (804.8, 880.0), "SASHA ZHOYA · 2026", "So where did he go?"),
 ]
-FIX = [("Zoya", "Zhoya"), ("Zoia", "Zhoya"), ("Sasha's Oya", "Sasha Zhoya"), ("Nairobe", "Nairobi")]
+FIX = [("Zoya", "Zhoya"), ("Zoia", "Zhoya"), ("Sasha's Oya", "Sasha Zhoya"), ("Nairobe", "Nairobi"), ("Le Ezra", "Le'Ezra"), ("Jacobi", "Ja'Kobe"), ("co -hosting", "co-hosting"), ("12-7", "12.7")]
 
 # French soundbites already carry burned English subtitles: no captions over them
 sys.path.insert(0, HERE)
@@ -41,9 +41,9 @@ PlayResY: 1920
 WrapStyle: 0
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Kick,IBM Plex Mono SemiBold,40,&H00C4E07F,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,4,0,1,0,0,8,80,80,250,1
-Style: Title,Syne,96,&H00EEF2F4,&H000000FF,&H00000000,&H64000000,1,0,0,0,100,100,-1,0,1,0,3,8,70,70,320,1
-Style: Cap,Syne,66,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,4,2,8,80,80,1290,1
+Style: Kick,IBM Plex Mono SemiBold,46,&H00C4E07F,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,4,0,1,0,0,8,80,80,250,1
+Style: Title,Syne,112,&H00EEF2F4,&H000000FF,&H00000000,&H64000000,1,0,0,0,100,100,-1,0,1,0,3,8,70,70,320,1
+Style: Cap,Syne,84,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,4,2,8,80,80,1290,1
 Style: End,IBM Plex Mono SemiBold,36,&H00C4E07F,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,3,0,1,0,0,2,80,80,170,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -60,7 +60,12 @@ for n, (a0, b0), kick, title in SHORTS:
     dur = b - a
     ev = [f"Dialogue: 0,{at(0)},{at(dur)},Kick,,0,0,0,,{kick}", f"Dialogue: 0,{at(0)},{at(dur)},Title,,0,0,0,,{title}",
           f"Dialogue: 0,{at(max(0, dur - 4))},{at(dur)},End,,0,0,0,,{{\\fad(400,0)}}FULL STORY ON MY CHANNEL"]
-    W = [w for s in segs[i:j + 1] for w in s["w"] if not any(x - 0.1 <= w[0] <= y + 0.1 for x, y in NOCAP)]
+    W0 = [list(w) for s in segs[i:j + 1] for w in s["w"] if not any(x - 0.1 <= w[0] <= y + 0.1 for x, y in NOCAP)]
+    W = []
+    for w in W0:   # glue split numbers ("5 .56", "under -20") and restore hurdle times whisper wrote as 1272
+        w[2] = re.sub(r"\b1([23])(\d\d)\b", r"1\1.\2", w[2])
+        if W and w[2][:1] in ".-" and w[2][1:2].isdigit(): W[-1][2] += w[2]; W[-1][1] = w[1]
+        else: W.append(w)
     k = 0
     while k < len(W):   # 3-word caption chunks
         ch = W[k:k + 3]; t = " ".join(w[2] for w in ch)
