@@ -20,8 +20,8 @@ At 16, Josephus Lyles was a world champion on a relay. At 17, the Olympics were 
 2:59 The plan
 3:51 The next lane over
 5:35 The best year
-7:58 The headline
-9:42 What happened?
+7:52 The headline
+9:36 What happened?
 
 Footage and sources: Race To Gold / TC Titan Documentaries (2016), WUSA9 (2015), ABC 7 WJLA (2015), DC News Now (2022), RunBlogRun (2020, 2023), TrueSport (2022), Real Talk with Tee (2024), TRACK: All-Access (2024), VueMotion (2025), Noah Lyles' YouTube (Lyles Brothers Sports Foundation, 2023), Lyfe wise (2026), fan video from Austin, Texas (June 2025), and a fan video from the Pure Athletics Spring Invitational (2021).
 Photo: "Josephus Lyles", 2018 USA Outdoor Championships, by jenaragon94, CC BY 2.0, via Wikimedia Commons.
