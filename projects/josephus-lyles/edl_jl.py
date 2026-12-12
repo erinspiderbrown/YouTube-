@@ -20,7 +20,7 @@ CROPS_ = {TMH: "crop=iw:ih*0.78:0:ih*0.22", DC: "crop=iw*0.9:ih*0.9:iw*0.05:0"}
 VERTCROP = set()
 LAND = set()
 ALL = [(0, 99999)]
-BANNED_ = {DC: [(25.5, 34.0)], R20: ALL, "ls_2035": ALL, "tro_hill": ALL, "scs26": ALL, "rr_100": ALL, "ls_1014": ALL, "br_hill": ALL, "omat_a": ALL, "omat_b": ALL,
+BANNED_ = {DC: [(25.5, 34.5)], R20: ALL, "ls_2035": ALL, "tro_hill": ALL, "scs26": ALL, "rr_100": ALL, "ls_1014": ALL, "br_hill": ALL, "omat_a": ALL, "omat_b": ALL,
            DJ: [(26.8, 99)], DN: [(31.0, 99)], PEN: [(0, 3.5)]}
 
 PRE_SB = (DJ, 3.38, 8.06, TAGS[DJ], dict(subs=1, name=("Josephus Lyles", "age 17", "Race To Gold · 2016")))
@@ -37,7 +37,7 @@ SB_LIST = [  # ((insert before phrase, part), src, a, b, credit[, opts])
     (("but he got fifth", "7b"), R23, 39.38, 53.88, TAGS[R23], dict(raw=1, subs=1, name=(JL, "on 2022", "RunBlogRun · Las Vegas · 2023"))),
     (("he got put in the relay", "7c"), R23, 574.95, 581.05, TAGS[R23], dict(raw=1, subs=1)),
     (("later on he ran", "7d"), R23, 670.72, 677.00, TAGS[R23], dict(raw=1, subs=1)),
-    (("then it started slipping", "8a"), DC, 34.05, 49.17, TAGS[DC], dict(subs=1, name=(NL, "key to the city", "Alexandria · October 2022"))),
+    (("then it started slipping", "8a"), DC, 39.97, 49.17, TAGS[DC], dict(subs=1, name=(NL, "key to the city", "Alexandria · October 2022"))),
     (("2024 olympic trials again", "8b"), TEE, 1.36, 12.32, TAGS[TEE], dict(raw=1, subs=1, name=(JL, "2024 season opener", "Real Talk with Tee"))),
     (("and then came 2025", "9a"), TSE, 14.58, 30.48, TAGS[TSE], dict(raw=1, name=(JL, "on fear before a race", "TrueSport · 2022"))),
     (("tyreke ran 1010", "9c"), TMH, 5.0, 14.0, TAGS[TMH], dict(raw=1, rec=1)),
@@ -67,7 +67,7 @@ BEATS = {
     "2e": [("and josephus said one", DJ, 12.0, {}), ("so they was pushing", D15, 29.0, SL)],
     "3a": [("they both went to", TCW, 5.5, {}), ("josephus only a year", TCW, 9.0, {}), ("so they basically", D15, 35.0, SL)],
     "3b": [("summer of 2014", DJ, 14.0, {}), ("on the first day of", TCW, 13.9, {}), ("youngest dude on", DJ, 22.0, SL)],
-    "3c": [("they put him on", DJ, 11.0, SL), ("the fastest opening", TCW, 44.5, SL), ("years old with a world", DJ, 25.0, {})],
+    "3c": [("they put him on", DJ, 11.0, SL), ("the fastest opening", TCW, 44.5, SL), ("years old with a world", DJ, 15.0, {})],
     "3d": [("next summer at the", DJ, 16.5, {}), ("and bronze in the", TCW, 47.0, SL)],
     "3e": [("he won the national", TCW, 50.0, {}), ("honestly if you look", D15, 74.0, SL), ("better prospect", DJ, 5.0, BW)],
     "4a": [("so the plan for", DJ, 20.0, {}), ("both of them go to", DN, 20.0, SL)],
