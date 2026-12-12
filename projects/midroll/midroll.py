@@ -8,7 +8,7 @@ S = "/tmp/claude-0/s/851109951036/scratchpad/mr"
 FD = "/home/user/YouTube-/tools/fonts"
 OUT = f"{S}/midroll.mp4"
 W, H, FPS = 1920, 1080, 30
-END = 21.6
+END = 23.2
 BG = (11, 11, 13); CREAM = (244, 238, 226); ACC = (64, 112, 255); MUTE = (150, 146, 140)
 
 _fc = {}
@@ -145,7 +145,7 @@ def channel_bar(im, t, cx, cy, sc, sub_on, join_hl=0.0, alpha=1.0):
 # ---------------------------------------------------------------- scenes
 T_SUB = at("subscribe") + 0.1                       # click lands on "subscribe button"
 T_TRACK, T_UNLIKE = at("track"), at("unlike")
-T_UNH, T_KEEP, T_WONT = at("everybody"), at("keep"), at("most")
+T_UNH, T_KEEP, T_WONT = at("everybody"), at("keep"), at("like")
 T_CENS0, T_CENS = at("and", 1) - 0.15, at("censored")
 T_VID, T_MEM = at("videos"), at("members")
 T_JOIN0 = at("tap") - 0.35; T_JOIN = at("join"); T_PICK = at("pick"); T_IT = at("that's")
@@ -200,7 +200,7 @@ def scene_unhinged(t):
         q = ramp(t, T_KEEP - 0.05, 0.4)
         text(d, (W / 2, 760), "I keep it real", F(120, "Regular", "serif"), ACC, "mm", q)
     if t >= T_WONT:
-        text(d, (W / 2, 880), "when most athletes won't.", F(46, "Medium"), CREAM, "mm", ramp(t, T_WONT, 0.35))
+        text(d, (W / 2, 880), "like no other creator in this space.", F(46, "Medium"), CREAM, "mm", ramp(t, T_WONT, 0.35))
     g = 0
     for gt in (tu - 0.05, tu + 0.5):
         if gt <= t <= gt + 0.18: g = 22 * (1 - (t - gt) / 0.18)
@@ -375,7 +375,7 @@ def audio():
         i = int(t * SR); x = x[: max(0, L - i)]; mix[i:i + len(x)] += x * vol
     vo = load(f"{S}/vo.wav"); put(vo, 0)
     # music: ducked under the voice (envelope from VO energy)
-    mu = load(f"{S}/music.mp3")[:L]; mu = np.pad(mu, (0, L - len(mu)))
+    mu = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f"{S}/music.mp3", "-af", "atempo=0.95", "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True).stdout, np.float32)[:L]; mu = np.pad(mu, (0, L - len(mu)))
     env = np.convolve(np.abs(np.pad(vo, (0, L - len(vo)))), np.ones(int(SR * 0.25)) / (SR * 0.25), "same")
     duck = np.where(env > 0.01, 0.17, 0.42).astype(np.float32)
     duck = np.convolve(duck, np.ones(int(SR * 0.3)) / (SR * 0.3), "same")
