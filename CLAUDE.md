@@ -149,6 +149,7 @@ The user said viewers notice the AI voice and that it "doesn't really sound like
 - **Titles (user, 20 Nov 2026): short, simple, to the point** (e.g. "Is Rocky Hansen About To Get EXPOSED?"). No long two-part titles with "..." setups.
 
 - **Evergreen topics (user, 5 Dec 2026):** when the user asks for a new viral video, pick evergreen stories (classic prodigy downfalls, "What Went Wrong?", legends) over news of the week, and check the channel's full upload list first so nothing is repeated (Erriyon Knighton is already done).
+- **Topics already covered (user, 12 Dec 2026):** the user has already covered Tyson Gay, Marion Jones, Anthony Schwartz and Trayvon Bromell (not all show on the channel list), so don't pitch them. They now want **scandals and investigative work on an athlete** rather than another prodigy "What Went Wrong?".
 
 ## What's working (Studio stats the user shared, 17 Nov 2026)
 - Tuohy "America's Greatest High School Runner Ever... What Went Wrong?": 196.4K views in 3 days, CTR 8.7%, AVD 3:42 (of 9:54).
