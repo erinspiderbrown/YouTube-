@@ -40,7 +40,7 @@ SB_LIST = [  # ((insert before phrase, part), src, a, b, credit[, opts])
     (("then it started slipping", "8a"), DC, 39.97, 49.17, TAGS[DC], dict(subs=1, name=(NL, "key to the city", "Alexandria · October 2022"))),
     (("2024 olympic trials again", "8b"), TEE, 1.36, 12.32, TAGS[TEE], dict(raw=1, subs=1, name=(JL, "2024 season opener", "Real Talk with Tee"))),
     (("and then came 2025", "9a"), TSE, 14.58, 30.48, TAGS[TSE], dict(raw=1, name=(JL, "on fear before a race", "TrueSport · 2022"))),
-    (("tyreke ran 1010", "9c"), TMH, 5.0, 14.0, TAGS[TMH], dict(raw=1, rec=1)),
+    (("tyreke ran 1010", "9c"), TMH, 5.0, 14.0, TAGS[TMH], dict(raw=1)),
     (("2026 he came back", "10a"), VUE, 16.35, 21.75, TAGS[VUE], dict(raw=1, subs=1, name=("VueMotion analyst", "biomechanics assessment", "2025"))),
     (("so what happened to noah", "11a1"), FND, 14.96, 26.24, TAGS[FND], dict(subs=1, name=(JL, "Lyles Brothers Sports Foundation", "2023"))),
     (("1993 is faster than", "11b"), TSC, 9.78, 19.70, TAGS[TSC], dict(raw=1, name=(JL, "on character", "TrueSport · 2022"))),
