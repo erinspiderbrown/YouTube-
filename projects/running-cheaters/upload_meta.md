@@ -33,3 +33,8 @@ Document pages are graphics that summarise the public record: The New Yorker, "M
 Rosie Ruiz, Kip Litton, Boston Marathon cheater, marathon cheaters, Rosie Ruiz subway, Jacqueline Gareau, Boston Marathon 1980, West Wyoming Marathon, fake marathon, Marathon Investigation, running scandal, marathon documentary
 
 Category 17 (Sports). Chapters already include the 23.2 s mid-roll (inserted at 0:47.95, in the measured silence after "caught em", before the Part 1 card).
+
+## Upload (13 Dec 2026)
+- YouTube: https://www.youtube.com/watch?v=bcwdWFnB-cI, uploaded private via Upload-Post (job aff2992ee55c4e4784ada2cceab6a854), YouTube publishes it at **2026-12-13T22:00:00Z (3:00 PM MT)**, as the user asked. Category 17.
+- Thumbnail (user's thumbnail_user.jpg) and tags set via vidIQ (Composio YouTube quota was used up).
+- Captions (captions_mr.srt): pending; a follow-up is scheduled for 2026-12-14 08:10 UTC, after the quota resets.
