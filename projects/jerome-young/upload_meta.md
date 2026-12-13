@@ -40,3 +40,4 @@ Jerome Young, Jerome Young doping, Jerome Young cover up, USATF cover up, Sydney
 Category 17 (Sports).
 
 <!-- hosted (with mid-roll, 13:56): vidIQ uploadId 66dc7d79-e392-4a60-9f63-786f967ce8c4 -->
+<!-- YouTube: https://youtu.be/d6lSLDrsN9g , scheduled 2026-12-13T13:00Z (6 AM MT); tags, thumbnail, captions_mr.srt set 10:08Z. Do not re-send title/thumbnail. -->
