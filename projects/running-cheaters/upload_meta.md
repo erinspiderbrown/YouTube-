@@ -1,6 +1,8 @@
 # Rosie Ruiz + Kip Litton: upload metadata
 
-## Title options (short, simple; vidIQ score)
+## Title (user's pick, 13 Dec 2026): **The Biggest Cheaters In Marathon History** (vidIQ 89)
+
+## Earlier title options (short, simple; vidIQ score)
 1. **She Won The Boston Marathon Without Running It** (90; recommended)
 2. The Biggest Cheaters In Marathon History (89)
 3. She Took The Subway And Won Boston (89)
