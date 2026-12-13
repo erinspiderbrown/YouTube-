@@ -2,7 +2,6 @@
 accent-gated), EDL in edl_rc.py, own score M1-M7 (music/), own SFX (sfx/).
 Run: python3 rc_build.py [check shots concat trans audio mux]   (TEST=<part> stops there)
 """
-"""
 import os, sys, json, math, subprocess, hashlib, difflib
 import numpy as np
 from PIL import Image, ImageFilter
@@ -22,7 +21,7 @@ W, Hh, FPS = 1920, 1080, 24
 # ------------------------------------------------------------------ voiceover words + phrase finder
 WORDS = [w for sg in json.load(open(f"{P}/words_raw.json")) for w in sg["words"]]
 _NUMW = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split()
-_DA = {"da": "the", "dat": "that", "dey": "they", "dem": "them", "dis": "this", "wit": "with", "dese": "these", "gon": "gonna"}
+_DA = {"da": "the", "dat": "that", "dey": "they", "dem": "them", "dis": "this", "wit": "with", "dese": "these", "gon": "gonna", "dere": "there", "bout": "about", "nothin": "nothing", "somethin": "something", "cuz": "cause"}
 def _tok(w):
     t = "".join(ch for ch in w.lower() if ch.isalnum())
     t = _DA.get(t, t)
@@ -401,7 +400,7 @@ def stage_shots():
     shots, ov, end = TL(); todo = list(enumerate(shots))
     only = os.environ.get("ONLY")
     if only: a, b = map(int, only.split("-")); todo = [x for x in todo if a <= x[0] <= b]
-    with ThreadPoolExecutor(6) as ex: list(ex.map(lambda a: render_shot(a[0], a[1][0], a[1][1], ov), todo))
+    with ThreadPoolExecutor(3) as ex: list(ex.map(lambda a: render_shot(a[0], a[1][0], a[1][1], ov), todo))
     print("shots", len(todo), "of", len(shots), "end", round(end, 1))
 
 def stage_concat():

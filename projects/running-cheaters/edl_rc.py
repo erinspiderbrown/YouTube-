@@ -57,24 +57,24 @@ BW = dict(bw=1); SL = dict(slow=0.6); BWS = dict(bw=1, slow=0.6); LB = dict(lb=1
 NSG, FAN, WBZ, POST, TS, VIC = "ruiz_notsogreat_1985", "ruiz_fan_1980", "ruiz_death_wbz", "ruiz_postrace_1980", "gareau_torsun", "gareau_victoria_2010"
 STL, MIS, MW, MC, DW, BA, BB = "litton_stlouis", "litton_missoula", "missoula2010_win", "missoula_course", "deadwood2010", "boston2010_a", "boston2010_b"
 BEATS = {
-    "1a": [("+0", NSG, 103.0, SL), ("fastest time a woman", NSG, 82.0, {}), ("her name", POST, 34.0, SL), ("twenty-six miles", FAN, 86.0, {}),
+    "1a": [("+0", NSG, 103.0, SL), ("fastest time a woman", NSG, 82.0, {}), ("her name", POST, 34.0, SL), ("26 miles", FAN, 86.0, {}),
            ("hopped in", FAN, 120.0, SL), ("walked off", NSG, 172.0, SLB)],
     "1b": [("+0", BA, 20.0, {}), ("a dentist", STL, 0.5, {}), ("late starts", STL, 31.0, {}), ("missin' timing mats", STL, 62.0, {}),
            ("a whole marathon", "doc_wwm", 0.0, {}), ("break down both", NSG, 126.0, BWS), ("regular people", BB, 60.0, SL)],
     "2a": [("+0", FAN, 12.0, {}), ("ain't no chip", FAN, 22.0, {}), ("checkpoints", FAN, 56.0, {}), ("first hundred", FAN, 86.0, SL), ("wide open", FAN, 128.0, SL)],
     "2b": [("+0", TS, 8.0, {}), ("took da lead early", FAN, 64.0, {}), ("press truck", FAN, 66.0, SL), ("nobody passed her", FAN, 76.0, {}),
            ("last stretch", FAN, 132.0, SLB)],
-    "3a": [("+0", POST, 1.0, SLB), ("number w fifty", NSG, 172.0, {}), ("laurel wreath", NSG, 104.0, {}), ("da clock said", NSG, 82.0, SL),
+    "3a": [("+0", POST, 1.0, SLB), ("number w-50", NSG, 172.0, {}), ("laurel wreath", NSG, 104.0, {}), ("da clock said", NSG, 82.0, SL),
            ("course record", POST, 34.0, {}), ("ain't never seen her", NSG, 112.0, BWS)],
     "3b": [("+0", WBZ, 45.0, {}), ("runners standin'", POST, 22.0, {}), ("bill rodgers", WBZ, 82.0, {}), ("couldn't stop lookin'", POST, 26.0, SL)],
     "4a": [("+0", WBZ, 108.0, SL), ("heavy cotton top", NSG, 106.0, SLB), ("callin' da race", POST, 4.0, {})],
     "4b": [("+0", NSG, 150.0, {}), ("fell apart", NSG, 156.0, SL)],
-    "5a": [("+0", POST, 36.0, SLB), ("twenty-five minutes faster", NSG, 82.0, {}), ("no coach", NSG, 160.0, BW), ("rodgers sat", WBZ, 36.0, {}),
+    "5a": [("+0", POST, 36.0, SLB), ("25 minutes faster", NSG, 82.0, {}), ("no coach", NSG, 160.0, BW), ("rodgers sat", WBZ, 36.0, {}),
            ("wasn't buyin'", NSG, 128.0, BWS)],
     "5b": [("+0", FAN, 120.0, {}), ("two harvard students", FAN, 132.0, SL), ("half a mile", BB, 200.0, {}), ("come out da crowd", FAN, 88.0, SLB)],
-    "6a": [("+0", FAN, 22.0, BW), ("ten thousand photos", FAN, 30.0, BWS), ("not one picture", NSG, 92.0, BW), ("race director", POST, 24.0, BW),
+    "6a": [("+0", FAN, 22.0, BW), ("10,000 photos", FAN, 30.0, BWS), ("not one picture", NSG, 92.0, BW), ("race director", POST, 24.0, BW),
            ("did dis before", NSG, 128.0, BWS)],
-    "7a": [("+0", FAN, 88.0, {}), ("two fifty-six", NSG, 158.0, SL), ("her qualifier", NSG, 82.0, BW), ("susan morrow", WBZ, 27.0, BW),
+    "7a": [("+0", FAN, 88.0, {}), ("256.29", NSG, 158.0, SL), ("her qualifier", NSG, 82.0, BW), ("susan morrow", WBZ, 27.0, BW),
            ("on da subway", FAN, 56.0, BWS)],
     "7b": [("+0", FAN, 62.0, BW), ("walked over", POST, 24.0, BWS), ("wrote her down", NSG, 172.0, BW), ("rode da train", NSG, 104.0, BWS)],
     "7c": [("+0", FAN, 161.0, {}), ("four days later", FAN, 163.0, SL), ("every single one", FAN, 150.0, {}), ("actually earned it", TS, 12.0, {})],
@@ -85,10 +85,10 @@ BEATS = {
            ("her own lawyer", NSG, 115.0, BWS)],
     "8c": [("+0", WBZ, 30.0, {}), ("lived real quiet", WBZ, 33.0, SL), ("she died", "doc_rosie", 6.0, BW), ("da sports guy", WBZ, 66.0, {})],
     "9a": [("+0", NSG, 104.0, SL), ("act surprised", NSG, 130.0, {}), ("marathons been fightin'", BA, 140.0, {}), ("kip litton", STL, 50.0, {})],
-    "9b": [("+0", STL, 1.0, {}), ("family man", BB, 30.0, SL), ("three nineteen", BA, 60.0, {}), ("regular dude", BB, 120.0, SL)],
-    "9c": [("+0", BA, 80.0, {}), ("world record run", STL, 13.0, {}), ("all fifty states", STL, 2.0, {}), ("quarter million", BB, 180.0, SL),
+    "9b": [("+0", STL, 1.0, {}), ("family man", BB, 30.0, SL), ("319", BA, 60.0, {}), ("regular dude", BB, 120.0, SL)],
+    "9c": [("+0", BA, 80.0, {}), ("world record run", STL, 13.0, {}), ("all 50 states", STL, 2.0, {}), ("quarter million", BB, 180.0, SL),
            ("all of a sudden", STL, 49.0, SL)],
-    "9d": [("+0", STL, 13.0, {}), ("boston", BB, 240.0, {}), ("forty-eight-year-old dentist", STL, 25.0, {}), ("top five overall", STL, 30.0, {}),
+    "9d": [("+0", STL, 13.0, {}), ("boston", BB, 240.0, {}), ("48 year old dentist", STL, 25.0, {}), ("top five overall", STL, 30.0, {}),
            ("payin' attention", STL, 37.0, SL)],
     "10a": [("+0", BB, 300.0, {}), ("five minutes after", STL, 32.0, {}), ("chip time", STL, 62.0, SL), ("on paper", STL, 30.0, {})],
     "10a2": [("+0", BA, 160.0, {}), ("pass hundreds", BB, 360.0, {}), ("nobody ever remember", BA, 200.0, SL)],
@@ -106,14 +106,14 @@ BEATS = {
     "11d2": [("+0", MC, 300.0, BW), ("da names was generic", "doc_wwm", 10.0, SL)],
     "11e": [("+0", "doc_server", 0.0, {}), ("rich rodriguez", "doc_server", 5.0, SL)],
     "11f": [("+0", MW, 30.0, BW), ("ran it by himself", MC, 400.0, BWS), ("fake names", "doc_wwm", 4.0, BW)],
-    "11f2": [("+0", "doc_wwm", 8.0, BW), ("make up twenty-eight", "doc_wwm", 11.0, BWS)],
+    "11f2": [("+0", "doc_wwm", 8.0, BW), ("make up 28", "doc_wwm", 11.0, BWS)],
     "12a": [("+0", STL, 50.0, BW), ("witch hunt", MW, 14.0, BWS), ("parkin' ticket", BB, 500.0, BW), ("marketing thing", STL, 13.0, BW)],
-    "12b": [("+0", BA, 280.0, BWS), ("twenty dollars", STL, 2.0, BW), ("worst part", BB, 540.0, BWS)],
+    "12b": [("+0", BA, 280.0, BWS), ("gave 20", STL, 2.0, BW), ("worst part", BB, 540.0, BWS)],
     "12c": [("+0", "doc_newyorker", 0.0, {}), ("charlotte", STL, 30.0, BW), ("picked up his bib", BA, 300.0, {}), ("ain't even start", BB, 100.0, BWS),
             ("at work", BB, 130.0, BW), ("since then", MC, 480.0, BWS)],
     "13a": [("+0", FAN, 150.0, SL), ("rosie had nobody watchin'", NSG, 104.0, BWS), ("two college kids", POST, 1.0, SL), ("kip had chips", STL, 64.0, {}),
             ("smarter than all", MW, 34.0, SL)],
-    "13b": [("+0", BB, 160.0, SL), ("jacqueline", TS, 60.0, {}), ("twenty-five years after", VIC, 30.0, {}), ("break dat tape", VIC, 120.0, SL),
+    "13b": [("+0", BB, 160.0, SL), ("jacqueline", TS, 60.0, {}), ("25 years after", VIC, 30.0, {}), ("break dat tape", VIC, 120.0, SL),
             ("rosie kept", NSG, 140.0, BWS), ("jacqueline kept", TS, 70.0, SL)],
 }
 
@@ -138,16 +138,16 @@ def edl(a, S, O, number, title, name, quote, date, chapter, PART):
                                                                     ("CHIPS", "!NONE"), ("MATS", "!NONE")], "right")
     O(at("+0.2", "2b"), 3.8, ("iname", JG, "Montreal · age 27", "leading the women's race"))
     NUM(at("da clock said", "3a") + 0.2, 3.8, "2:31:56", "Boston course record", "by more than 3 minutes", "FINISH")
-    O(at("number w fifty", "3a") + 0.1, 3.4, ("bibcard", "W50", "ROSIE RUIZ", "registered from New York", "right"))
+    O(at("number w-50", "3a") + 0.1, 3.4, ("bibcard", "W50", "ROSIE RUIZ", "registered from New York", "right"))
     SPL(at("+0.1", "3b"), 5.0, "Boston 1980 · women", [("5K", None), ("10K", None), ("HALF", None), ("30K", None), ("40K", None), ("FINISH", "2:31:56")], "right", "W50")
     O(at("+0.1", "4a") + 0.2, 3.2, ("date", "April 21, 1980", "a hot day in Boston"))
     NUM(at("+0.1", "5a") + 0.4, 3.8, "-25:00", "minutes faster in 6 months", "New York 2:56:29 → Boston 2:31:56", "")
     O(at("two harvard students", "5b") + 0.2, 4.0, ("title", "Sports Illustrated · 1980", "Two Harvard students saw a woman jump in about half a mile from the finish"))
-    NUM(at("ten thousand photos", "6a") + 0.1, 3.6, "10,000", "photos from the first 25 miles", "she is in none of them", "")
+    NUM(at("10,000 photos", "6a") + 0.1, 3.6, "10,000", "photos from the first 25 miles", "she is in none of them", "")
     O(at("race director", "6a") + 0.2, 4.0, ("quote", "She doesn't appear, except at the finish line.", "Will Cloney · race director · 1980"))
     # ---- PART 2
     CH("7a", "2", "The Subway", "New York · October 21, 1979")
-    NUM(at("two fifty-six", "7a"), 3.4, "2:56:29", "New York City Marathon", "her Boston qualifier", "")
+    NUM(at("256.29", "7a"), 3.4, "2:56:29", "New York City Marathon", "her Boston qualifier", "")
     O(at("susan morrow", "7a") + 0.1, 3.6, ("iname", "Susan Morrow", "photographer", "rode the subway with her"))
     SPL(at("+0.1", "7b"), 5.0, "New York 1979", [("START", "Staten Island"), ("ON THE COURSE", "!SUBWAY ~16 MI"), ("FINISH AREA", "\"hurt runner\""),
                                                ("RESULT", "2:56:29")], "right")
@@ -177,16 +177,16 @@ def edl(a, S, O, number, title, name, quote, date, chapter, PART):
     NUM(at("hundred pages", "11b") + 0.2, 3.4, "100+", "pages on one message-board thread", "LetsRun · regular runners", "")
     # ---- PART 5
     CH("11c", "5", "The Race That Never Was", "July 3, 2010")
-    NUM(at("two fifty-six twelve", "11c2") - 0.4, 3.6, "2:56:12", "West Wyoming Marathon · 1st", "July 3, 2010", "WINNER")
+    NUM(at("256 12", "11c2") - 0.4, 3.6, "2:56:12", "West Wyoming Marathon · 1st", "July 3, 2010", "WINNER")
     O(at("richard rodriguez", "11d") + 0.1, 3.8, ("iname", "\"Richard Rodriguez\"", "race director", "the name answering the emails"))
-    NUM(at("twenty-eight", "11d") + 0.1, 3.4, "28", "other finishers listed", "nobody found one who ran", "")
-    O(at("so yes", "11f2") - 0.2, 4.6, ("quote", "So yes, I am absolutely responsible for that.", "Kip Litton · on the West Wyoming Marathon"))
+    NUM(at("28", "11d") + 0.1, 3.4, "28", "other finishers listed", "nobody found one who ran", "")
+    O(at("+0", "11f2") + 0.1, 4.6, ("quote", "So yes, I am absolutely responsible for that.", "Kip Litton · on the West Wyoming Marathon"))
     O(at("witch hunt", "12a") + 0.1, 3.6, ("quote", "A witch hunt.", "Kip Litton"))
-    NUM(at("twenty dollars", "12b") - 0.3, 3.6, "$20", "his household's donations", "per the Cystic Fibrosis Foundation", "")
+    NUM(at("gave 20", "12b") - 0.3, 3.6, "$20", "his household's donations", "per the Cystic Fibrosis Foundation", "")
     O(at("mark singer", "12c") + 0.1, 3.6, ("iname", "Mark Singer", "The New Yorker", "\"Marathon Man\" · August 2012"))
     O(at("his last official result", "12c") + 0.2, 3.4, ("date", "December 2010", "Charlotte · his last official result"))
     # ---- close
-    O(at("twenty-five years after", "13b") + 0.2, 3.6, ("date", "April 18, 2005", "Boston · 25 years later · she breaks the tape"))
+    O(at("25 years after", "13b") + 0.2, 3.6, ("date", "April 18, 2005", "Boston · 25 years later · she breaks the tape"))
     for p in ("3a", "6a", "11c2"): SFX(PART[p] - 0.1, "heartbeat", 0.26)
     SFX(at("disqualified him", "10e") + 0.2, "stamp", 0.30)
     AMBQ(PART["2a"], PART["3b"], "crowd", 0.14)
