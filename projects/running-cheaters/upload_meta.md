@@ -38,3 +38,7 @@ Category 17 (Sports). Chapters already include the 23.2 s mid-roll (inserted at 
 - YouTube: https://www.youtube.com/watch?v=bcwdWFnB-cI, uploaded private via Upload-Post (job aff2992ee55c4e4784ada2cceab6a854), YouTube publishes it at **2026-12-13T22:00:00Z (3:00 PM MT)**, as the user asked. Category 17.
 - Thumbnail (user's thumbnail_user.jpg) and tags set via vidIQ (Composio YouTube quota was used up).
 - Captions (captions_mr.srt): pending; a follow-up is scheduled for 2026-12-14 08:10 UTC, after the quota resets.
+
+## Facebook + TikTok (13 Dec 2026)
+- Facebook Page E.Diamondz: video 3665989270226295 (16:9 MP4, user's thumbnail set as preferred), caption + YouTube link.
+- TikTok (Erin Spider Brown): vertical 1080x1920 (`make_tiktok.sh`, cover `tiktok_cover_user.jpg` from `make_tiktok_cover_user.py` over the first 1.2 s), public, comments on; vidIQ post 018c5132-4b4c-4c38-8182-2d5e79c49be9, delivered.
