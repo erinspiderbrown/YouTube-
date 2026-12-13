@@ -12,17 +12,20 @@
 ## Description
 In 1999, Jerome Young failed a drug test. Almost nobody found out. A secret panel cleared him, his name stayed hidden, and a year later he ran for Team USA in Sydney and came home with an Olympic relay gold medal. Then in 2003 he became world champion, and the paper trail finally caught up with him. This is the story of the cover-up, the relay gold Michael Johnson ended up giving back, and the world title that finally went to Tyree Washington.
 
+Become a member for the videos I can't post public: https://www.youtube.com/sponsor_channel/UCiMHg3V2Q414zFIjb8PyTcg
+
 0:00 "I lost those four gold medals"
 0:50 The kid from Hartford
-1:22 The rise
-3:04 The name under the bar
-4:17 Gold
-4:58 Confidential
-6:12 Paris
-7:36 The paper trail
-8:36 Testimony
-9:58 Who paid for it
-11:51 After
+1:21 Support the channel
+1:45 The rise
+3:27 The name under the bar
+4:40 Gold
+5:21 Confidential
+6:35 Paris
+7:59 The paper trail
+8:59 Testimony
+10:21 Who paid for it
+12:14 After
 
 Footage: CBS Sports (USA Outdoor Championships, 1997), TBS (Goodwill Games, 1998), AP Archive (U.S. Senate hearing, 1999; Beijing, 2008), The High Performance Podcast (Michael Johnson), ThePostGame (Tyree Washington), Holla At Your Boy (Jamie Nieto / Tyree Washington), Channels Television (2013), Iwan Thomas, fan video (National Scholastic meet, 1997).
 Document pages are graphics that summarise the public record: CAS 2004/A/628, USADA (November 10, 2004; June 17, 2008), Los Angeles Times (August 2003), AP, San Francisco Chronicle (May 2008).

@@ -144,6 +144,8 @@ The user said viewers notice the AI voice and that it "doesn't really sound like
 - Composio's own YouTube upload (`YOUTUBE_MULTIPART_UPLOAD_VIDEO`) shares a daily upload quota that is usually used up; don't rely on it.
 - **Upload-Post's free plan allows 10 uploads a month** (hit on 17 Nov 2026). When it refuses, upload with `YOUTUBE_MULTIPART_UPLOAD_VIDEO` (privacy private) right after its quota resets at 08:00 UTC, then set `publishAt` and the thumbnail with vidIQ.
 
+- **Mid-roll in EVERY video (user, 13 Dec 2026: "Be sure to include that within the first 2 minutes of every video that you post").** Insert `projects/midroll/midroll_subscribe_join.mp4` (23.2 s, subscribe + channel membership walkthrough, voice C, -16.5 LUFS) into every long video before posting, somewhere in the first 2 minutes, at a natural break (the end of a chapter/part, right before a chapter card, never mid-sentence or inside a soundbite), with a short dip/blur in and out. Shift the description chapters and the caption .srt by its length after the insert point. Also put the membership link (https://www.youtube.com/sponsor_channel/UCiMHg3V2Q414zFIjb8PyTcg, from the channel bio) in every description. Source/renderer: `projects/midroll/midroll.py`.
+
 - **Length (user, 6 Dec 2026): every YouTube video is at least 8 minutes** (the Yaseen 2:03 video: 10–12 min). Reach it with real content (more story, soundbites), never padding.
 
 - **Titles (user, 20 Nov 2026): short, simple, to the point** (e.g. "Is Rocky Hansen About To Get EXPOSED?"). No long two-part titles with "..." setups.
