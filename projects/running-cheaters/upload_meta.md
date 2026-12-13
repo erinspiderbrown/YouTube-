@@ -6,7 +6,8 @@
 3. She Took The Subway And Won Boston (89)
 
 ## Thumbnail
-`thumbnail.jpg` (1280x720, `make_thumb.py`): Rosie Ruiz in the laurel wreath (HBO 1985 frame of the 1980 finish), "SHE NEVER / **RAN IT.**" cream + red Bebas on the dark left side.
+**USE THE USER'S THUMBNAIL (13 Dec 2026):** `thumbnail_user.jpg` (1280x720, under 2 MB for the YouTube API) / `thumbnail_user_HD.jpg` / original `thumbnail_user.png`: "CHEATING EXPOSED", the runner in the yellow W50 shirt between two police officers. Never replace it.
+Earlier draft (not used): `thumbnail.jpg` (1280x720, `make_thumb.py`): Rosie Ruiz in the laurel wreath (HBO 1985 frame of the 1980 finish), "SHE NEVER / **RAN IT.**" cream + red Bebas on the dark left side.
 
 ## Description
 In 1980 Rosie Ruiz crossed the finish line first at the Boston Marathon with the fastest women's time the course had ever seen, and she didn't know what an interval was. Thirty years later a dentist from Michigan named Kip Litton took the same idea a lot further: late starts, missing splits, clothes that changed mid-race, and a whole marathon that only existed on his own website. This is how both of them did it, and how regular people caught them.
