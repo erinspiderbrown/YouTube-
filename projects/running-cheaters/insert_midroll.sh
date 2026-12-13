@@ -1,7 +1,7 @@
 #!/bin/bash
 # Insert the subscribe/join mid-roll at T (right before the PART 1 card), with a short dip + blur in and out.
 # Usage: insert_midroll.sh IN.mp4 OUT.mp4 [T]
-IN=$1; OUT=$2; T=${3:-48.5}
+IN=$1; OUT=$2; T=${3:-47.95}
 MR=/home/user/YouTube-/projects/midroll/midroll_subscribe_join.mp4
 D=0.35
 ffmpeg -v error -y -i "$IN" -i "$MR" -filter_complex "

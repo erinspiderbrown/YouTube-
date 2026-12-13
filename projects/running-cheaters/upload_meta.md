@@ -15,7 +15,7 @@ In 1980 Rosie Ruiz crossed the finish line first at the Boston Marathon with the
 Become a member for the videos I can't post public: https://www.youtube.com/sponsor_channel/UCiMHg3V2Q414zFIjb8PyTcg
 
 0:00 "What are intervals?"
-0:48 Support the channel
+0:47 Support the channel
 1:12 The Mystery Woman
 5:11 The Subway
 6:15 Never Admitted
@@ -30,4 +30,4 @@ Document pages are graphics that summarise the public record: The New Yorker, "M
 ## Tags
 Rosie Ruiz, Kip Litton, Boston Marathon cheater, marathon cheaters, Rosie Ruiz subway, Jacqueline Gareau, Boston Marathon 1980, West Wyoming Marathon, fake marathon, Marathon Investigation, running scandal, marathon documentary
 
-Category 17 (Sports). Chapters already include the 23.2 s mid-roll (inserted at 0:48.5, in the pause right before the Part 1 card).
+Category 17 (Sports). Chapters already include the 23.2 s mid-roll (inserted at 0:47.95, in the measured silence after "caught em", before the Part 1 card).

@@ -31,7 +31,7 @@ BANNED_ = {"ruiz_fan_1980": [(95.5, 117.5), (0, 9.5)], "ruiz_death_wbz": [(0, 9.
 RR, JG, BR, KL = "Rosie Ruiz", "Jacqueline Gareau", "Bill Rodgers", "Kip Litton"
 PRE_SB = ("ruiz_postrace_1980", 43.20, 51.30, TAGS["ruiz_postrace_1980"], dict(raw=1, subs=1, name=(RR, "minutes after the finish", "Boston · April 21, 1980")))
 SB_LIST = [  # ((insert phrase or "^" for part start, part), src, a, b, credit[, opts])
-    (("^", "3a"), "gareau_torsun", 46.30, 58.28, TAGS["gareau_torsun"], dict(subs=1, name=(JG, "the real winner", "Boston 1980"))),
+    (("^", "3a"), "gareau_torsun", 46.30, 58.28, TAGS["gareau_torsun"], dict(subs=1, name=(JG, "the real winner", "Boston 1980"), subfix=[("Rosie Louise", "Rosie Ruiz"), ("Rogers", "Rodgers")])),
     (("^", "3b"), "ruiz_postrace_1980", 69.10, 80.70, TAGS["ruiz_postrace_1980"], dict(raw=1, subs=1)),
     (("^", "4a"), "ruiz_death_wbz", 82.80, 97.62, TAGS["ruiz_death_wbz"], dict(raw=1, subs=1, name=(BR, "won the men's race, 1980", "WBZ · 2019"),
                                                                               subfix=[("Rogers", "Rodgers"), ("to hear", "to here")])),
