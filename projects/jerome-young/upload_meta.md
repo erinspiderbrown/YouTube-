@@ -38,3 +38,5 @@ Results and records: World Athletics, Olympedia, Track & Field News, ESPN/AP arc
 Jerome Young, Jerome Young doping, Jerome Young cover up, USATF cover up, Sydney 2000 4x400, Michael Johnson relay gold stripped, Antonio Pettigrew, Tyree Washington, Trevor Graham, track and field doping scandal, track and field documentary, Olympic gold stripped
 
 Category 17 (Sports).
+
+<!-- hosted (with mid-roll, 13:56): vidIQ uploadId 66dc7d79-e392-4a60-9f63-786f967ce8c4 -->
