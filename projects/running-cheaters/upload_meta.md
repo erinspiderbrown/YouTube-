@@ -29,4 +29,4 @@ Document pages are graphics that summarise the public record: The New Yorker, "M
 ## Tags
 Rosie Ruiz, Kip Litton, Boston Marathon cheater, marathon cheaters, Rosie Ruiz subway, Jacqueline Gareau, Boston Marathon 1980, West Wyoming Marathon, fake marathon, Marathon Investigation, running scandal, marathon documentary
 
-Category 17 (Sports). Chapters already include the 23.2 s mid-roll (inserted at 0:48.9, before the Part 1 card).
+Category 17 (Sports). Chapters already include the 23.2 s mid-roll (inserted at 0:48.5, in the pause right before the Part 1 card).
