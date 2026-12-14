@@ -6,7 +6,7 @@
 3. Track And Field Stole His $27 Million (82)
 
 ## Thumbnail
-`thumbnail.jpg` (1280x720, `make_thumb.py`): Butch in Zurich right after the 43.29 (teammates lifting his arm), "$27,356,008" in cream struck through in red, "STOLEN?" giant red Bebas on the dark left side.
+`thumbnail.jpg` (1280x720, `make_thumb.py`, v2 14 Dec 2026): real press photo (USATF Hall of Fame photo of Butch with the relay baton in Team USA kit, 1920x960 print scan, `photos/usatf_hof.png`), his face big on the right, "THEY NEVER" white Montserrat Black Italic + "PAID HIM" giant red with a white underline swoosh, top-left. No video stills (user: they are low quality).
 
 ## Description
 In 1988 Butch Reynolds ran 43.29 and broke a 400m world record that had stood for 20 years. Two years later one urine sample took everything from him: a lab sheet that circled the wrong code, an American arbitrator and his own federation who both cleared him, a Supreme Court justice who said let him run, and a $27,356,008 judgment he never saw one penny of. This is how the people who accused him got to be the judge on their own case.
