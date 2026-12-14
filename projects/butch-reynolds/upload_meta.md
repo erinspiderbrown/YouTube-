@@ -50,3 +50,4 @@ Category 17 (Sports). Chapters already include the 23.2 s mid-roll (inserted at 
 - Facebook retries at ~04:50 UTC: 504 (720p file_url), then 400 "Service temporarily unavailable" (resumable). Nothing was posted. Auto-retry scheduled for +30 min.
 - 05:25 UTC retry: 500 again; an 8 s unpublished test clip also got "Service temporarily unavailable", so it's a Facebook-side upload problem. Next auto-retry ~07:30 UTC.
 - 07:27 UTC: Facebook uploads working again. Posted the 720p file via file_url: video id 1163251386514298 (https://www.facebook.com/reel/1163251386514298/). Thumbnail set (is_preferred). An 8 s unpublished test video (2595594094264273) was deleted.
+- 08:12 UTC: English caption track uploaded to 1rvFLcAzM_M (caption id AUieDaaD_0qSaNnZaXS0kYoB8PgBGdp0KKNuey0w2fT6h1uLlD2-sqE9, serving). Title/description/thumbnail untouched.
