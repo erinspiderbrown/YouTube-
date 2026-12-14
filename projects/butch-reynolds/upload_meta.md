@@ -1,0 +1,35 @@
+# Butch Reynolds: upload metadata
+
+## Title options (short; vidIQ score)
+1. **The Drug Test That Wasn't His** (88; recommended)
+2. He Sued Track And Field And Won $27 Million (86)
+3. Track And Field Stole His $27 Million (82)
+
+## Thumbnail
+`thumbnail.jpg` (1280x720, `make_thumb.py`): Butch in Zurich right after the 43.29 (teammates lifting his arm), "$27,356,008" in cream struck through in red, "STOLEN?" giant red Bebas on the dark left side.
+
+## Description
+In 1988 Butch Reynolds ran 43.29 and broke a 400m world record that had stood for 20 years. Two years later one urine sample took everything from him: a lab sheet that circled the wrong code, an American arbitrator and his own federation who both cleared him, a Supreme Court justice who said let him run, and a $27,356,008 judgment he never saw one penny of. This is how the people who accused him got to be the judge on their own case.
+
+Become a member for the videos I can't post public: https://www.youtube.com/sponsor_channel/UCiMHg3V2Q414zFIjb8PyTcg
+
+0:00 "I didn't get a penny of it"
+0:48 The Record
+1:52 Support the channel
+2:15 Sample H5
+5:10 Cleared, Twice
+6:07 Reynolds v. IAAF
+7:46 $27,356,008
+9:22 Vacated
+
+Butch in his own words: The Bolt Podcast, Pro Mindset podcast, Wharton School talk (University of Pennsylvania).
+Race footage: Weltklasse Zürich (August 17, 1988 and 1990), TVE (1988 U.S. Olympic Trials), TNT (1993 USA Championships).
+Court records: Reynolds v. IAAF, 505 U.S. 1301 (1992); Reynolds v. IAAF, 23 F.3d 1110 (6th Cir. 1994); S.D. Ohio default judgment (December 3, 1992). Document pages are re-typed summaries of the record and contemporary reports (UPI, AP, Track & Field News, McArdle 2003).
+Photos (Wikimedia Commons): U.S. Supreme Court building (CC BY-SA 4.0); John Paul Stevens (Steve Petteway, U.S. Supreme Court, public domain); Lee Evans (CC BY-SA 2.0); Michael Johnson (Barcex, CC BY-SA 4.0); Ohio Stadium (Lectrician2, CC BY-SA 4.0); Akron skyline (CC0); Joseph P. Kinneary U.S. Courthouse (CC BY-SA 4.0); Stade Louis II (public domain).
+
+#TrackAndField #ButchReynolds #400m
+
+## Tags
+Butch Reynolds, Butch Reynolds drug test, Reynolds v IAAF, 43.29, 400m world record, track and field scandal, IAAF lawsuit, $27 million judgment, Michael Johnson, Lee Evans, doping scandal, track and field documentary
+
+Category 17 (Sports). Chapters already include the 23.2 s mid-roll (inserted at 1:52.39, in the silence between parts 2c and 3a, before the "Sample H5" card). Captions: `captions_mr.srt` (`make_captions.py`, mid-roll shift included).
