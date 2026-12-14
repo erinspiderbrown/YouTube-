@@ -39,6 +39,7 @@ print(len(out), "cues; last", s2t(out[-1][1]))
 s = open(f"{B.P}/captions_mr.srt").read()
 for a_, b_ in [("256.29", "2:56:29"), ("234-28", "2:34:28"), ("2-31-56", "2:31:56"), ("256 12", "2:56:12"), ("with 252.", "with 2:52:12."), ("in 319, 325", "in 3:19, 3:25"),
                ("run 320", "run 3:20"), ("Guro", "Gareau"), ("Jaclyn", "Jacqueline"), ("Bill Rogers", "Bill Rodgers"), ("Kyle Stroud", "Kyle Strode"), ("Imma", "I'ma"),
-               ("close changes", "clothes changes"), ("maths out", "mats out"), ("Rich Rodriguez", "Richard Rodriguez"), ("Kip Dental", "Kip's dental"), ("Missoula Montana", "Missoula, Montana")]:
+               ("close changes", "clothes changes"), ("maths out", "mats out"), ("Rich Rodriguez", "Richard Rodriguez"), ("Kip Dental", "Kip's dental"), ("Missoula Montana", "Missoula, Montana"),
+               ("for the none at all.", "for the world federation said there's no doubt, none at all."), ("$27 ,356 ,000.", "$27,356,008."), ("Semi -final,", "Semifinal,"), ("44 -14.", "44.14.")]:
     s = s.replace(a_, b_)
 open(f"{B.P}/captions_mr.srt", "w").write(s)
