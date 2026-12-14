@@ -17,7 +17,7 @@ Become a member for the videos I can't post public: https://www.youtube.com/spon
 
 0:00 He blamed a kiss
 0:47 Dieter Baumann: the toothpaste
-1:23 Support the channel
+1:22 Support the channel
 1:46 Dennis Mitchell: beer and his wife
 2:43 LaShawn Merritt: the pill
 6:30 Jarrion Lawson: the beef bowl
@@ -32,4 +32,4 @@ Photos (Wikimedia Commons): Dieter Baumann (Sastognuti, CC BY-SA 4.0; Matthias R
 ## Tags
 drug test excuses, craziest drug test excuses, failed drug test, track and field doping, LaShawn Merritt, Jarrion Lawson beef bowl, Gil Roberts kiss, Dieter Baumann toothpaste, Dennis Mitchell, doping excuses, track and field scandal, USADA, CAS
 
-Category 17 (Sports). The chapters already include the 23.2 s mid-roll, inserted at 1:23.0 in the silence before the Mitchell "SAMPLE 2" card. Captions: `captions_mr.srt` (`make_captions.py`, mid-roll shift included).
+Category 17 (Sports). The chapters already include the 23.2 s mid-roll, inserted at 1:22.65 in the silence before the Mitchell "SAMPLE 2" card. Captions: `captions_mr.srt` (`make_captions.py`, mid-roll shift included).

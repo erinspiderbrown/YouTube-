@@ -3,7 +3,7 @@ import json, dte_build as B
 B.build_edl()
 ws = [dict(w) for sg in json.load(open(f"{B.P}/words_raw.json")) for w in sg["words"]]
 FIX = {}
-MR, MRD = 83.0, 23.2   # mid-roll insert point and length
+MR, MRD = 82.65, 23.2   # mid-roll insert point and length
 for i, w in enumerate(ws):
     w["w"] = w["w"].strip()
     if w["w"] in FIX: w["w"] = FIX[w["w"]]

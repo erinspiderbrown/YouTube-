@@ -29,7 +29,7 @@ CROPS_ = {"tv4_merritt": "crop=iw*0.82:ih*0.82:0:ih*0.18", "wavy_merritt_cas": "
 VERTCROP = set(); LAND = set()
 BANNED_ = {"tv4_merritt": [(0, 82.0), (238.0, 270.0)],          # IOC officials + Olympic rings, World Champs race broadcast
            "wavy_merritt_cas": [(40.0, 51.0), (68.0, 79.0), (88.0, 101.0), (128.0, 165.0)],   # NBC-affiliate race inserts
-           "rader_merritt": [(0, 11.0), (44.0, 69.0), (92.0, 131.0), (176.0, 999)],           # NBC-bugged race footage
+           "rader_merritt": [(0, 11.0), (44.0, 71.3), (91.0, 131.0), (176.0, 999)],           # NBC-bugged race footage
            "powerhour_lawson": [(0, 135.0)], "si_roberts": [(26.0, 37.0), (48.0, 999)], "scripps_roberts": [(70.0, 999)],
            "wapo_merritt": [(162.0, 999)], "gil_trials2016_fan": [(0, 3.0), (54.5, 999)], "mitchell_10ys": [(105.0, 999)]}
 
@@ -42,9 +42,9 @@ SB_LIST = [
     L("^", "4c", "wapo_merritt", 26.03, 42.61, **NM("LaShawn Merritt", "2008 Olympic 400m champion", "The Washington Post · 2012")),
     L("^", "4d", "tv4_merritt", 37.64, 43.48, vsrc="tv4_merritt", vss=100.0),
     L("and da panel kinda", "4d", "wapo_merritt", 79.77, 89.23),
-    L("his side took", "4e", "wavy_merritt_cas", 80.56, 106.92, vsrc="wavy_merritt_cas", vss=0.0),
-    L("^", "4f", "wavy_merritt_cas", 59.10, 76.16, vsrc="wavy_merritt_cas", vss=101.0, **NM("LaShawn Merritt", "the day the rule was thrown out", "October 6, 2011")),
-    L("^", "5a", "rader_merritt", 69.72, 91.56, vsrc="rader_merritt", vss=69.0),
+    L("his side took", "4e", "wavy_merritt_cas", 80.56, 106.92, vsrc="ph_cas", vss=0.0),
+    L("^", "4f", "wavy_merritt_cas", 59.10, 76.16, vsrc="ph_merritt_2012", vss=0.0, **NM("LaShawn Merritt", "the day the rule was thrown out", "October 6, 2011")),
+    L("^", "5a", "rader_merritt", 69.72, 91.56, vsrc="ph_merritt_osaka", vss=0.0),
     L("^", "5b", "letsrun_lawson_worlds", 3.12, 12.46, **NM("Jarrion Lawson", "world silver · long jump", "LetsRun.com · 2017")),
     L("^", "5c", "pigtrail_lawson", 198.58, 223.06, vsrc="ph_lawson_2018", vss=0.0, **NM("Jarrion Lawson", "on the phone · cleared", "Pig Trail Nation · 2020")),
     L("^", "5d", "powerhour_lawson", 244.56, 254.98, vsrc="ph_lawson_2018b", vss=0.0),
@@ -78,7 +78,7 @@ BEATS = {
     "4d": [("+0", "tv4_merritt", 135.0, {}), ("ain't nobody", "tv4_merritt", 290.0, {}), ("olympic champ", "wapo_merritt", 98.0, {}),
            ("21 months", "tv4_merritt", 310.0, {})],
     "4e": [("+0", "wavy_merritt_cas", 20.0, {}), ("anybody banned", "ph_cas_door", 0.0, {}), ("even after", "tv4_merritt", 178.0, BWS),
-           ("his side took", "ph_cas", 0.0, {}), ("october", "wavy_merritt_cas", 53.0, {}), ("opened da door", "wavy_merritt_cas", 112.0, {})],
+           ("his side took", "ph_cas", 0.0, {}), ("october", "wavy_merritt_cas", 55.0, {}), ("opened da door", "wavy_merritt_cas", 112.0, {})],
     "4f": [("+0", "wapo_merritt", 108.0, {}), ("pulled up", "wapo_merritt", 125.0, BWS), ("fought a whole year", "tv4_merritt", 340.0, BW),
            ("next year", "letsrun_merritt_2013worlds", 2.0, {}), ("4374", "letsrun_merritt_2013worlds", 50.0, {})],
     "5a": [("+0", "ibil_lawson", 62.0, {}), ("jesse owens", "ph_lawson_2018b", 0.0, {}), ("won da 100", "ibil_lawson", 200.0, {})],
