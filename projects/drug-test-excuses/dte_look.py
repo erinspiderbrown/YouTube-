@@ -18,12 +18,12 @@ def _f(name, sz, var=None):
     if k not in _fc:
         f = ImageFont.truetype(F + name, int(sz))
         if var:
-            try: f.set_variation_by_axes(var)
+            try: f.set_variation_by_axes(list(var))
             except Exception: pass
         _fc[k] = f
     return _fc[k]
 def disp(sz, wt=700): return _f("Syne[wght].ttf", sz, (wt,))
-def mono(sz, wt=400): return _f("MartianMono[wdth,wght].ttf", sz, (100, wt))
+def mono(sz, wt=400): return _f("MartianMono[wdth,wght].ttf", sz, (wt, 100))
 def ital(sz): return _f("Fraunces-Italic.ttf", sz)
 
 def fill(im):
