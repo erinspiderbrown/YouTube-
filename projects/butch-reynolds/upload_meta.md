@@ -38,3 +38,8 @@ Photos (Wikimedia Commons): U.S. Supreme Court building (CC BY-SA 4.0); John Pau
 Butch Reynolds, Butch Reynolds drug test, Reynolds v IAAF, 43.29, 400m world record, track and field scandal, IAAF lawsuit, $27 million judgment, Michael Johnson, Lee Evans, doping scandal, track and field documentary
 
 Category 17 (Sports). Chapters already include the 23.2 s mid-roll (inserted at 1:52.39, in the silence between parts 2c and 3a, before the "Sample H5" card). Captions: `captions_mr.srt` (`make_captions.py`, mid-roll shift included).
+
+## Upload (14 Dec 2026)
+- YouTube: https://www.youtube.com/watch?v=1rvFLcAzM_M, uploaded private via Upload-Post (job 98890b5832f94db69978dc0ab3e54212), YouTube publishes it at **2026-12-14T13:00:00Z (6:00 AM MT)**. Category 17.
+- Uploaded file: `Butch_Reynolds_upload.mp4` (re-encode at 4.8 Mbps, 427 MB; Higgsfield refused the 537 MB master with HTTP 413), hosted via vidIQ.
+- Thumbnail and tags set via vidIQ (Composio YouTube quota was exhausted). Captions (`captions_mr.srt`) scheduled for after the 08:00 UTC quota reset.
