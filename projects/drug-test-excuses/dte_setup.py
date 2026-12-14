@@ -18,7 +18,7 @@ def clip(im, name, dur=32):
     p = f"{OUT}/{name}.png"; im.convert("RGB").save(p)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", p, "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", str(dur), "-r", "24",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-c:a", "aac", f"{OUT}/{name}.mp4"], check=True)
-FOCUS = {"merritt_2012": (0, 0.05, 1, 0.62), "lawson_2018": (0, 0.05, 1, 0.55), "lawson_2018b": (0, 0.1, 1, 0.6), "merritt_osaka": (0, 0.1, 1, 0.65),
+FOCUS = {"merritt_2012": (0, 0.05, 1, 0.62), "lawson_2018": (0, 0.05, 1, 0.55), "lawson_2018b": (0, 0.1, 1, 0.6), "merritt_osaka": (0, 0.02, 1, 0.42),
          "cas_door": (0, 0.0, 1, 0.55)}
 for f in os.listdir(f"{P}/photos"):
     if not f.endswith(".jpg"): continue
