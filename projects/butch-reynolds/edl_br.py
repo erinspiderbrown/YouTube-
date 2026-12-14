@@ -39,7 +39,7 @@ def L(ph, part, k, **o):
     return ((ph, part), src, a, b, TAGS[src], o)
 SB_LIST = [
     L("^", "2c", "S2"),
-    L("^", "3b", "S3", vsrc="ph_monaco", vss=0.0, name=(BR, "speaking at the Wharton School", "University of Pennsylvania")),
+    L("^", "3b", "S3", vsrc="z90", vss=82.0, slow=0.8, name=(BR, "speaking at the Wharton School", "University of Pennsylvania")),
     L("^", "3c", "S4", vsrc="lag", vss=313.0, bw=1),
     L("^", "4b", "S5", name=(BR, "today", "Pro Mindset podcast")),
     L("^", "5a", "S6"),
@@ -96,8 +96,8 @@ BEATS = {
     "9b": [("+0", "u93i", 92.0, BWS), ("primo", "u93", 350.0, {})],
     "10a": [("+0", "ph_appeal", 0.0, {}), ("threw out", "z88", 156.0, BWS), ("not cause", "z88", 0.0, BWS), ("personal jurisdiction", "ph_appeal", 3.0, {}),
             ("paperwork reason", "ph_appeal", 6.0, {}), ("one penny", "z90", 115.0, BWS)],
-    "10b": [("+0", "ph_scotus", 0.0, BW), ("arbitrator", "ph_aaa", 0.0, BW), ("own federation", "z88", 121.0, BWS)],
-    "10c": [("+0", "ph_judg", 0.0, BW), ("none of it mattered", "ph_appeal", 0.0, BW), ("accused", "z90", 98.0, BWS), ("judge on their own", "ph_iaaf", 0.0, BW)],
+    "10b": [("+0", "ph_scotus", 0.0, BW), ("arbitrator", "lag", 313.0, BWS), ("own federation", "z88", 121.0, BWS)],
+    "10c": [("+0", "z88", 130.0, BWS), ("none of it mattered", "lag", 171.0, BWS), ("accused", "z90", 98.0, BWS), ("judge on their own", "z90", 164.0, BWS)],
     "11a": [("+0", "u93", 230.0, {}), ("95", "u93", 250.0, SL), ("96", "t88", 128.0, BW), ("hamstring", "t88", 42.0, BWS), ("11 years", "lag", 455.0, SL),
             ("michael johnson", "ph_mj", 0.0, {}), ("retired", "z88", 148.0, SL), ("ain't nobody ever", "z88", 165.0, BWS)],
     "11b": [("+0", "bolt", 600.0, {}), ("family", "bolt", 1000.0, {}), ("same story", "pm", 700.0, {}), ("36 years later", "bolt", 3400.0, {})],
