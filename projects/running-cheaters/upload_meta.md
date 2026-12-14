@@ -42,3 +42,4 @@ Category 17 (Sports). Chapters already include the 23.2 s mid-roll (inserted at 
 ## Facebook + TikTok (13 Dec 2026)
 - Facebook Page E.Diamondz: video 3665989270226295 (16:9 MP4, user's thumbnail set as preferred), caption + YouTube link.
 - TikTok (Erin Spider Brown): vertical 1080x1920 (`make_tiktok.sh`, cover `tiktok_cover_user.jpg` from `make_tiktok_cover_user.py` over the first 1.2 s), public, comments on; vidIQ post 018c5132-4b4c-4c38-8182-2d5e79c49be9, delivered.
+- 14 Dec 2026 08:10 UTC: English caption track uploaded to bcwdWFnB-cI (caption id AUieDaaEyZAoB8g65-sFpWm0a44XapeLjwDb_FG22_cqfpfbExUlyOov, serving). Title/description/thumbnail untouched.
