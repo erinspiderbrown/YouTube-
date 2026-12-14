@@ -1,4 +1,4 @@
-"""Link clips + transcripts into scratchpad dte/all, and turn Commons photos into graded 9 s clips (ph_*.mp4)."""
+"""Link clips + transcripts into scratchpad dte/all, and turn Commons photos into graded 32 s clips (ph_*.mp4)."""
 import os, json, subprocess, sys
 P = "/home/user/YouTube-/projects/drug-test-excuses"; sys.path.insert(0, P)
 from dte_look import grade
@@ -14,7 +14,7 @@ for nm, off in (("ph_a", 200.0), ("ph_b", 1320.0)):
     for s in json.load(open(f"{P}/tx/{nm}.json")):
         segs.append(dict(start=s["start"] + off, end=s["end"] + off, text=s["text"], words=[dict(w=w["w"], s=w["s"] + off, e=w["e"] + off) for w in s["words"]]))
 json.dump(segs, open(f"{OUT}/powerhour_lawson_words.json", "w"))
-def clip(im, name, dur=9):
+def clip(im, name, dur=32):
     p = f"{OUT}/{name}.png"; im.convert("RGB").save(p)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", p, "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", str(dur), "-r", "24",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-c:a", "aac", f"{OUT}/{name}.mp4"], check=True)

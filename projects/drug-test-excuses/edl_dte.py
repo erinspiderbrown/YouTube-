@@ -40,11 +40,11 @@ NM = lambda n, r, w="": dict(name=(n, r, w))
 PRE_SB = ("scripps_roberts", 1.22, 21.36, TAGS["scripps_roberts"], dict(subs=1))
 SB_LIST = [
     L("^", "4c", "wapo_merritt", 26.03, 42.61, **NM("LaShawn Merritt", "2008 Olympic 400m champion", "The Washington Post · 2012")),
-    L("^", "4d", "tv4_merritt", 37.64, 43.48),
+    L("^", "4d", "tv4_merritt", 37.64, 43.48, vsrc="tv4_merritt", vss=100.0),
     L("and da panel kinda", "4d", "wapo_merritt", 79.77, 89.23),
-    L("his side took", "4e", "wavy_merritt_cas", 80.56, 106.92),
-    L("^", "4f", "wavy_merritt_cas", 59.10, 76.16, **NM("LaShawn Merritt", "the day the rule was thrown out", "October 6, 2011")),
-    L("^", "5a", "rader_merritt", 69.72, 91.56),
+    L("his side took", "4e", "wavy_merritt_cas", 80.56, 106.92, vsrc="wavy_merritt_cas", vss=0.0),
+    L("^", "4f", "wavy_merritt_cas", 59.10, 76.16, vsrc="wavy_merritt_cas", vss=101.0, **NM("LaShawn Merritt", "the day the rule was thrown out", "October 6, 2011")),
+    L("^", "5a", "rader_merritt", 69.72, 91.56, vsrc="rader_merritt", vss=69.0),
     L("^", "5b", "letsrun_lawson_worlds", 3.12, 12.46, **NM("Jarrion Lawson", "world silver · long jump", "LetsRun.com · 2017")),
     L("^", "5c", "pigtrail_lawson", 198.58, 223.06, vsrc="ph_lawson_2018", vss=0.0, **NM("Jarrion Lawson", "on the phone · cleared", "Pig Trail Nation · 2020")),
     L("^", "5d", "powerhour_lawson", 244.56, 254.98, vsrc="ph_lawson_2018b", vss=0.0),
@@ -60,7 +60,7 @@ BW = dict(bw=1); SL = dict(slow=0.6); BWS = dict(bw=1, slow=0.6); LB = dict(lb=1
 BEATS = {
     "1a": [("+0", "scripps_roberts", 14.3, {}), ("failed a drug test", "si_roberts", 11.6, {}), ("kissin", "ph_gil_cu", 0.0, {})],
     "1b": [("+0", "letsrun_merritt_2013usa", 30.0, BW), ("every one of", "ibil_lawson", 418.0, BWS), ("i really believe", "wapo_merritt", 65.0, {}),
-           ("ain't buyin", "mitchell_milan96", 6.0, BWS), ("kissin one", "si_roberts", 46.5, SLB)],
+           ("ain't buyin", "mitchell_milan96", 6.0, BWS), ("kissin one", "si_roberts", 45.0, SLB)],
     "2a": [("+0", "ph_baumann", 0.0, {}), ("distance runner", "ph_baumann2", 0.0, {}), ("late", "ap_baumann", 20.5, BW),
            ("his story", "ph_toothpaste", 0.0, {}), ("police actually", "ph_toothpaste", 4.0, dict(punch=0.2))],
     "2b": [("+0", "ap_baumann", 46.0, BW), ("world federation", "ap_baumann", 0.5, BWS), ("two years", "ph_baumann", 3.0, BW),
@@ -93,13 +93,13 @@ BEATS = {
            ("same steroid", "ph_gyudon", 5.0, BW), ("how much luck", "ibil_lawson", 418.0, BWS)],
     "6a": [("+0", "scripps_roberts", 9.5, {}), ("ran da relay", "scripps_roberts", 4.8, {}), ("march 2017", "si_roberts", 11.6, {}),
            ("masking agent", "scripps_roberts", 38.3, {})],
-    "6b": [("+0", "si_roberts", 15.5, {}), ("sinus", "scripps_roberts", 42.9, SL), ("pour it", "si_roberts", 35.5, {}), ("kissin", "ph_gil_cu", 0.0, {})],
-    "6c": [("+0", "si_roberts", 19.4, {}), ("days after", "scripps_roberts", 62.0, {}), ("44-22", "scripps_roberts", 66.5, SL)],
-    "6d": [("+0", "gil_trials2016_fan", 40.0, {}), ("nah", "ph_gil_cu", 2.0, BW), ("test positive again", "si_roberts", 23.0, BW),
+    "6b": [("+0", "si_roberts", 15.5, {}), ("sinus", "scripps_roberts", 42.9, SL), ("pour it", "si_roberts", 37.3, {}), ("kissin", "ph_gil_cu", 0.0, {})],
+    "6c": [("+0", "si_roberts", 15.0, {}), ("days after", "scripps_roberts", 62.0, {}), ("44-22", "scripps_roberts", 66.5, SL)],
+    "6d": [("+0", "gil_trials2016_fan", 40.0, {}), ("nah", "ph_gil_cu", 2.0, BW), ("test positive again", "si_roberts", 38.0, BW),
            ("protein powder", "scripps_roberts", 42.9, BW)],
     "6e": [("+0", "scripps_roberts", 57.3, BW), ("four different", "si_roberts", 7.8, BWS), ("he even argued", "gil_trials2016_fan", 20.0, BW),
            ("arbitrator said no", "ph_cas", 4.0, BW)],
-    "6f": [("+0", "si_roberts", 46.6, SL), ("lookin back", "ph_gil_cu", 3.0, SL)],
+    "6f": [("+0", "si_roberts", 38.0, SL), ("lookin back", "ph_gil_cu", 3.0, SL)],
     "6ff": [("+0", "letsrun_merritt_2013worlds", 30.0, {}), ("jarrion", "letsrun_lawson_worlds", 100.0, {}), ("but gil", "ph_gil_cu", 0.0, BWS)],
 }
 
