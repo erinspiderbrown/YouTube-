@@ -1,9 +1,14 @@
 # Butch Reynolds: upload metadata
 
-## Title options (short; vidIQ score)
-1. **The Drug Test That Wasn't His** (88; recommended)
-2. He Sued Track And Field And Won $27 Million (86)
-3. Track And Field Stole His $27 Million (82)
+## Title options (vidIQ score; 14 Dec 2026, based on the channel's top videos)
+**Uploaded with: America's 400m World Record Holder... What Went Wrong?** (97)
+1. America's 400m World Record Holder... What Went Wrong? (97): the Tuohy/Boling/Steiner formula
+2. The Fall Of America's 400m World Record Holder (96): the "Fall Of America's Fastest Man" formula
+3. The World Record Holder Track And Field Tried To Erase (96)
+4. America's Fastest 400m Runner Was Set Up? (95)
+5. The Drug Test That Wasn't His (88)
+6. He Beat Track And Field In Court... They Never Paid (86)
+7. Track And Field Owes Him $27 Million (80)
 
 ## Thumbnail
 `thumbnail.jpg` (1280x720, `make_thumb.py`, v2 14 Dec 2026): real press photo (USATF Hall of Fame photo of Butch with the relay baton in Team USA kit, 1920x960 print scan, `photos/usatf_hof.png`), his face big on the right, "THEY NEVER" white Montserrat Black Italic + "PAID HIM" giant red with a white underline swoosh, top-left. No video stills (user: they are low quality).
