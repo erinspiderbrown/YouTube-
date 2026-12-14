@@ -43,3 +43,8 @@ Category 17 (Sports). Chapters already include the 23.2 s mid-roll (inserted at 
 - YouTube: https://www.youtube.com/watch?v=1rvFLcAzM_M, uploaded private via Upload-Post (job 98890b5832f94db69978dc0ab3e54212), YouTube publishes it at **2026-12-14T13:00:00Z (6:00 AM MT)**. Category 17.
 - Uploaded file: `Butch_Reynolds_upload.mp4` (re-encode at 4.8 Mbps, 427 MB; Higgsfield refused the 537 MB master with HTTP 413), hosted via vidIQ.
 - Thumbnail and tags set via vidIQ (Composio YouTube quota was exhausted). Captions (`captions_mr.srt`) scheduled for after the 08:00 UTC quota reset.
+
+## TikTok + Facebook (14 Dec 2026)
+- TikTok: vertical `Butch_Reynolds_tiktok.mp4` (1080x1920, cover `tiktok_cover.jpg` over the first 1.2 s), vidIQ upload 07510a49-1d68-4ca6-9bfe-8db52ab6c0d8, post 30f3768f-4546-4bd6-a952-56f3e6305795 to Erin Spider Brown: public, comments on, music confirmed. Status: completed (delivered).
+- Facebook (E.Diamondz): the 427 MB 16:9 file failed (504 on file_url, 500 on resumable upload). Re-encoded to 720p 2.2 Mbps (`Butch_Reynolds_fb720.mp4`, 204 MB, vidIQ upload 77c0dc5f-1b7e-463a-9312-959cb5040e00) and posted via file_url.
+- Facebook retries at ~04:50 UTC: 504 (720p file_url), then 400 "Service temporarily unavailable" (resumable). Nothing was posted. Auto-retry scheduled for +30 min.
