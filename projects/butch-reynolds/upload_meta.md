@@ -48,3 +48,4 @@ Category 17 (Sports). Chapters already include the 23.2 s mid-roll (inserted at 
 - TikTok: vertical `Butch_Reynolds_tiktok.mp4` (1080x1920, cover `tiktok_cover.jpg` over the first 1.2 s), vidIQ upload 07510a49-1d68-4ca6-9bfe-8db52ab6c0d8, post 30f3768f-4546-4bd6-a952-56f3e6305795 to Erin Spider Brown: public, comments on, music confirmed. Status: completed (delivered).
 - Facebook (E.Diamondz): the 427 MB 16:9 file failed (504 on file_url, 500 on resumable upload). Re-encoded to 720p 2.2 Mbps (`Butch_Reynolds_fb720.mp4`, 204 MB, vidIQ upload 77c0dc5f-1b7e-463a-9312-959cb5040e00) and posted via file_url.
 - Facebook retries at ~04:50 UTC: 504 (720p file_url), then 400 "Service temporarily unavailable" (resumable). Nothing was posted. Auto-retry scheduled for +30 min.
+- 05:25 UTC retry: 500 again; an 8 s unpublished test clip also got "Service temporarily unavailable", so it's a Facebook-side upload problem. Next auto-retry ~07:30 UTC.
