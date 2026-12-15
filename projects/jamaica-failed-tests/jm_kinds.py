@@ -94,7 +94,7 @@ def title(t, dur, kicker, headline):
 
 def rows(t, dur, ttl, rws, side="right", foot=""):
     """fact sheet: rows [(label, value)]; '!X' -> bold value with filled dot, '+X' -> value with hollow dot"""
-    im = blank(); k = inout(t, dur, 0.5, 0.5); im.alpha_composite(scrim(side, 225 * k))
+    im = blank(); k = inout(t, dur, 0.5, 0.5); im.alpha_composite(scrim(side, 250 * k)); im.alpha_composite(scrim(side, 120 * k))
     L = blank(); d = ImageDraw.Draw(L); w = 720; x = W - 128 - w if side == "right" else 128; n = len(rws); rh = 78
     y = max(150, (H - (n * rh + 120)) // 2)
     d.text((x, y), ttl, font=G(40, 700), fill=A(WHITE, 255 * k * ease(t / 0.5)))
@@ -104,7 +104,7 @@ def rows(t, dur, ttl, rws, side="right", foot=""):
         a = 255 * k * ease((t - 0.5 - i * step) / 0.4); yy = y + i * rh
         if a <= 1: continue
         d.line([x, yy + rh - 8, x + w, yy + rh - 8], fill=A(WHITE, a * 0.16), width=1)
-        d.text((x, yy + 18), lb, font=G(30, 400), fill=A(GREY, a))
+        d.text((x, yy + 18), lb, font=G(30, 500), fill=A((226, 225, 221), a))
         if v and v[0] in "!+":
             vv = v[1:]; f = G(36, 750 if v[0] == "!" else 500); tw = f.getlength(vv)
             d.text((x + w, yy + 12), vv, font=f, fill=A(WHITE, a), anchor="ra")

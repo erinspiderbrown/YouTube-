@@ -152,7 +152,7 @@ def edl(a, S, O, number, title, name, quote, date, chapter, PART):
     NUM = lambda t, dur, *x: O(t, dur, ("number",) + x)
     DOC = lambda t, dur, pg, box, cap, src: O(t, dur, ("doc", f"{D}/{pg}", box, cap, src))
     # ---- open
-    title(PART["1a"] + 0.2, 4.2, "Usain Bolt, London, August 2017", "Never failed a drug test.")
+    title(PART["1a"] + 0.2, 4.2, "Usain Bolt, 8-time Olympic champion", "Never failed a drug test.")
     O(PART["1b"] + 0.1, 9.0, ("circle", "Usain Bolt", WALL, "", PH))
     # ---- 2 Ben Johnson, Christie
     CASE("2a", 1, "Ben Johnson", 1988, "Seoul Olympics", "Stanozolol", "Gold stripped. Life ban in 1993")
