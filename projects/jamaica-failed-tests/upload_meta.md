@@ -8,6 +8,8 @@ Other options:
 - Jamaica's Drug Test Problem
 
 ## Thumbnail
+**FINAL: the user's own thumbnail** (`thumb/thumbnail_user.jpg`, from `thumbnail_user_orig.png`; 5 Jamaican sprinters: Campbell-Brown, Powell, Simpson, B. Williams, Blake; "THEY ALL FAILED"). Set via vidIQ 15 Dec 18:48 UTC. thumb_jm_v2 (Blake) and the Bolt one were not used.
+
 **Current (15 Dec, user didn't want it built around Bolt): `thumb/thumb_jm_v2.jpg` (`thumb/make_thumb_v2.py`)**: Yohan Blake's "Beast" claw in the Jamaica kit, London 2012 (Commons), with "THEY ALL" / giant red "FAILED" / "DRUG TESTS" and a red swoosh. Hosted as Higgsfield media 6c88df57.
 
 Old (Bolt): `thumb/thumb_jm.jpg` (1920x1080, `thumb/make_thumb.py`), in the user's Roberts style. One real, sharp close-up of Bolt in the Jamaica kit (Neil, CC BY 2.0) on the left, with its own background darkened on the right. "THEY ALL" / "FAILED BUT" are in white Montserrat Black Italic, then a giant red "HIM?" with a red swoosh under it.
@@ -49,3 +51,6 @@ Publish at 2026-12-16T00:00:00Z (5:00 PM Mountain, 15 Dec), the time the user as
 - 15 Dec 18:04 UTC: hosted MP4 (Higgsfield media 6a39bd05, 405.6 MB re-encode `Jamaica_Failed_Tests_up.mp4`), Upload-Post job a3b3ce63577d4c26992a1107b3424617 scheduled to upload at 18:40 UTC, PATCHed to private + youtube_publish_at 2026-12-16T00:00:00Z + category 17. Thumbnail hosted as Higgsfield media 8cce576c (.jpg). Next: video ID from history, then tags, thumbnail and captions_mr.srt via Composio YouTube (youtube_orison-shawy).
 - 15 Dec 18:25 UTC: title on the Upload-Post job changed to "Every Jamaican Sprinter Who Failed A Drug Test"; privacy/publish time/category confirmed still set.
 - 15 Dec 18:26 UTC: description on the Upload-Post job rewritten without the Bolt focus (above). The 18:55 reminder sets thumb_jm_v2.
+- 15 Dec 18:40 UTC: uploaded as https://youtu.be/tYGqqx5vLpY (private, YouTube publishes at 2026-12-16T00:00:00Z).
+- 18:48 UTC: Composio YouTube quota exhausted (403), so the user's thumbnail and 18 tags were set via vidIQ (vidiq_update_video_thumbnail / vidiq_update_video). Category 17 was set through the Upload-Post PATCH.
+- Captions (captions_mr.srt) waiting on the quota reset; the scheduled task trig_018YWDrxEeXDxwSokjY34SAe uploads them 16 Dec 08:10 UTC.
