@@ -44,3 +44,4 @@ Category 17 (Sports). The chapters include the 23.2 s mid-roll, inserted at 0:54
 
 ## Upload
 Publish at 2026-12-16T00:00:00Z (5:00 PM Mountain, 15 Dec), the time the user asked for.
+- 15 Dec 18:04 UTC: hosted MP4 (Higgsfield media 6a39bd05, 405.6 MB re-encode `Jamaica_Failed_Tests_up.mp4`), Upload-Post job a3b3ce63577d4c26992a1107b3424617 scheduled to upload at 18:40 UTC, PATCHed to private + youtube_publish_at 2026-12-16T00:00:00Z + category 17. Thumbnail hosted as Higgsfield media 8cce576c (.jpg). Next: video ID from history, then tags, thumbnail and captions_mr.srt via Composio YouTube (youtube_orison-shawy).
