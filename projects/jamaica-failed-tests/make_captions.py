@@ -4,7 +4,7 @@ import json, re, jm_build as B
 B.build_edl()
 ws = [dict(w) for sg in json.load(open(f"{B.P}/words_raw.json")) for w in sg["words"]]
 MRD = 23.2
-MR = round(B.FT(B.PART["2a"]) - 0.45, 2)   # mid-roll insert point (final timeline)
+MR = 54.45   # mid-roll insert point (final timeline): measured VO silence 54.15-54.8 before part 2a
 for w in ws: w["w"] = w["w"].strip()
 cues, cur = [], []
 for w in ws:

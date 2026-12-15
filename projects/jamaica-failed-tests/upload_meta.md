@@ -40,7 +40,7 @@ Photos (Wikimedia Commons): Usain Bolt (Fernando Frazão/Agência Brasil, CC BY 
 ## Tags
 usain bolt, usain bolt drug test, jamaica doping, jamaican sprinters failed drug test, JADCO, yohan blake, asafa powell, nesta carter, veronica campbell brown, shelly-ann fraser-pryce, merlene ottey, ben johnson, steve mullings, briana williams, track and field scandal, victor conte bolt, london 2012
 
-Category 17 (Sports). The chapters include the 23.2 s mid-roll, inserted at 0:54.95 in the silence before part 2a. Captions: `captions_mr.srt` (`make_captions.py`, mid-roll shift included).
+Category 17 (Sports). The chapters include the 23.2 s mid-roll, inserted at 0:54.45 in the measured silence before part 2a. Captions: `captions_mr.srt` (`make_captions.py`, mid-roll shift included).
 
 ## Upload
 Publish at 2026-12-16T00:00:00Z (5:00 PM Mountain, 15 Dec), the time the user asked for.
