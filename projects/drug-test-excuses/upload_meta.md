@@ -33,3 +33,6 @@ Photos (Wikimedia Commons): Dieter Baumann (Sastognuti, CC BY-SA 4.0; Matthias R
 drug test excuses, craziest drug test excuses, failed drug test, track and field doping, LaShawn Merritt, Jarrion Lawson beef bowl, Gil Roberts kiss, Dieter Baumann toothpaste, Dennis Mitchell, doping excuses, track and field scandal, USADA, CAS
 
 Category 17 (Sports). The chapters already include the 23.2 s mid-roll, inserted at 1:22.65 in the silence before the Mitchell "SAMPLE 2" card. Captions: `captions_mr.srt` (`make_captions.py`, mid-roll shift included).
+
+## Upload (15 Dec 2026)
+YouTube GDfu-VyecdU (https://www.youtube.com/watch?v=GDfu-VyecdU), via Upload-Post job 1ff595522ce04aca8fbf1bd5481ae7a3. Private, publishAt 2026-12-15T13:00:00Z (6:00 AM Mountain). Category 17, tags and thumbnail set through vidIQ (the Composio YouTube quota was used up). Captions are queued for after the 08:00 UTC quota reset.
