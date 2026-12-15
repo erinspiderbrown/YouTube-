@@ -1,0 +1,46 @@
+# Jamaica failed tests: upload metadata
+
+## Title
+**Everyone Around Usain Bolt Failed A Drug Test**
+
+Other options:
+- They All Failed... Except Bolt?
+- Jamaica's Drug Test Problem
+
+## Thumbnail
+`thumb/thumb_jm.jpg` (1920x1080, `thumb/make_thumb.py`), in the user's Roberts style. One real, sharp close-up of Bolt in the Jamaica kit (Neil, CC BY 2.0) on the left, with its own background darkened on the right. "THEY ALL" / "FAILED BUT" are in white Montserrat Black Italic, then a giant red "HIM?" with a red swoosh under it.
+
+## Description
+His training partner failed one. The man who held the world record before him failed one. 4 of the men he ran relays with failed one. Ben Johnson, born in his same parish, failed 2. And in the 5 months before London 2012, Jamaica's own anti-doping agency did 1 out-of-competition test. Usain Bolt never failed a single test. So is he the one clean dude in the dirtiest neighborhood in track, or the one who never got caught?
+
+Become a member for the videos I can't post public: https://www.youtube.com/sponsor_channel/UCiMHg3V2Q414zFIjb8PyTcg
+
+0:00 Everyone around Bolt
+0:54 Support the channel
+1:18 Ben Johnson and Linford Christie
+2:52 Merlene Ottey
+3:53 Yohan Blake, 2009
+4:34 Steve Mullings
+5:46 Shelly-Ann Fraser-Pryce
+6:20 The 2012 testing gap
+8:13 2013: Veronica, Asafa, Sherone
+10:50 Nesta Carter and the relay gold
+12:05 Briana Williams
+12:37 The medals after
+13:10 The Bolt question
+
+This video is my opinion, drawn from the public record shown on screen. Usain Bolt has never failed a drug test.
+
+Footage: AP (London 2017, Kingston 2013), The Gleaner / Jamaica Now (2012–2021), TVJ Sports (2019), Reuters, BBC (Linford, Merlene Ottey), ABC News (1989), In Depth with Graham Bensinger (Victor Conte), Steve Cram interview (2017), Racers Track Club, Trackalerts, fan videos from Berlin 2009, Steve Mullings podcast interview, Stephen Francis interview (2013).
+Rulings: Court of Arbitration for Sport awards CAS 2014/A/3487 (Campbell-Brown v. JAAA & IAAF), CAS 2014/A/3571 (Powell v. JADCO), CAS 2014/A/3572 (Simpson v. JADCO), CAS 2012/A/2696 (Mullings v. JADCO), CAS 2017/A/4984 (Carter v. IOC). Renee Anne Shirley, Sports Illustrated (2013).
+Photos (Wikimedia Commons): Usain Bolt (Fernando Frazão/Agência Brasil, CC BY 3.0 BR; Neil, CC BY 2.0; Brunel University, CC BY 2.0); Yohan Blake (Nick Webb, CC BY 2.0; Ludovic Péron, CC BY-SA 3.0); Shelly-Ann Fraser-Pryce and Briana Williams (Erik van Leeuwen, GFDL); Sherone Simpson (Eckhard Pecher, CC BY 2.5); Linford Christie (Andrewnward, CC BY-SA 4.0); Nesta Carter (Mardetanha, CC BY-SA 3.0).
+
+#TrackAndField #UsainBolt #Jamaica
+
+## Tags
+usain bolt, usain bolt drug test, jamaica doping, jamaican sprinters failed drug test, JADCO, yohan blake, asafa powell, nesta carter, veronica campbell brown, shelly-ann fraser-pryce, merlene ottey, ben johnson, steve mullings, briana williams, track and field scandal, victor conte bolt, london 2012
+
+Category 17 (Sports). The chapters include the 23.2 s mid-roll, inserted at 0:54.95 in the silence before part 2a. Captions: `captions_mr.srt` (`make_captions.py`, mid-roll shift included).
+
+## Upload
+Publish at 2026-12-16T00:00:00Z (5:00 PM Mountain, 15 Dec), the time the user asked for.
