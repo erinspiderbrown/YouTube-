@@ -36,3 +36,4 @@ Category 17 (Sports). The chapters already include the 23.2 s mid-roll, inserted
 
 ## Upload (15 Dec 2026)
 YouTube GDfu-VyecdU (https://www.youtube.com/watch?v=GDfu-VyecdU), via Upload-Post job 1ff595522ce04aca8fbf1bd5481ae7a3. Private, publishAt 2026-12-15T13:00:00Z (6:00 AM Mountain). Category 17, tags and thumbnail set through vidIQ (the Composio YouTube quota was used up). Captions are queued for after the 08:00 UTC quota reset.
+- Captions: English track uploaded 15 Dec 2026 08:12 UTC (caption id AUieDaZSHRfRlnhxLOs7nGfn7TJVjF1riKshzC_TkgETIIXH5lXDDCLM, serving).
