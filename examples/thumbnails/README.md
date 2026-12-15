@@ -1,3 +1,14 @@
+# NEWEST REFERENCE (user, 15 Dec 2026): `user_roberts_excuse_so_bad.png`
+The user rejected my thumbnails for the drug-test excuses video as "trash", "looks AI", "not high quality, doesn't look professional"
+(a red-carpet portrait with a knocked-down wall, then a two-cutout composite on a blurred crowd). Then they sent their own, which is now the model:
+- **One real, sharp, high-res photo of the athlete in competition kit** (Gil Roberts, USA vest, Rio 2016), waist-up, left half of the frame,
+  hands on hips and looking up. It's a single photo with its own dark, defocused stadium background: no cutouts pasted on a new background,
+  no blur-faked depth, no halos, no oversharpening.
+- **Right half: 3 lines of heavy italic sans**, left-aligned and stacked: "THE EXCUSE" and "IS SO" in white, then one giant red word, "BAD",
+  with a thin red swoosh under it. Clean, with no outline glow or gradients.
+- High contrast, nothing busy, reads at phone size.
+Don't composite cutouts. Find one great real photo (press/agency quality) where the background is already dark or clean, and put the text in the empty side.
+
 # Thumbnail style: THE HOUSE STYLE is the user's own Boling thumbnail
 
 **From 10 Nov 2026, model every thumbnail on `user_boling_what_happened.png`** (the user made it themselves for

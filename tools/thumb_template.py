@@ -45,8 +45,10 @@ def place(im, c, cx, top, h, feather=2, shadow=0.45):
     a = c.split()[-1].filter(ImageFilter.GaussianBlur(feather)); c.putalpha(a)
     x = int(cx - c.width / 2)
     if shadow:
-        sh = Image.new("RGBA", c.size, (0, 0, 0, 0)); sh.putalpha(a.filter(ImageFilter.GaussianBlur(25)).point(lambda v: int(v * shadow)))
-        im.alpha_composite(sh, (x + 18, int(top) + 16))
+        # pad before blurring so the soft shadow isn't clipped into a hard rectangle at the cutout's bbox
+        P = 80; pa = Image.new("L", (c.width + 2 * P, c.height + 2 * P), 0); pa.paste(a, (P, P))
+        sh = Image.new("RGBA", pa.size, (0, 0, 0, 0)); sh.putalpha(pa.filter(ImageFilter.GaussianBlur(25)).point(lambda v: int(v * shadow)))
+        big = Image.new("RGBA", im.size, (0, 0, 0, 0)); big.paste(sh, (x + 18 - P, int(top) + 16 - P)); im.alpha_composite(big)
     im.alpha_composite(c, (x, int(top)))
     return x, int(top), c.size
 
