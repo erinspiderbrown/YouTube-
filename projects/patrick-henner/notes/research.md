@@ -33,3 +33,32 @@ Read via republication: ByteWire News https://bytewire.news/georgia-let-coach-re
 - **The Running Effect Podcast** platformed him 3 times (user), incl. "Inside Patrick Henner's System for World Record Holder Hobbs Kessler..." (Feb 22 2026, 57 min; description: "continued shaping distance culture at the highest levels of the sport"). Point: the cover-up let him keep a clean reputation and get celebrated, while athletes knew. Also "Coach Saltmarsh" blog "Hobbs Kessler Training: The Complete Blueprint (2026)".
 - The Athletic headline (per Google): "How Georgia handled a coach's online activity with minors: 'This will never go public'". It also mentions an independent inquiry into the track/XC program; check that.
 - Guardrail: Kessler is an adult pro with no allegation against him. Don't imply anything about Kessler or the podcast beyond "they gave him a platform" (they may not have known; the story wasn't public until Dec 16 2026).
+
+## Added 16 Dec 2026 (continued research)
+
+### News-USA.today repost of The Athletic (read in full)
+- Instagram handle at UGA: @coachhenner. Men's XC athletes shared screenshots in a group chat, June 2023.
+- June 23, 2023: anonymous email "Sexual Misconduct, UGA Distance and Track Head Coach" to AD Josh Brooks + Equal Opportunity Office, screenshots attached. Darrice Griffin (senior deputy AD / Title IX coordinator) replied within 24 h.
+- Screenshots (general terms): following accounts posting shirtless prepubescent boys in swim briefs; liked/commented on photos of teenage dancers; one image promoted an adult platform featuring a young male.
+- Deputy chief Jeffrey Hammock forwarded 9 images to Griffin.
+- Records request Jan 1–Jul 1 2023: incident reports, dispatch logs, referral memos -> nothing.
+- Nov 2023: departing athlete told Tom Chorny (took over after Henner) that Henner asked incoming male freshmen, still in high school, for shirtless photos. Chorny alerted assoc. AD Tanner Stines; inquiry reopened, "concluded quickly", no findings made public.
+- 2025: a runner raised it with Stines; she says he told her "This will never go public." She forwarded to Brooks and President Jere Morehead; no response from Morehead.
+- Nobody from UGA or its police reported to the U.S. Center for SafeSport.
+- Experts: P. Daniel Silk (ex-UGA police head) defended; Roy Taylor said the process must still be documented.
+- UGA: "We reject any suggestion that the University of Georgia did not respond appropriately..."; no basis to disclose unsubstantiated allegations after he resigned.
+- Henner: police never contacted him; "I did retire."; declined to address Instagram or shirtless-photo allegation; new account @prhendog deleted hours after the interview.
+
+### Georgetown 2015 (SI Wire, July 21 2015, citing Washington Post)
+- Two investigations into the track program: alleged hazing, racial bias, sexual harassment.
+- Men's team "Hoya Snaxa Awards" (points for lewd acts) -> formal complaint incl. locker-room sexual harassment.
+- Diversity office probe after sprinter Stefanie Kurgatt's blog post: 5 minority athletes left or were dropped.
+- Henner (head coach) not placed on leave. SI article does NOT accuse Henner personally.
+- He resigned; resignation accepted July 31 2015 (The Hoya, Aug 5 2015). Men's team sanctioned (lost 7 weekends of competition 2015-16).
+- SCRIPT GUARDRAIL: say "his program was under investigation and he resigned", never that he did anything personally.
+
+### Running Effect podcast (YouTube channel UClLcLIDAqmJBTHeyWJx_wFQ)
+- aesXMVPdwFo, Dec 18 2024, 56:30 "Hidden Secrets On How To Become The Best Runner From A Coach Who's Been Winning Since 1984"
+- 9Oy0AghviR8, Feb 22 2026, 56:52 "The Reason You're Not Getting Faster Has Nothing to Do With Mileage". Description: UGA "2022-2024", "departing in June 2024" (Athletic: June 2023 retirement) - the public story vs the record.
+- Third episode: TBD.
+- Podcast hosts and Hobbs Kessler: NOT accused of anything; they likely did not know. Script says only "gave him a platform / his name kept growing".
