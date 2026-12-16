@@ -689,7 +689,7 @@ def vo_track(end):
     for s in SOUNDBITES:
         if s["t"] <= 0:
             parts.append(np.zeros((int((s["dur"] + 2 * PAD) * SR), 2), np.float32)); continue
-        cut = int(s["t"] * SR); parts.append(x[last:cut]); parts.append(np.zeros((int((s["dur"] + 2 * PAD) * SR), 2), np.float32)); last = cut
+        cut = max(last, int(s["t"] * SR)); parts.append(x[last:cut]); parts.append(np.zeros((int((s["dur"] + 2 * PAD) * SR), 2), np.float32)); last = cut
     parts.append(x[last:]); y = np.concatenate(parts)
     y = np.concatenate([y, np.zeros((max(0, int(end * SR) - len(y)), 2), np.float32)])[:int(end * SR)]
     p = f"{R}/vo_full.wav"

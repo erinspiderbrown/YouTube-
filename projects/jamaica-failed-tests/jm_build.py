@@ -438,7 +438,7 @@ def vo_track(end):
     x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", VO, "-ac", "2", "-ar", "48000", "-f", "f32le", "-"], capture_output=True).stdout, np.float32).reshape(-1, 2)
     SR = 48000; parts = [np.zeros((int(PRE * SR), 2), np.float32)]; last = 0
     for s in SOUNDBITES:
-        cut = int(s["t"] * SR); parts.append(x[last:cut]); parts.append(np.zeros((int((s["dur"] + 2 * PAD + BEAT) * SR), 2), np.float32)); last = cut
+        cut = max(last, int(s["t"] * SR)); parts.append(x[last:cut]); parts.append(np.zeros((int((s["dur"] + 2 * PAD + BEAT) * SR), 2), np.float32)); last = cut
     parts.append(x[last:]); y = np.concatenate(parts)
     if os.environ.get("TEST"): y = y[:int(end * SR)].copy(); y[-int(1.5 * SR):] *= np.linspace(1, 0, int(1.5 * SR))[:, None]
     y = np.concatenate([y, np.zeros((max(0, int(end * SR) - len(y)), 2), np.float32)])[:int(end * SR)]
@@ -536,6 +536,10 @@ def stage_audio():
     run(["ffmpeg", "-v", "error", "-y", "-i", vo, "-i", f"{R}/pic_audio.wav"] + sum((["-i", b] for b in beds), []) + ins +
         ["-filter_complex", fc, "-map", "[out]", "-t", f"{end:.2f}", "-ar", "48000", f"{R}/mix.wav"])
     print("audio", len(S_), "sfx")
+    # OVERLAP GATE (user, 16 Dec 2026): narration must never talk over a soundbite/clip audio. Fails the build.
+    g = subprocess.run(["python3", "/home/user/YouTube-/tools/overlap_gate.py", vo, f"{R}/pic_audio.wav"], capture_output=True, text=True)
+    print(g.stdout[-3000:])
+    if g.returncode: raise SystemExit("OVERLAP GATE FAILED: narration talks over clip audio. Fix before rendering/posting.")
 
 def stage_mux():
     shots, ov, end = TL()
