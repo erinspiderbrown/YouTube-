@@ -1,10 +1,10 @@
 # Tara Davis: upload metadata
 
 ## Title
-**The Problem With Tara Davis**
+**The Problem With Tara Davis** (user also got a list of alternatives; change in Studio if wanted)
 
 ## Thumbnail
-`thumb/thumb_td.jpg` (`thumb/make_thumb.py`), Roberts style: Tara in the USA vest drinking champagne (frame from their own Olympic-day vlog), "SHE THINKS / SHE'S" white, giant red "BIGGER", red swoosh.
+**Posted with the user's own thumbnail** `thumb/thumb_user.jpg` (Tara squatting in the bathroom, "This Is Really BAD"). Backup: `thumb/thumb_td.jpg` (`thumb/make_thumb.py`), Roberts style: Tara in the USA vest drinking champagne (frame from their own Olympic-day vlog), "SHE THINKS / SHE'S" white, giant red "BIGGER", red swoosh.
 
 ## Description
 Tara Davis got the Olympic gold, the world title and almost a million people watching her and Hunter's vlogs. But the more you watch them, the more you notice something: they act like they bigger than the sport. The 2023 THC ban nobody heard about until it was already served. Going at Michael Johnson and Grand Slam Track after offering to run hurdles just to get in. Hunter breaking a rule on purpose at USAs and getting disqualified. Then her winning jump getting thrown out on protest two days later, and the federation somehow being the problem. Here's the whole pattern.
@@ -30,3 +30,7 @@ Reporting: USADA (Apr 25 2023), BBC Sport (Michael Johnson, Nov 2024), USATF sta
 tara davis, tara davis woodhall, hunter woodhall, tara and hunter, tara davis drama, tara davis michael johnson, grand slam track, hunter woodhall disqualified, tara davis usatf, tara davis long jump, tara davis ban, usatf championships 2026, long jump, erin brown, track and field drama, track and field scandal
 
 Category 17 (Sports). Chapters include the 23.2 s mid-roll inserted at 0:46.95 in the VO silence before part 2a (chapter 1 card). Captions: `captions_mr.srt` (`make_captions.py`, mid-roll shift included).
+
+## Upload
+- 16 Dec ~16:30 UTC: rendered 8:22.8 (overlap gate PASS, 0 overlaps; every soundbite entrance/exit checked on the VO and clip stems: VO silent through all 13), mid-roll at 0:46.95 (final 8:46), 348 MB. Published PUBLIC via vidIQ social post 00437bcf: **https://youtu.be/K8a9jkOS4X0** with title, description, 16 tags, category 17 and the user's thumbnail.
+- 16:32 UTC: English captions (captions_mr.srt) uploaded via Composio YouTube (track serving).
