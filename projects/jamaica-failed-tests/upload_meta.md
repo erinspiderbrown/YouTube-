@@ -54,3 +54,11 @@ Publish at 2026-12-16T00:00:00Z (5:00 PM Mountain, 15 Dec), the time the user as
 - 15 Dec 18:40 UTC: uploaded as https://youtu.be/tYGqqx5vLpY (private, YouTube publishes at 2026-12-16T00:00:00Z).
 - 18:48 UTC: Composio YouTube quota exhausted (403), so the user's thumbnail and 18 tags were set via vidIQ (vidiq_update_video_thumbnail / vidiq_update_video). Category 17 was set through the Upload-Post PATCH.
 - Captions (captions_mr.srt) waiting on the quota reset; the scheduled task trig_018YWDrxEeXDxwSokjY34SAe uploads them 16 Dec 08:10 UTC.
+
+## Re-upload with fixed audio (16 Dec 2026)
+User complaint: the narration ran over the soundbites (vo_track negative-index bug). Fixed in code, overlap gate PASS (0 overlaps), re-rendered with the mid-roll at 0:54.45.
+- 01:50 UTC: two-pass re-encode to 280 MB (`Jamaica_Failed_Tests_fixed_280.mp4`, 2.25 Mbps, 1080p) to fit vidIQ's 299 MB limit (Upload-Post monthly limit hit, Composio YouTube quota exhausted).
+- Published PUBLIC via vidIQ social post dedf838a: **https://youtu.be/uZh8xhGYMts**. Same title, description, 18 tags, category 17.
+- Thumbnail: the user's NEW one (`thumb/thumbnail_user2.jpg`, from `thumbnail_user2_orig.png`: Fraser-Pryce, Powell, Campbell-Brown, Blake, B. Williams, "THEY ALL FAILED"), set via vidIQ. Hosted as Higgsfield media d8c088cc.
+- Old tYGqqx5vLpY set to PRIVATE via vidIQ (it had 333 views, 22 likes).
+- Captions: trig_018YWDrxEeXDxwSokjY34SAe (08:10 UTC) now targets uZh8xhGYMts.
