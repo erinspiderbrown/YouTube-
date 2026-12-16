@@ -34,3 +34,5 @@ Category 17 (Sports). Chapters include the 23.2 s mid-roll inserted at 0:46.95 i
 ## Upload
 - 16 Dec ~16:30 UTC: rendered 8:22.8 (overlap gate PASS, 0 overlaps; every soundbite entrance/exit checked on the VO and clip stems: VO silent through all 13), mid-roll at 0:46.95 (final 8:46), 348 MB. Published PUBLIC via vidIQ social post 00437bcf: **https://youtu.be/K8a9jkOS4X0** with title, description, 16 tags, category 17 and the user's thumbnail.
 - 16:32 UTC: English captions (captions_mr.srt) uploaded via Composio YouTube (track serving).
+- 16 Dec ~16:36 UTC: Facebook Page E.Diamondz video post 1862570838318560 (Composio, from the hosted 16:9 MP4), YouTube thumbnail set preferred, caption + YouTube link.
+- 16 Dec ~16:45 UTC: TikTok (Erin Spider Brown) via vidIQ post c0c6ccc8, public, comments on, music confirmed. Vertical `Tara_Davis_tiktok.mp4` (`butch-reynolds/make_tiktok.sh`) with `tiktok_cover.jpg` (`make_tiktok_cover.py`, from the user's thumbnail photo) over the first 1.2 s.

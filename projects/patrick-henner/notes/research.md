@@ -27,3 +27,9 @@ Read via republication: ByteWire News https://bytewire.news/georgia-let-coach-re
 
 ## Legal guardrails for the script
 - No crime alleged or charged; say so on screen. Attribute every fact to The Athletic's reporting. Include his denial and UGA's statement. Opinion ("strange", "cover-up" as the user's read) framed as opinion.
+
+## From the user (16 Dec 2026, screenshots in notes/)
+- After the quiet UGA exit his profile went UP: he coaches **Hobbs Kessler** (pro; 3:48 mile, 2K world record per Running Effect Instagram, Feb 22 2026), travelling to Flagstaff to work with him. Kessler's dad coached him in HS; Ron Warhurst earlier.
+- **The Running Effect Podcast** platformed him 3 times (user), incl. "Inside Patrick Henner's System for World Record Holder Hobbs Kessler..." (Feb 22 2026, 57 min; description: "continued shaping distance culture at the highest levels of the sport"). Point: the cover-up let him keep a clean reputation and get celebrated, while athletes knew. Also "Coach Saltmarsh" blog "Hobbs Kessler Training: The Complete Blueprint (2026)".
+- The Athletic headline (per Google): "How Georgia handled a coach's online activity with minors: 'This will never go public'". It also mentions an independent inquiry into the track/XC program; check that.
+- Guardrail: Kessler is an adult pro with no allegation against him. Don't imply anything about Kessler or the podcast beyond "they gave him a platform" (they may not have known; the story wasn't public until Dec 16 2026).
