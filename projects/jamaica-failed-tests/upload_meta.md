@@ -62,3 +62,4 @@ User complaint: the narration ran over the soundbites (vo_track negative-index b
 - Thumbnail: the user's NEW one (`thumb/thumbnail_user2.jpg`, from `thumbnail_user2_orig.png`: Fraser-Pryce, Powell, Campbell-Brown, Blake, B. Williams, "THEY ALL FAILED"), set via vidIQ. Hosted as Higgsfield media d8c088cc.
 - Old tYGqqx5vLpY set to PRIVATE via vidIQ (it had 333 views, 22 likes).
 - Captions: trig_018YWDrxEeXDxwSokjY34SAe (08:10 UTC) now targets uZh8xhGYMts.
+- 16 Dec 08:12 UTC: English captions (captions_mr.srt) uploaded to uZh8xhGYMts via Composio YouTube (scheduled task). Title, description and thumbnail untouched.
