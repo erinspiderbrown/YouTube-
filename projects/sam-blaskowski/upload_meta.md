@@ -34,3 +34,5 @@ sam blaskowski, sam blaskowski racist, sam blaskowski exposed, fastest white man
 Category 17 (Sports). Chapters include the 23.2 s mid-roll inserted at 0:52.35 in the VO silence before part 2a (chapter 1 card). Captions: `captions_mr.srt` (`make_captions.py`, mid-roll shift included).
 
 ## Upload
+- 16 Dec ~05:45 UTC: rendered 10:21 (overlap gate PASS, 0 overlaps), mid-roll at 0:52.35, 262 MB. Published PUBLIC via vidIQ social post a954602d: **https://youtu.be/DQPUnwgOgu8** with title, description, 16 tags, category 17 and thumb_sb.jpg.
+- Captions: Composio YouTube quota exhausted (403); captions_mr.srt goes up with the 08:10 UTC scheduled task trig_018YWDrxEeXDxwSokjY34SAe.
