@@ -1,0 +1,34 @@
+# Why track athletes are going broke: upload metadata
+
+## Title
+**Why Track Athletes Are Going Broke**
+
+## Thumbnail
+`thumb/thumb_gb.jpg` (`thumb/make_thumb.py`), Roberts style: Fred Kerley at the 2018 USA Indoors (Commons, jenaragon94, CC BY 2.0) on the left, "TRACK STARS / ARE GOING" in white, giant red "BROKE", red swoosh.
+
+## Description
+A US champion loading trucks at UPS overnight. $10,000 for winning a Diamond League race. Contracts that cut your pay if you get pregnant, and a league that promised millions and filed for bankruptcy still owing athletes. Here's where the money in track and field really goes, and why the people running the races are the ones going broke.
+
+Become a member for the videos I can't post public: https://www.youtube.com/sponsor_channel/UCiMHg3V2Q414zFIjb8PyTcg
+
+0:00 You leave a track meet in debt
+0:51 Support the channel
+1:15 The prize money
+3:20 The bills
+6:05 The contracts
+8:02 The second job
+9:11 Grand Slam Track
+11:37 Somebody paid
+12:16 Where the money at
+
+Facts in this video come from public reporting and the athletes' own words: Grand Slam Track's Chapter 11 filings (US Bankruptcy Court, District of Delaware, Dec 2025) and reporting on them; World Athletics and Diamond League prize-money tables; The New York Times (Alysia Montaño, Allyson Felix, 2019); Business Insider; Nick Symmonds; reporting on Jacory Patterson's UPS job; Athlos and Enhanced Games announcements. Figures are approximate where noted. The rest is my opinion of those facts.
+
+Footage: Your Rich BFF / Networth & Chill (Gabby Thomas), Bodega Track (Gabby Thomas, Megan Tapper, Athlos, Fred Kerley), Nick Symmonds Too, Business Insider (Big Business), NYT Opinion (Alysia Montaño, Allyson Felix), The Telegraph (Michael Johnson), The JWP (Carl Lewis), Mookie Alexander (Grant Fisher), Ready Set Go (Justin Gatlin), LetsRun (Geena Gall), Allie Ostrander, Enhanced Games, Speak Your Piece with Denise and CITIUS MAG (Jacory Patterson), Cole Hocker, The Powells, terrensarchives, Elisa and Levi, Shanteona Keys, Henry Paul, Chloe Trca, HisandHersLA, LaBriaNaje, Hanging with Leah, Adventures with BENG!, Chris Sing, AirWorthy Tours, The Itwinerary, Adobong HaloHalo, XploreA2Z, the altem life, StockVid, Free Render Footage.
+Thumbnail photo: "2018 USA Indoor Track and Field Championships" by jenaragon94, CC BY 2.0, via Wikimedia Commons.
+
+#TrackAndField #GrandSlamTrack #Olympics
+
+## Tags
+why track athletes are broke, track and field money, track athletes going broke, grand slam track bankruptcy, grand slam track, michael johnson grand slam track, track and field prize money, diamond league prize money, gabby thomas money, fred kerley enhanced games, athlos, pro runner salary, how much do track athletes make, nike contract track, jacory patterson ups, erin brown
+
+Category 17 (Sports).
