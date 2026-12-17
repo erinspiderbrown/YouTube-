@@ -38,3 +38,9 @@ Category 17 (Sports).
 - Captions: `captions_mr.srt` (241 cues, shifted for the mid-roll). Composio YouTube quota was exceeded on 16 Dec; retry scheduled for 17 Dec 08:20 UTC.
 - Facebook (E.Diamondz): video 1872328710634845, user's thumbnail set as preferred.
 - TikTok (Erin Spider Brown): vidIQ post fbaa4f64-3e6d-4639-a6fe-0f78142f500a, public, comments on; vertical via `../butch-reynolds/make_tiktok.sh`, cover `tiktok_cover.jpg` (`make_tiktok_cover.py`, from the user's thumbnail).
+
+## Re-upload (17 Dec 2026)
+- The user set bmPJzQ8QIBo to private (too early) and asked for a re-upload with title #13.
+- New video: https://youtu.be/ZQcHkwR5MuE "Why Is This Man Still Coaching Kids?", scheduled public 17 Dec 2026 6:00 AM Mountain (13:00 UTC). Same file (vidIQ upload 64d873fb), same description, tags, category 17 and user's thumbnail. vidIQ post b4e246eb-2094-40e5-9d78-2897ff7d901f.
+- The caption retry (17 Dec 08:20 UTC) now targets ZQcHkwR5MuE.
+- Facebook (1872328710634845) and TikTok still link/point to the old upload; FB caption link is youtu.be/bmPJzQ8QIBo.
