@@ -42,5 +42,5 @@ Category 17 (Sports).
 ## Re-upload (17 Dec 2026)
 - The user set bmPJzQ8QIBo to private (too early) and asked for a re-upload with title #13.
 - New video: https://youtu.be/ZQcHkwR5MuE "Why Is This Man Still Coaching Kids?", scheduled public 17 Dec 2026 6:00 AM Mountain (13:00 UTC). Same file (vidIQ upload 64d873fb), same description, tags, category 17 and user's thumbnail. vidIQ post b4e246eb-2094-40e5-9d78-2897ff7d901f.
-- The caption retry (17 Dec 08:20 UTC) now targets ZQcHkwR5MuE.
+- Captions: English track uploaded to ZQcHkwR5MuE on 17 Dec 08:21 UTC (status serving). Verified: private, publishAt 2026-12-17T13:00:00Z, custom thumbnail, category 17, 16 tags.
 - Facebook (1872328710634845) and TikTok still link/point to the old upload; FB caption link is youtu.be/bmPJzQ8QIBo.
