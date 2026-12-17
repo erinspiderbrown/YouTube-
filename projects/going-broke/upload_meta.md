@@ -32,3 +32,8 @@ Thumbnail photo: "2018 USA Indoor Track and Field Championships" by jenaragon94,
 why track athletes are broke, track and field money, track athletes going broke, grand slam track bankruptcy, grand slam track, michael johnson grand slam track, track and field prize money, diamond league prize money, gabby thomas money, fred kerley enhanced games, athlos, pro runner salary, how much do track athletes make, nike contract track, jacory patterson ups, erin brown
 
 Category 17 (Sports).
+
+## Upload (17 Dec 2026)
+- YouTube: https://youtu.be/IZ_dxsSR8OI "Why Track Athletes Are Going Broke", scheduled public 18 Dec 2026 6:00 AM Mountain (13:00 UTC). Posted via vidIQ (upload cc8b38ca, post c324d8ea-b769-4c23-8960-365d45a40561), thumbnail `thumb/thumb_gb.jpg` (vidIQ image d9aa989e), category 17, 16 tags.
+- File: 13:32 (812.3 s), mid-roll inserted at 0:51.58 (measured music-only gap before the Part 1 card), overlap gate PASS (0 overlaps), 22 soundbites.
+- Captions: `captions_mr.srt` (230 cues, shifted for the mid-roll). Composio YouTube quota was exceeded on 17 Dec; a follow-up is scheduled for 18 Dec 08:20 UTC.
