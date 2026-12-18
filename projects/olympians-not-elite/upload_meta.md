@@ -37,3 +37,8 @@ Category 17 (Sports).
 - VO: voice C, 35 parts (`parts.json`), every pick passed the accent gate (`vo_picks.json`); 7c and 8b failed repeatedly and were split/reworded (7c1/7c2, 8b1). VO completeness gate PASS on the takes and on the assembled stem; overlap gate PASS (0 s of narration over clip audio).
 - 11 soundbites + cold open (Firisua in her own words). Mid-roll inserted at 0:54.0 (measured silence before the chapter 1 card). Final 8:27.6.
 - Captions: `captions_mr.srt` (186 cues, shifted for the mid-roll, whisper typos fixed by hand).
+
+## Upload (18 Dec 2026)
+- YouTube: https://youtu.be/ZA6IXebJVK8 (private, publishAt 2026-12-19T13:00:00Z = 6:00 AM Mountain, processed, 8:28, category 17, custom thumbnail)
+- vidIQ post 5a1cfcfb-37a6-4d23-8283-a1950c73f4d7, video upload 2d29b72b-bae0-43cd-9e79-66899383a296, thumbnail image 1c4bd276-18c3-4c47-a581-82e3a22f480a
+- Captions: captions_mr.srt uploaded as English track (serving)
