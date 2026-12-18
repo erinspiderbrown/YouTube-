@@ -45,3 +45,8 @@ Category 17 (Sports).
 - New YouTube video: https://youtu.be/WNl9BHaawK4 (11:03, private, scheduled public 13:00 UTC, same title/description/tags/thumbnail, chapters shifted, category 17). vidIQ upload b5c2c5fe, post b7c9acdd, thumbnail image 6427de65.
 - Old 7ZtRBI0FbXA set private with no schedule (not deleted). Captions scheduled task now targets WNl9BHaawK4.
 - Captions (18 Dec 08:21 UTC): English track uploaded to WNl9BHaawK4 (caption id AUieDaZcP1lI...). Status check: private, publishAt 2026-12-18T13:00:00Z, category 17, 15 tags, custom thumbnail; title/thumbnail untouched.
+
+## TikTok + Facebook (18 Dec 2026, ~16:00 UTC)
+- User retitled the YouTube video in Studio to "Athlos Is Exploiting Women's Track" with their own "This Is Evil." puppet-strings thumbnail, and moved the release to 17:00 UTC. Both left untouched.
+- TikTok (Erin Spider Brown) via vidIQ post 6f1968c8-0650-4170-b28e-dfae5e78f141 (upload 6f0d17b3), public, comments on, music confirmed. Vertical `Athlos_tiktok.mp4` (butch-reynolds/make_tiktok.sh) with `tiktok_cover.jpg` (`make_tiktok_cover.py`, from the user's "This Is Evil." thumbnail) over the first 1.2 s.
+- Facebook Page E.Diamondz video post 1176653668069536 (Composio, from the hosted 16:9 MP4, vidIQ upload b5c2c5fe), user's YouTube thumbnail set preferred, caption + YouTube link.
