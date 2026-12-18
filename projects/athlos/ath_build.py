@@ -446,8 +446,12 @@ def vo_track(end):
     x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", VO, "-ac", "2", "-ar", "48000", "-f", "f32le", "-"], capture_output=True).stdout, np.float32).reshape(-1, 2)
     SR = 48000; parts = [np.zeros((int(PRE * SR), 2), np.float32)]; last = 0
     for s in SOUNDBITES:
-        cut = max(last, int(s["t"] * SR)); parts.append(x[last:cut]); parts.append(np.zeros((int((s["dur"] + 2 * PAD + BEAT) * SR), 2), np.float32)); last = cut
-    parts.append(x[last:]); y = np.concatenate(parts)
+        cut = max(last, int(s["t"] * SR)); seg = x[last:cut].copy()
+        # fade every VO edge at a soundbite handoff (out 120 ms, in 40 ms) so the voice never stops on a hard edge (user, 18 Dec 2026)
+        fo = min(len(seg), int(0.12 * SR)); seg[len(seg) - fo:] *= np.linspace(1, 0, fo)[:, None]
+        if last: fi = min(len(seg), int(0.04 * SR)); seg[:fi] *= np.linspace(0, 1, fi)[:, None]
+        parts.append(seg); parts.append(np.zeros((int((s["dur"] + 2 * PAD + BEAT) * SR), 2), np.float32)); last = cut
+    seg = x[last:].copy(); fi = int(0.04 * SR); seg[:fi] *= np.linspace(0, 1, fi)[:, None]; parts.append(seg); y = np.concatenate(parts)
     if os.environ.get("TEST"): y = y[:int(end * SR)].copy(); y[-int(1.5 * SR):] *= np.linspace(1, 0, int(1.5 * SR))[:, None]
     y = np.concatenate([y, np.zeros((max(0, int(end * SR) - len(y)), 2), np.float32)])[:int(end * SR)]
     p = f"{R}/vo_full.wav"
@@ -537,7 +541,7 @@ def stage_audio():
     fc = ";".join(fl) + (";" if fl else "") + \
         f"[0:a]aformat=sample_rates=48000:channel_layouts=stereo[vo];[1:a]aformat=sample_rates=48000:channel_layouts=stereo[pic];" \
         f"{bed_in}amix=inputs={nb}:normalize=0[music];[vo][pic]amix=inputs=2:normalize=0[key0];[key0]asplit=2[key][keyout];" \
-        f"[music][key]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=450[duck];" \
+        f"[music][key]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=900[duck];" \
         f"[keyout][duck]{mix_in}amix=inputs={2 + len(S_)}:normalize=0:duration=first,alimiter=limit=0.95[out]"
     run(["ffmpeg", "-v", "error", "-y", "-i", f"{R}/picture.mp4", "-vn", "-af", f"aresample=48000:async=1:first_pts=0,apad=whole_dur={end:.2f}",
          "-t", f"{end:.2f}", "-ac", "2", "-c:a", "pcm_s16le", f"{R}/pic_audio.wav"])
@@ -548,6 +552,14 @@ def stage_audio():
     g = subprocess.run(["python3", "/home/user/YouTube-/tools/overlap_gate.py", vo, f"{R}/pic_audio.wav"], capture_output=True, text=True)
     print(g.stdout[-3000:])
     if g.returncode: raise SystemExit("OVERLAP GATE FAILED: narration talks over clip audio. Fix before rendering/posting.")
+    # VO COMPLETENESS GATE (user, 18 Dec 2026): every script line must be heard whole in the final VO stem, no chopped word tails.
+    import re as _re
+    po = json.load(open(f"{P}/parts_off.json")); pt = json.load(open(f"{P}/parts.json"))
+    used = {k: _re.sub(r"Tah-ruh|Tah-rah|Tarra", "Tara", pt[k]) for k in sorted(po, key=po.get)}
+    json.dump(used, open(f"{R}/parts_used.json", "w"), indent=1)
+    g = subprocess.run(["python3", "/home/user/YouTube-/tools/vo_complete_gate.py", "stem", f"{R}/parts_used.json", vo, "--cuts"], capture_output=True, text=True)
+    print(g.stdout[-3000:])
+    if g.returncode: raise SystemExit("VO COMPLETENESS GATE FAILED: a script line is missing or a word is chopped. Fix before rendering/posting.")
 
 def stage_mux():
     shots, ov, end = TL()

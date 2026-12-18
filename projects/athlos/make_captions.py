@@ -29,11 +29,11 @@ for c in cues:
         out.append((fa, max(fb, fa + 0.8), " ".join(w["w"] for w in p)))
 for i in range(len(out) - 1):
     if out[i][1] > out[i + 1][0]: out[i] = (out[i][0], out[i + 1][0] - 0.02, out[i][2])
-FIX = [("Fred Curley", "Fred Kerley"), ("Curley", "Kerley"), ("In Alison Felix", "And Allyson Felix"), ("Alison", "Allyson"), ("Grand Slam track", "Grand Slam Track"), ("Curly", "Kerley"), ("Simmons", "Symmonds"), ("Montagno", "Montaño"), ("Allison", "Allyson"), ("Lauren", "Lauryn")]
+FIX = [("Fred Curley", "Fred Kerley"), ("Curley", "Kerley"), ("In Alison Felix", "And Allyson Felix"), ("Alison", "Allyson"), ("Grand Slam track", "Grand Slam Track"), ("Curly", "Kerley"), ("Simmons", "Symmonds"), ("Montagno", "Montaño"), ("Allison", "Allyson"), ("Lauren", "Lauryn"), ("Shikari", "Sha'Carri"), ("Athlo's", "Athlos"), ("Aflo's", "Athlos"), ("Alex has", "Alexis")]
 srt = "".join(f"{i + 1}\n{s2t(a)} --> {s2t(b)}\n{t}\n\n" for i, (a, b, t) in enumerate(out))
 for a_, b_ in FIX: srt = srt.replace(a_, b_)
 open(f"{B.P}/captions_mr.srt", "w").write(srt)
 print(len(out), "cues; MR at", MR, "; last", s2t(out[-1][1]))
-for k in ("1a", "2a", "3a", "4a", "5a", "6a", "7a", "8a", "9a"):
+for k in ("1a", "2a", "3a", "4a", "5a", "6a", "7a", "8a"):
     t = B.FT(B.PART[k]); t = t + MRD if t >= MR else t
     print(k, f"{int(t // 60)}:{int(t % 60):02d}")

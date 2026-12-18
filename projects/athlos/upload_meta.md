@@ -12,14 +12,14 @@ Alexis Ohanian sold Athlos as the future of women's track: the biggest prize mon
 Become a member for the videos I can't post public: https://www.youtube.com/sponsor_channel/UCiMHg3V2Q414zFIjb8PyTcg
 
 0:00 The promise
-1:05 Support the channel
-1:28 The pitch
-2:49 The double standard
-4:44 The league
-6:25 Canceled
-7:52 Sold out
-8:56 The numbers
-9:53 The verdict
+1:07 Support the channel
+1:30 The pitch
+2:52 The double standard
+4:50 The league
+6:30 Canceled
+7:59 Sold out
+9:04 The numbers
+10:02 The verdict
 
 Facts in this video come from public reporting and the people's own words: Front Office Sports, TIME, The Guardian, CBS Mornings, Scripps Sports, CBC Sports, LetsRun.com, CITIUS MAG, Athlos announcements and Alexis Ohanian's own Instagram/X posts (August 28, 2026 cancellation post), coach Laurent Meuwly's Instagram, and public YouTube/X view, like and subscriber counts. Viewer numbers are as reported. Calling it a grift, and what I think about the view counts, is my opinion of those facts.
 
