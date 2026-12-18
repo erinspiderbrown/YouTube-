@@ -31,3 +31,8 @@ Footage: Scripps Sports, ATHLOS, Front Office Sports, TIME, CBS Mornings, CBC Sp
 athlos, alexis ohanian, athlos track meet, athlos league, athlos canceled, athlos new york canceled, athlos london, women's track and field, grand slam track, michael johnson grand slam track, tara davis woodhall athlos, faith kipyegon athlos, track and field news, track and field drama, erin brown
 
 Category 17 (Sports).
+
+## Upload (18 Dec 2026)
+- YouTube: https://youtu.be/7ZtRBI0FbXA "Is Athlos Exploiting Women's Track?", uploaded private, scheduled public 18 Dec 2026 6:00 AM Mountain (13:00 UTC). Posted via vidIQ (upload 8fac8415, post 0b93f2b9-26ce-4c16-bc68-02122b8c27bf), thumbnail `thumb/thumb_ath.jpg` (vidIQ image b4c64aa9), category 17, 15 tags.
+- File: 10:53 (653.2 s), mid-roll inserted at 1:05.0 (measured gap after the LetsRun soundbite, before the chapter 1 card), overlap gate PASS (0 overlaps), 15 soundbites + cold open.
+- Captions: `captions_mr.srt` (213 cues, shifted for the mid-roll, whisper typos fixed). Composio YouTube quota was used up; the upload runs with the Going Broke captions job at 18 Dec 08:20 UTC.
