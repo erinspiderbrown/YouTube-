@@ -24,7 +24,7 @@ def M(sz, wght=420):
     k = ("M", int(sz), wght)
     if k not in _fc:
         f = ImageFont.truetype(F + "MartianMono[wdth,wght].ttf", int(sz))
-        try: f.set_variation_by_axes([85, wght])
+        try: f.set_variation_by_axes([wght, 88])
         except Exception: pass
         _fc[k] = f
     return _fc[k]
