@@ -36,3 +36,11 @@ Category 17 (Sports).
 - YouTube: https://youtu.be/7ZtRBI0FbXA "Is Athlos Exploiting Women's Track?", uploaded private, scheduled public 18 Dec 2026 6:00 AM Mountain (13:00 UTC). Posted via vidIQ (upload 8fac8415, post 0b93f2b9-26ce-4c16-bc68-02122b8c27bf), thumbnail `thumb/thumb_ath.jpg` (vidIQ image b4c64aa9), category 17, 15 tags.
 - File: 10:53 (653.2 s), mid-roll inserted at 1:05.0 (measured gap after the LetsRun soundbite, before the chapter 1 card), overlap gate PASS (0 overlaps), 15 soundbites + cold open.
 - Captions: `captions_mr.srt` (213 cues, shifted for the mid-roll, whisper typos fixed). Composio YouTube quota was used up; the upload runs with the Going Broke captions job at 18 Dec 08:20 UTC.
+
+## Replacement upload (18 Dec 2026, ~07:50 UTC): fixes from user feedback
+- User: Tara said as "Tera" (should be "Tah-ruh"); narration cutting out early; handoffs to clips not mixed professionally.
+- Fixed: re-recorded parts 1a, 2e, 3a, 3b, 3c1, 5b (voice C, accent gate PASS). Tara vowel measured (tools/name_vowel_check.py): new takes F2 1143-1357 Hz (open "Tah") vs old 1626-1879 ("Tera"). 1a now says "Ain't none of dat happen", 5b "...couldn't get his own athletes to commit", 2a/7c trims no longer chop a word.
+- Mix: VO edges faded (assemble 30/120 ms with 0.30 s tail; match_rhythm splices 15 ms; vo_track out 120 / in 40 ms at every soundbite), ducking release 900 ms.
+- Gates: overlap gate PASS (0 overlaps); VO completeness gate PASS on vo_ath.mp3 (vo_full.wav flagged one whisper mishearing in 3b, "hit him up" heard as "hit a mug"; audio checked present and fading cleanly).
+- New YouTube video: https://youtu.be/WNl9BHaawK4 (11:03, private, scheduled public 13:00 UTC, same title/description/tags/thumbnail, chapters shifted, category 17). vidIQ upload b5c2c5fe, post b7c9acdd, thumbnail image 6427de65.
+- Old 7ZtRBI0FbXA set private with no schedule (not deleted). Captions scheduled task now targets WNl9BHaawK4.
