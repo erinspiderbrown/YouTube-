@@ -560,7 +560,7 @@ def stage_audio():
     # VO COMPLETENESS GATE (user, 18 Dec 2026): every script line must be heard whole in the final VO stem, no chopped word tails.
     import re as _re
     po = json.load(open(f"{P}/parts_off.json")); pt = json.load(open(f"{P}/parts.json"))
-    used = {k: _re.sub(r"Tah-ruh|Tah-rah|Tarra", "Tara", pt[k]) for k in sorted(po, key=po.get)}
+    used = {k: _re.sub(r"I O C", "IOC", _re.sub(r"Tah-ruh|Tah-rah|Tarra", "Tara", pt[k])) for k in sorted(po, key=po.get)}
     json.dump(used, open(f"{R}/parts_used.json", "w"), indent=1)
     g = subprocess.run(["python3", "/home/user/YouTube-/tools/vo_complete_gate.py", "stem", f"{R}/parts_used.json", vo, "--cuts"], capture_output=True, text=True)
     print(g.stdout[-3000:])

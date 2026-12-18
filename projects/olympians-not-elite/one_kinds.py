@@ -399,7 +399,9 @@ def gap(t, dur, title_, runners, dist=100, note=""):
 def split(t, dur, la, va, lb, vb, sub=""):
     """two times side by side; the left is the official one, the right gets the red pencil"""
     im = blank(); k = inout(t, dur, 0.55, 0.5); im.alpha_composite(scrim("full", 240 * k))
-    L = blank(); d = ImageDraw.Draw(L); f = S(230)
+    L = blank(); d = ImageDraw.Draw(L); sz = 230
+    while sz > 120 and max(d.textlength(v, font=S(sz)) for v in (va, vb)) > W * 0.36: sz -= 8
+    f = S(sz)
     for j, (lab, v) in enumerate(((la, va), (lb, vb))):
         cx = W * (0.30 + 0.40 * j); q = ease((t - 0.2 - j * 0.5) / 0.6)
         d.text((cx, 330 + 16 * (1 - q)), v, font=f, fill=A(WHITE, 255 * k * q), anchor="ma")
