@@ -535,8 +535,8 @@ def stage_audio():
             bed(f"{MU}/M3.mp3", Pt["3a"] - 0.2, Pt["5a"] + 0.4, 0.34, end, 0.8, 1.5),     # the gap
             bed(f"{MU}/M4.mp3", Pt["5a"] - 0.2, Pt["7a"] + 0.4, 0.34, end, 0.8, 1.5),     # the other side / everywhere
             bed(f"{MU}/M3.mp3", Pt["7a"] - 0.2, Pt["8a"] + 0.4, 0.32, end, 0.8, 1.5, offset=60.0),   # who actually wins
-            bed(f"{MU}/M5.mp3", Pt["8a"] - 0.2, Pt["9a"] + 0.4, 0.34, end, 0.8, 1.5),     # the money
-            bed(f"{MU}/M6.mp3", Pt["9a"] - 0.2, end, 0.36, end, 0.8, 3.5)]                # the verdict
+            bed(f"{MU}/M5.mp3", Pt["8a"] - 0.2, Pt["10a"] + 0.4, 0.34, end, 0.8, 1.5),    # distance + field
+            bed(f"{MU}/M6.mp3", Pt["10a"] - 0.2, end, 0.36, end, 0.8, 3.5)]               # the verdict
     S_ = sfx_plan(shots, ov)
     ins, fl = [], []; nb = len(beds); base = 2 + nb
     for j, (t, path, g) in enumerate(S_):
