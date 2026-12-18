@@ -44,3 +44,4 @@ Category 17 (Sports).
 - Gates: overlap gate PASS (0 overlaps); VO completeness gate PASS on vo_ath.mp3 (vo_full.wav flagged one whisper mishearing in 3b, "hit him up" heard as "hit a mug"; audio checked present and fading cleanly).
 - New YouTube video: https://youtu.be/WNl9BHaawK4 (11:03, private, scheduled public 13:00 UTC, same title/description/tags/thumbnail, chapters shifted, category 17). vidIQ upload b5c2c5fe, post b7c9acdd, thumbnail image 6427de65.
 - Old 7ZtRBI0FbXA set private with no schedule (not deleted). Captions scheduled task now targets WNl9BHaawK4.
+- Captions (18 Dec 08:21 UTC): English track uploaded to WNl9BHaawK4 (caption id AUieDaZcP1lI...). Status check: private, publishAt 2026-12-18T13:00:00Z, category 17, 15 tags, custom thumbnail; title/thumbnail untouched.

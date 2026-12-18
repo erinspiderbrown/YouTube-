@@ -39,3 +39,5 @@ Category 17 (Sports).
 - Captions: `captions_mr.srt` (230 cues, shifted for the mid-roll). Composio YouTube quota was exceeded on 17 Dec; a follow-up is scheduled for 18 Dec 08:20 UTC.
 - 18 Dec ~03:17 UTC: Facebook Page E.Diamondz video post 1158014187041604 (Composio, from the hosted 16:9 MP4), the user's "BROKE AF" YouTube thumbnail set preferred, caption + YouTube link. Title "Olympic Champions Are Broke... Here's Why" (the user's Studio title).
 - 18 Dec ~03:25 UTC: TikTok (Erin Spider Brown) via vidIQ post 0f79c47c-c712-4a78-a911-c191d995dec5, public, comments on, music confirmed. Vertical `Going_Broke_tiktok.mp4` (`butch-reynolds/make_tiktok.sh`) with `tiktok_cover.jpg` (`make_tiktok_cover.py`, from the user's BROKE AF thumbnail) over the first 1.2 s.
+
+- Captions (18 Dec 08:21 UTC): English track uploaded to IZ_dxsSR8OI (caption id AUieDaZLW-bW...). Status: public, title as the user set it in Studio ("Olympic Champions Are Broke… Here's Why"), category 17, 16 tags; title/thumbnail untouched.
