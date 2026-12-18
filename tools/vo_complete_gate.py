@@ -27,6 +27,7 @@ SKIP = set("percent dollars dollar and a the uh um".split())   # whisper writes 
 def norm(s):
     s = re.sub(r"\[[^\]]*\]", " ", s)            # audio tags
     s = s.replace("-", " ").replace("$", " ").replace("%", " ")
+    s = re.sub(r"\b(outta|outa)\b", "out of", s, flags=re.I)   # dialect spelling vs whisper "out of"
     out = []
     for x in s.split():
         t = re.sub(r"[^a-z0-9]", "", x.lower())
