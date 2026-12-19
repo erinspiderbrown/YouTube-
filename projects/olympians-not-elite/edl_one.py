@@ -88,6 +88,7 @@ def edl(a, S, O, number, title, name, quote, date, chapter, PART):
     IN(P["5c"] + 0.4, 3.6, "Connor Bond", "Australia", "World Champs relay · not an Olympian")
     N(P["5c"] + 5.2, 3.4, "10.57", "lead-off split · 4x100 final", "Tokyo 2025 · Australia did not finish", "red")
     N(P["5c"] + 10.2, 3.0, "4th · 10.33", "Australian Championships 100m", "2026", "ink")
+    N(P["5d"] + 0.6, 3.6, "Gold", "4x100 · Commonwealth Games 2026", "Australia", "ink")
     # ---- chapter 5: the 46-second Olympians
     chapter(P["6a"] - 0.05, 5, "Forty-six seconds")
     IN(P["6a"] + 2.0, 3.6, "Jereem Richards", "Trinidad and Tobago", "4th · Olympic 400m final")
@@ -106,14 +107,24 @@ def edl(a, S, O, number, title, name, quote, date, chapter, PART):
     # ---- chapter 7: distance and field
     chapter(P["8a"] - 0.05, 7, "Distance and field")
     SPLIT(P["8a"] + 4.0, 6.0, "Sifan Hassan · gold", "2:22:55", "last finisher", "3:52:59", "women's marathon · Paris 2024 · 1.5 hours apart")
-    SPLIT(P["8b"] + 1.0, 6.0, "Olympic 800m heat", "1:54.83", "Cooper Lutkenhaus · age 16", "1:42.27", "12 seconds")
+    N(P["8b"] + 1.0, 3.4, "1:54.83", "an Olympian · men's 800m heat", "Paris 2024", "red")
+    IN(P["8bb"] + 0.3, 3.4, "Cooper Lutkenhaus", "high schooler · age 16", "NOT an Olympian")
+    SPLIT(P["8bb"] + 4.0, 6.0, "Olympian · 800m heat", "1:54.83", "Cooper Lutkenhaus · high schooler, 16", "1:42.27", "12 seconds faster · as a high school kid")
     SPLIT(P["8c"] + 1.0, 6.0, "Olympian · women's 5000m", "16:19.38", "Jane Hedengren · high school", "14:57.93", "over a minute")
-    N(P["8d"] + 1.0, 3.6, "8:47.04", "US boys high school record · steeple", "2 Olympians ran slower in Paris", "red")
+    N(P["8d"] + 1.0, 3.6, "8:47.04", "US boys high school record · steeple", "2 Olympians ran slower in Paris · one from Australia", "red")
+    title(P["9a0"] + 3.0, 4.2, "Olympic entry standards", "Most never hit the mark.")
+    N(P["9a1"] + 5.4, 4.6, "1 of 33", "past the 8.27m standard in qualifying", "men's long jump · Paris 2024", "red")
+    HEAT(P["9a2"] + 0.4, 8.8, "PARIS 2024  /  QUALIFYING  /  WHO BEAT THE STANDARD", "the mark you are supposed to hit to get in",
+         [(1, "Men's long jump · 8.27m", "1", "of 33"), (2, "Men's triple jump · 17.22m", "2", ""), (3, "Women's triple jump · 14.55m", "1", ""),
+          (4, "Women's long jump · 6.86m", "3", "")], (0, 2), "Hardly anybody.", ("", "event · standard", "beat it"))
+    N(P["9a3"] + 1.6, 4.2, "8.20m", "US Olympic Trials winner · men's long jump", "standard 8.27m · no American in the Olympic final", "red")
     SPLIT(P["9a"] + 2.0, 6.0, "Olympic qualifying · bottom", "15.63m", "girls high school record", "17.41m", "women's shot put · same 4 kg")
     SPLIT(P["9b"] + 0.6, 5.0, "lowest Olympic clearance", "4.20m", "Hana Moll · high school", "4.65m", "women's pole vault")
+    title(P["9d"] + 1.0, 4.6, "Paid on the circuit", "Can't even hit the standard.")
     # ---- verdict
     chapter(P["10a"] - 0.05, 8, "Pay who?")
     N(P["10a"] + 3.6, 3.2, "12.11", "pay this?", "", "red")
     N(P["10a"] + 6.4, 3.0, "46.3", "or this?", "", "red")
-    CL(P["10c"] + 0.4, 7.0, "THE FIX", "Pay finalists. Pay medalists.", "the host's take", "Not a tattoo.", "everybody else is an amateur", "circle")
+    CL(P["10c"] + 0.4, 8.0, "THE BUSINESS", "They already show up for free.", "the host's take", "Amateur meet.", "no appearance fee · no prize money", "circle")
+    title(P["10c2"] + 1.0, 5.0, "", "Why pay for what you already get free?")
     title(P["10d"] + 7.0, 5.0, "", "Rings on your arm don't make you elite.")
