@@ -1,928 +1,1096 @@
 1
 00:00:05,960 --> 00:00:07,350
-10.4 in the 100,
+10.24 in the 100,
 
 2
-00:00:07,500 --> 00:00:09,330
+00:00:07,500 --> 00:00:09,310
 20.5 in the 200,
 
 3
-00:00:09,480 --> 00:00:11,390
+00:00:09,500 --> 00:00:11,390
 45.85 in the 400.
 
 4
-00:00:12,080 --> 00:00:13,370
+00:00:12,080 --> 00:00:13,350
 Those my PRs.
 
 5
-00:00:13,860 --> 00:00:15,290
+00:00:13,860 --> 00:00:15,270
 I ain't never been to no Olympics.
 
 6
-00:00:16,000 --> 00:00:17,320
+00:00:16,080 --> 00:00:17,700
 But if I was running for about
 
 7
-00:00:17,340 --> 00:00:19,510
-90 % of the countries outside America,
+00:00:17,720 --> 00:00:19,360
+90 % of the other teams in
 
 8
-00:00:19,720 --> 00:00:20,960
-I would've been on a relay at
+00:00:19,380 --> 00:00:20,700
+the world, I would've been on a
 
 9
-00:00:20,980 --> 00:00:22,630
-the Olympics, bare minimum.
+00:00:20,720 --> 00:00:22,850
+relay at the Olympics bare minimum.
 
 10
-00:00:23,220 --> 00:00:24,520
+00:00:23,460 --> 00:00:24,800
 And I'd be walking around with the
 
 11
-00:00:24,540 --> 00:00:25,580
-rings tattooed on me,
+00:00:24,820 --> 00:00:26,600
+rings tattooed on me calling myself an
 
 12
-00:00:25,600 --> 00:00:27,090
-calling myself an Olympian too.
+00:00:26,620 --> 00:00:27,450
+Olympian too.
 
 13
-00:00:32,960 --> 00:00:34,090
+00:00:33,320 --> 00:00:34,450
 Cause that's what they do.
 
 14
-00:00:34,660 --> 00:00:35,610
+00:00:35,020 --> 00:00:35,970
 Run one heat,
 
 15
-00:00:35,640 --> 00:00:36,510
+00:00:36,000 --> 00:00:36,870
 take their pictures,
 
 16
-00:00:36,600 --> 00:00:37,400
+00:00:36,960 --> 00:00:37,760
 get the tattoo,
 
 17
-00:00:37,480 --> 00:00:38,720
+00:00:37,840 --> 00:00:39,060
 and go home acting like they one
 
 18
-00:00:38,740 --> 00:00:40,210
+00:00:39,080 --> 00:00:40,570
 of the best athletes on earth.
 
 19
-00:00:40,700 --> 00:00:41,810
+00:00:40,980 --> 00:00:42,150
 I ain't gonna hold you.
 
 20
-00:00:41,980 --> 00:00:43,830
+00:00:42,320 --> 00:00:44,170
 Most Olympians in track is trash.
 
 21
-00:00:44,200 --> 00:00:45,550
+00:00:44,560 --> 00:00:45,910
 Not slow for regular people.
 
 22
-00:00:46,280 --> 00:00:47,150
+00:00:46,520 --> 00:00:47,470
 Slow for the Olympics.
 
 23
-00:00:47,760 --> 00:00:49,420
+00:00:48,120 --> 00:00:49,780
 And I'ma show you exactly how few
 
 24
-00:00:49,440 --> 00:00:50,790
+00:00:49,800 --> 00:00:51,150
 of them is actually elite.
 
 25
-00:01:15,080 --> 00:01:16,470
+00:01:15,440 --> 00:01:16,830
 First thing people don't get,
 
 26
-00:01:17,000 --> 00:01:18,950
+00:01:17,360 --> 00:01:19,290
 the Olympics steal an amateur meet.
 
 27
-00:01:19,480 --> 00:01:21,030
+00:01:19,860 --> 00:01:21,370
 It ain't never stop being one.
 
 28
-00:01:22,100 --> 00:01:24,330
+00:01:22,420 --> 00:01:24,670
 Dioc don't pay nobody to compete.
 
 29
-00:01:24,940 --> 00:01:26,370
+00:01:25,300 --> 00:01:26,730
 Not one dollar to show up,
 
 30
-00:01:26,540 --> 00:01:27,910
+00:01:26,900 --> 00:01:28,270
 not one dollar for a medal.
 
 31
-00:01:28,500 --> 00:01:30,270
-They make billions off TV,
+00:01:28,860 --> 00:01:30,570
+They make billions off TV.
 
 32
-00:01:30,520 --> 00:01:31,900
-and the people running on that track
+00:01:30,940 --> 00:01:32,240
+And the people running on that track
 
 33
-00:01:31,920 --> 00:01:33,150
+00:01:32,260 --> 00:01:33,490
 get nothing from them.
 
 34
-00:01:41,030 --> 00:01:42,780
+00:01:41,490 --> 00:01:43,140
 The new head of the IOC,
 
 35
-00:01:43,110 --> 00:01:44,910
+00:01:43,450 --> 00:01:45,270
 Kirsty Coventry, said it out her own
 
 36
-00:01:44,930 --> 00:01:45,860
+00:01:45,290 --> 00:01:46,220
 mouth this year.
 
 37
-00:01:46,450 --> 00:01:48,250
+00:01:46,770 --> 00:01:48,610
 She still believe athletes shouldn't be paid
 
 38
-00:01:48,270 --> 00:01:49,340
+00:01:48,630 --> 00:01:49,720
 at the Olympic Games.
 
 39
-00:01:50,090 --> 00:01:51,250
+00:01:50,350 --> 00:01:51,610
 She said that ain't what the games
 
 40
-00:01:51,270 --> 00:01:53,530
+00:01:51,630 --> 00:01:53,870
 is about. Later on she said she
 
 41
-00:01:53,550 --> 00:01:54,940
+00:01:53,890 --> 00:01:55,300
 was talking about prize money.
 
 42
-00:01:55,470 --> 00:01:56,300
+00:01:55,830 --> 00:01:56,640
 Same thing to me.
 
 43
-00:01:57,030 --> 00:01:58,550
+00:01:57,310 --> 00:01:58,890
 Then they came out with this athlete
 
 44
-00:01:58,570 --> 00:02:01,250
-fund, talking about $10 ,000 like that
+00:01:58,910 --> 00:02:01,590
+fund talking about $10 ,000 like that
 
 45
-00:02:01,270 --> 00:02:03,970
+00:02:01,610 --> 00:02:04,310
 something. You gotta apply for it after
 
 46
-00:02:03,990 --> 00:02:05,850
-you compete, and go through your country,
+00:02:04,330 --> 00:02:06,090
+you compete. It go through your country
 
 47
-00:02:05,870 --> 00:02:08,240
+00:02:06,110 --> 00:02:08,560
 and everybody get the same 10 grand.
 
 48
-00:02:09,110 --> 00:02:11,230
-They NBA players making $50 million a
+00:02:09,490 --> 00:02:11,570
+The NBA players making 50 million a
 
 49
-00:02:11,250 --> 00:02:12,420
+00:02:11,590 --> 00:02:12,820
 year qualify too.
 
 50
-00:02:13,130 --> 00:02:14,260
-Even Pau Gasol,
+00:02:13,470 --> 00:02:14,620
+Even pal Gasol,
 
 51
-00:02:14,330 --> 00:02:15,390
+00:02:14,690 --> 00:02:15,730
 one of they own people,
 
 52
-00:02:15,410 --> 00:02:16,780
+00:02:15,750 --> 00:02:17,100
 said it's not prize money.
 
 53
-00:02:29,210 --> 00:02:31,060
+00:02:29,550 --> 00:02:31,380
 Track the only sport paying anything.
 
 54
-00:02:31,270 --> 00:02:32,420
-50 grand for a gold,
+00:02:31,590 --> 00:02:33,190
+50 grand for a gold and that
 
 55
-00:02:32,570 --> 00:02:34,140
-and that come from world athletics,
+00:02:33,210 --> 00:02:34,480
+come from world athletics,
 
 56
-00:02:34,270 --> 00:02:35,070
+00:02:34,650 --> 00:02:35,450
 not the Olympics.
 
 57
-00:02:35,710 --> 00:02:38,860
+00:02:36,010 --> 00:02:39,200
 48 events. 1800 athletes.
 
 58
-00:02:39,490 --> 00:02:41,480
+00:02:39,850 --> 00:02:41,860
 Everybody who ain't win gold got nothing.
 
 59
-00:02:42,010 --> 00:02:43,340
+00:02:42,370 --> 00:02:43,720
 That's how the Olympics treat them.
 
 60
-00:02:43,850 --> 00:02:45,820
+00:02:44,230 --> 00:02:46,160
 Like amateurs. And honestly,
 
 61
-00:02:46,030 --> 00:02:47,240
+00:02:46,330 --> 00:02:47,580
 that's what most of them is.
 
 62
-00:02:54,530 --> 00:02:56,570
+00:02:54,870 --> 00:02:57,010
 So how many of them is actually
 
 63
-00:02:56,590 --> 00:02:58,790
-elite? Say elite means you made a
+00:02:57,030 --> 00:02:59,350
+elite? Say elite mean you made a
 
 64
-00:02:58,810 --> 00:03:01,190
+00:02:59,370 --> 00:03:01,890
 final. Top 8 in the world on
 
 65
-00:03:01,210 --> 00:03:02,960
-that day. In Paris,
+00:03:01,910 --> 00:03:04,480
+that day. At the last Olympics,
 
 66
-00:03:03,230 --> 00:03:06,390
-the individual events had 336 finals for
+00:03:04,730 --> 00:03:07,990
+the individual events had 336 final spots
 
 67
-00:03:06,410 --> 00:03:08,020
-about 1800 athletes.
+00:03:08,010 --> 00:03:10,220
+for about 1800 athletes.
 
 68
-00:03:08,590 --> 00:03:10,180
+00:03:10,990 --> 00:03:12,680
 That's less than 1 out of 5.
 
 69
-00:03:10,650 --> 00:03:11,900
+00:03:13,170 --> 00:03:14,420
 And if elite mean a medal,
 
 70
-00:03:12,130 --> 00:03:14,830
+00:03:14,650 --> 00:03:17,350
 it's 144. That's 1 out of every
 
 71
-00:03:14,850 --> 00:03:16,340
+00:03:17,370 --> 00:03:18,880
 12 or 13 athletes.
 
 72
-00:03:17,050 --> 00:03:18,200
+00:03:19,670 --> 00:03:20,800
 And on the way in,
 
 73
-00:03:18,410 --> 00:03:19,530
+00:03:21,030 --> 00:03:22,110
 4 out of 10 of them never
 
 74
-00:03:19,550 --> 00:03:20,600
+00:03:22,130 --> 00:03:23,240
 even hit the standard.
 
 75
-00:03:21,230 --> 00:03:22,950
+00:03:23,790 --> 00:03:25,670
 They came in on rankings or on
 
 76
-00:03:22,970 --> 00:03:24,350
-a free spot for countries that ain't
+00:03:25,690 --> 00:03:26,990
+a free spot for teams that ain't
 
 77
-00:03:24,370 --> 00:03:25,740
+00:03:27,010 --> 00:03:28,240
 got nobody qualified.
 
 78
-00:03:40,190 --> 00:03:41,850
+00:03:42,530 --> 00:03:44,210
 So the other 8 out of 10
 
 79
-00:03:41,870 --> 00:03:42,740
+00:03:44,230 --> 00:03:45,080
 ran a heat,
 
 80
-00:03:42,870 --> 00:03:43,760
-took their pictures,
+00:03:45,210 --> 00:03:46,140
+took they pictures,
 
 81
-00:03:43,950 --> 00:03:44,780
+00:03:46,350 --> 00:03:47,150
 and got the tattoo.
 
 82
-00:03:45,570 --> 00:03:47,400
+00:03:47,910 --> 00:03:49,740
 And now they're Olympian for life.
 
 83
-00:03:48,530 --> 00:03:49,660
-Start with the honey.
+00:03:50,910 --> 00:03:51,920
+Start with the hunting.
 
 84
-00:03:50,170 --> 00:03:52,290
-In Paris, 46 men had to run
+00:03:52,430 --> 00:03:53,640
+At the last Olympics,
 
 85
-00:03:52,310 --> 00:03:53,870
-an extra round before the real first
+00:03:53,970 --> 00:03:55,590
+46 men had to run an extra
 
 86
-00:03:53,890 --> 00:03:55,420
-round, cause they ain't qualify.
+00:03:55,610 --> 00:03:57,420
+round before the real first round,
 
 87
-00:03:56,050 --> 00:03:57,930
-Every man who finished that round ran
+00:03:57,510 --> 00:03:58,480
+cause they ain't qualify.
 
 88
-00:03:57,950 --> 00:03:59,460
-slower than 10.24.
+00:03:59,070 --> 00:04:01,070
+Every man who finished that round ran
 
 89
-00:04:00,010 --> 00:04:02,180
-Everyone. Slower than my PR.
+00:04:01,090 --> 00:04:03,180
+slower than 10.24.
 
 90
-00:04:03,010 --> 00:04:04,890
-12 of them ran slower than 11
+00:04:03,190 --> 00:04:05,500
+Everyone. Slower than my PR.
 
 91
-00:04:04,910 --> 00:04:07,820
-seconds. The slowest ran 12.11.
+00:04:06,110 --> 00:04:07,970
+12 of them ran slower than 11
 
 92
-00:04:08,490 --> 00:04:09,730
-That's a time a good high school
+00:04:07,990 --> 00:04:10,940
+seconds. The slowest ran 12.11.
 
 93
-00:04:09,750 --> 00:04:11,840
-girl run. And the women?
+00:04:11,490 --> 00:04:12,790
+That's a time a good high school
 
 94
-00:04:12,430 --> 00:04:14,720
-One woman ran 14.31.
+00:04:12,810 --> 00:04:14,880
+girl run. And the women?
 
 95
-00:04:15,450 --> 00:04:16,990
-Julien Alfred won it in 10.7
+00:04:15,430 --> 00:04:17,720
+One woman ran 14.31.
 
 96
-00:04:17,010 --> 00:04:19,350
--2. When Julian crossed the line,
+00:04:18,470 --> 00:04:20,050
+Julien Alfred won it in 10.7
 
 97
-00:04:19,370 --> 00:04:21,460
-she was still about 25 meters back.
+00:04:20,070 --> 00:04:22,460
+-2. When Julian crossed the line,
 
 98
-00:04:21,950 --> 00:04:23,240
-She a marathon runner.
+00:04:22,510 --> 00:04:24,540
+she was still about 25 meters back.
 
 99
-00:04:23,750 --> 00:04:25,250
-Her first 100 ever was at the
+00:04:25,050 --> 00:04:26,280
+She a marathon runner.
 
 100
-00:04:25,270 --> 00:04:32,530
-Olympics. Now
+00:04:26,810 --> 00:04:28,290
+Her first 100 ever was at the
 
 101
-00:04:32,550 --> 00:04:33,940
-let's talk about Australia.
+00:04:28,310 --> 00:04:29,110
+Olympics.
 
 102
-00:04:34,850 --> 00:04:37,510
-Josh Azzopardi. Dude walked around as an
+00:04:35,210 --> 00:04:36,770
+Now look at this next relay
 
 103
-00:04:37,530 --> 00:04:39,300
-Olympian. In Paris,
+00:04:36,790 --> 00:04:39,460
+team. Josh Isaparti.
 
 104
-00:04:39,370 --> 00:04:40,530
-he ran 10.20 in the
+00:04:40,150 --> 00:04:41,860
+Dude walked around as an Olympian.
 
 105
-00:04:40,550 --> 00:04:42,120
-100, came fourth in his heat,
+00:04:42,230 --> 00:04:43,770
+At the last Olympics he ran 10
 
 106
-00:04:42,150 --> 00:04:43,140
-and missed the semis.
+00:04:43,790 --> 00:04:44,700
+-2.0 in the 100,
 
 107
-00:04:43,470 --> 00:04:45,040
-Then he anchored they 4x1,
+00:04:44,850 --> 00:04:46,020
+came 4th in his heat,
 
 108
-00:04:45,090 --> 00:04:46,280
-and they went home in the heats.
+00:04:46,090 --> 00:04:47,060
+and missed the semis.
 
 109
-00:04:58,870 --> 00:05:00,740
-At the world championships last year,
+00:04:47,630 --> 00:04:49,240
+Then he anchored day 4 by 1,
 
 110
-00:05:00,910 --> 00:05:02,280
-he ran 10.41.
+00:04:49,310 --> 00:04:50,520
+and they went home in the heats.
 
 111
-00:05:03,090 --> 00:05:03,890
-Sixth in his heat.
+00:05:03,030 --> 00:05:04,960
+At the world championships last year,
 
 112
-00:05:04,710 --> 00:05:07,730
-47th overall. His own federation called it
+00:05:05,070 --> 00:05:06,480
+he ran 10.41.
 
 113
-00:05:07,750 --> 00:05:10,240
-sub-par. 10.41.
+00:05:07,130 --> 00:05:08,080
+6th in his heat.
 
 114
-00:05:10,730 --> 00:05:11,780
-That's slower than me.
+00:05:08,870 --> 00:05:11,970
+47th overall. His own federation called it
 
 115
-00:05:12,190 --> 00:05:13,450
-Slower than a whole lot of high
+00:05:11,990 --> 00:05:14,460
+sub-par. 10.41.
 
 116
-00:05:13,470 --> 00:05:14,540
-school kids in Texas.
+00:05:14,810 --> 00:05:16,020
+That's slower than me.
 
 117
-00:05:15,170 --> 00:05:15,970
-To be fair,
+00:05:16,650 --> 00:05:17,670
+Slower than a whole lot of high
 
 118
-00:05:16,030 --> 00:05:17,640
-his best ever is 10.09.
+00:05:17,690 --> 00:05:18,740
+school kids in Texas.
 
 119
-00:05:18,270 --> 00:05:19,470
-But that's the guy they call one
+00:05:19,370 --> 00:05:20,130
+To be fair,
 
 120
-00:05:19,490 --> 00:05:20,290
-of they best.
+00:05:20,150 --> 00:05:21,860
+his best ever is 10.09.
 
 121
-00:05:31,790 --> 00:05:32,720
-And Connor Bond.
+00:05:22,450 --> 00:05:23,670
+But that's the guy they call one
 
 122
-00:05:33,270 --> 00:05:34,740
-He ain't even an Olympian.
+00:05:23,690 --> 00:05:24,490
+of they best.
 
 123
-00:05:34,810 --> 00:05:36,500
-He made the world championship relay.
+00:05:36,010 --> 00:05:36,940
+And Connor Bond.
 
 124
-00:05:37,090 --> 00:05:38,550
-He let off the final in 10
+00:05:37,490 --> 00:05:38,940
+He ain't even an Olympian.
 
 125
-00:05:38,570 --> 00:05:40,500
--5.7, and they ain't even finish.
+00:05:39,030 --> 00:05:40,740
+He made the world championship relay.
 
 126
-00:05:41,090 --> 00:05:42,630
-At they own nationals this year,
+00:05:41,390 --> 00:05:42,770
+He led off the final in 10
 
 127
-00:05:42,650 --> 00:05:44,440
-he came fourth in 10.33.
+00:05:42,790 --> 00:05:44,700
+-5.7, and they ain't even finished.
 
 128
-00:05:45,150 --> 00:05:47,050
-They just won commonwealth gold in the
+00:05:45,330 --> 00:05:46,830
+At they own nationals this year,
 
 129
-00:05:47,070 --> 00:05:49,090
-4x1, and people acting like they are
+00:05:46,850 --> 00:05:48,680
+he came 4th in 10.33.
 
 130
-00:05:49,110 --> 00:05:51,800
-power. It's two or three real dudes,
+00:05:49,390 --> 00:05:50,910
+They just won gold in the 4
 
 131
-00:05:51,890 --> 00:05:52,950
-and the rest of the relay running
+00:05:50,930 --> 00:05:52,350
+by 1 at a big games this
 
 132
-00:05:52,970 --> 00:05:54,140
-times, I've been running.
+00:05:52,370 --> 00:05:53,970
+summer, and people acting like they are
 
 133
-00:05:55,210 --> 00:05:56,380
-Now the 400.
+00:05:53,990 --> 00:05:56,660
+power. It's two or three real dudes,
 
 134
-00:05:57,010 --> 00:05:58,900
-Trinidad got Jereem Richards.
+00:05:56,770 --> 00:05:57,810
+and the rest of the relay running
 
 135
-00:05:59,010 --> 00:05:59,860
-He a real one.
+00:05:57,830 --> 00:05:59,020
+times I've been running.
 
 136
-00:06:00,050 --> 00:06:01,180
-Fourth in the Olympic final.
+00:06:00,090 --> 00:06:01,240
+Now to 4 -honey.
 
 137
-00:06:01,770 --> 00:06:02,810
-But look at who ran with him
+00:06:01,770 --> 00:06:03,700
+This next team got Jareem Richards.
 
 138
-00:06:02,830 --> 00:06:03,630
-on the relay.
+00:06:03,910 --> 00:06:04,780
+He a real one.
 
 139
-00:06:04,470 --> 00:06:06,910
-Jaden Marchan. He was a high school
+00:06:04,950 --> 00:06:06,200
+4th in the Olympic final.
 
 140
-00:06:06,930 --> 00:06:08,880
-kid in New Jersey running for America.
+00:06:06,790 --> 00:06:07,930
+But look at who ran with him
 
 141
-00:06:09,530 --> 00:06:10,550
-On June 11th,
+00:06:07,950 --> 00:06:08,750
+on the relay.
 
 142
-00:06:10,570 --> 00:06:12,440
-2024, he switched countries.
+00:06:09,610 --> 00:06:12,030
+Jaden Marchan. He was a high school
 
 143
-00:06:13,050 --> 00:06:13,980
-A few weeks later,
+00:06:12,050 --> 00:06:13,660
+kid over here running for us.
 
 144
-00:06:13,990 --> 00:06:14,940
-he a Olympian.
+00:06:14,210 --> 00:06:15,100
+On June 11,
 
 145
-00:06:15,310 --> 00:06:17,360
-His best was 46.30.
+00:06:15,210 --> 00:06:17,020
+2024, he switched teams.
 
 146
-00:06:17,790 --> 00:06:20,490
-Shakeem McKay. His best was 46.3
+00:06:17,650 --> 00:06:18,430
+A few weeks later,
 
 147
-00:06:20,510 --> 00:06:22,770
--9. They ran the heats and came
+00:06:18,450 --> 00:06:19,840
+he a Olympian.
 
 148
-00:06:22,790 --> 00:06:25,900
-in last. 3:06.73.
+00:06:20,050 --> 00:06:22,220
+His best was 46.30.
 
 149
-00:06:26,330 --> 00:06:29,070
-46.3. A high school kid in
+00:06:22,770 --> 00:06:25,250
+Shakeem McKay. His best was 46.3
 
 150
-00:06:29,090 --> 00:06:31,250
-Texas won state last year in 46
+00:06:25,270 --> 00:06:27,550
+-9. They ran the heats and came
 
 151
-00:06:31,270 --> 00:06:34,540
--05. And I ran 45.85.
+00:06:27,570 --> 00:06:30,560
+in last. 3:06.73.
 
 152
-00:06:35,050 --> 00:06:36,510
-So I'm faster than two men they
+00:06:31,090 --> 00:06:33,830
+46.3. A high school kid in
 
 153
-00:06:36,530 --> 00:06:37,420
-sent to the Olympics,
+00:06:33,850 --> 00:06:35,530
+Texas won a state last year in
 
 154
-00:06:37,690 --> 00:06:38,780
-and I ain't never been.
+00:06:35,550 --> 00:06:38,790
+46.05, and I ran 45.8
 
 155
-00:06:39,510 --> 00:06:41,580
-And they still get the rings tattooed.
+00:06:38,810 --> 00:06:41,110
+-5. So I'm faster than two men
 
 156
-00:06:41,670 --> 00:06:43,990
-Olympian in the bio telling everybody they
+00:06:41,130 --> 00:06:42,240
+they sent to the Olympics,
 
 157
-00:06:44,010 --> 00:06:46,400
-elite. Off one relay heat.
+00:06:42,450 --> 00:06:43,540
+and I ain't never been.
 
 158
-00:06:54,630 --> 00:06:57,690
-Even Jamaica. Everybody thinks Jamaica got 100
+00:06:44,150 --> 00:06:46,540
+And they still get the rings tattooed.
 
 159
-00:06:57,710 --> 00:06:59,000
-dudes running 19.
+00:06:46,550 --> 00:06:48,750
+Olympian in the bio telling everybody they
 
 160
-00:06:59,570 --> 00:07:00,850
-Look at their trials last year in
+00:06:48,770 --> 00:06:51,200
+elite. Off one relay heat.
 
 161
-00:07:00,870 --> 00:07:03,550
-the 200. Brian Lavelle won in 20
+00:06:59,050 --> 00:07:01,030
+Even the team everybody called a sprint
 
 162
-00:07:03,570 --> 00:07:07,060
-.10. Second place ran 20.28.
+00:07:01,050 --> 00:07:03,870
+capital. Everybody think they got 100 dudes
 
 163
-00:07:07,690 --> 00:07:09,580
-Third place ran 20.49.
+00:07:03,890 --> 00:07:06,410
+running 19. Look at their trials last
 
 164
-00:07:10,150 --> 00:07:12,040
-All three went to the world championships.
+00:07:06,430 --> 00:07:07,260
+year in the 200.
 
 165
-00:07:12,870 --> 00:07:16,020
-20.49. That's my time right there.
+00:07:07,870 --> 00:07:10,100
+Brian Lavelle won in 20.10.
 
 166
-00:07:16,590 --> 00:07:18,070
-A guy running what I ran made
+00:07:10,610 --> 00:07:12,620
+2nd place ran 20.28.
 
 167
-00:07:18,090 --> 00:07:20,200
-the Jamaican team for the world championships.
+00:07:13,190 --> 00:07:15,120
+3rd place ran 20.49.
 
 168
-00:07:21,270 --> 00:07:22,200
-Now to be fair,
+00:07:15,690 --> 00:07:17,640
+All three went to the world championships.
 
 169
-00:07:22,510 --> 00:07:23,480
-once they got there,
+00:07:18,470 --> 00:07:21,640
+20.49. That's my time right there.
 
 170
-00:07:23,670 --> 00:07:25,250
-Lavelle got bronze and the other two
+00:07:22,310 --> 00:07:23,710
+A guy running what I ran made
 
 171
-00:07:25,270 --> 00:07:27,480
-ran faster. But in Paris,
+00:07:23,730 --> 00:07:25,580
+they team for the world championships.
 
 172
-00:07:27,810 --> 00:07:29,430
-Jamaica ain't even put a men 4x4
+00:07:26,710 --> 00:07:27,560
+Now to be fair,
 
 173
-00:07:29,450 --> 00:07:30,250
-on the track.
+00:07:27,850 --> 00:07:28,840
+once they got there,
 
 174
-00:07:30,710 --> 00:07:31,510
-They ain't qualify.
+00:07:28,970 --> 00:07:30,430
+Lavelle got bronze and the other two
 
 175
-00:07:32,190 --> 00:07:33,600
-And in the Olympic 200,
+00:07:30,450 --> 00:07:33,000
+ran faster. But at the last Olympics,
 
 176
-00:07:34,310 --> 00:07:36,030
-20 out of 45 men in the
+00:07:33,230 --> 00:07:34,750
+they ain't even put a men 4x4
 
 177
-00:07:36,050 --> 00:07:38,360
-first round ran slower than 20.5.
+00:07:34,770 --> 00:07:35,570
+on the track.
 
 178
-00:07:39,070 --> 00:07:40,080
-Slower than my PR.
+00:07:36,090 --> 00:07:36,890
+They ain't qualify.
 
 179
-00:07:40,690 --> 00:07:41,520
-At the Olympics.
+00:07:37,590 --> 00:07:39,040
+And in the Olympic 200,
 
 180
-00:07:42,730 --> 00:07:44,390
-And don't think the distance side any
+00:07:39,710 --> 00:07:41,430
+20 out of 45 men in the
 
 181
-00:07:44,410 --> 00:07:46,880
-better. Women marathon in Paris.
+00:07:41,450 --> 00:07:43,780
+first round ran slower than 20.5.
 
 182
-00:07:47,190 --> 00:07:48,960
-Sifan Hassan won in 2.22.
+00:07:44,210 --> 00:07:45,560
+Slower than my PR.
 
 183
-00:07:49,910 --> 00:07:51,380
-Last place ran 3.52.
+00:07:46,110 --> 00:07:46,980
+At the Olympics.
 
 184
-00:07:52,190 --> 00:07:53,350
-She finished about an hour and a
+00:07:48,290 --> 00:07:49,850
+And don't think the distance side any
 
 185
-00:07:53,370 --> 00:07:54,560
-half after the winner.
+00:07:49,870 --> 00:07:52,900
+better. Women marathon at the last Olympics,
 
 186
-00:07:55,430 --> 00:07:58,190
-Men 800. One man ran 1.54
+00:07:53,150 --> 00:07:54,800
+Sifan Hassan won in 2.22.
 
 187
-00:07:58,210 --> 00:07:59,660
-.83 in the heats.
+00:07:55,630 --> 00:07:57,340
+Last place ran 3.52.
 
 188
-00:08:00,790 --> 00:08:03,320
-Cooper Lutkenhaus, a 16-year-old kid,
+00:07:58,110 --> 00:07:59,330
+She finished about an hour and a
 
 189
-00:08:03,510 --> 00:08:04,580
-ran 1.42.
+00:07:59,350 --> 00:08:00,420
+half after the winner.
 
 190
-00:08:05,330 --> 00:08:06,900
-That's 12 seconds faster.
+00:08:01,310 --> 00:08:03,700
+Men 800. At the Olympics,
 
 191
-00:08:07,530 --> 00:08:08,360
-In a 800.
+00:08:03,990 --> 00:08:05,550
+one man in the heats ran 1
 
 192
-00:08:09,110 --> 00:08:13,520
-Women 5000. One Olympian ran 16.19.
+00:08:05,570 --> 00:08:09,270
+.54.83. Now Cooper Lutkenhaus ain't no
 
 193
-00:08:14,090 --> 00:08:18,300
-Women 5000. One Olympian ran 16.19.
+00:08:09,290 --> 00:08:11,640
+Olympian. He a high school kid.
 
 194
-00:08:19,030 --> 00:08:21,490
-Jane Hettingren ran 14.57 in high
+00:08:12,210 --> 00:08:13,390
+At 16 years old,
 
 195
-00:08:21,510 --> 00:08:23,980
-school. That's over a minute faster.
+00:08:13,410 --> 00:08:14,720
+he ran 1.42.
 
 196
-00:08:24,570 --> 00:08:25,680
-From a high school girl.
+00:08:15,350 --> 00:08:17,570
+That's 12 seconds faster than an Olympian
 
 197
-00:08:26,730 --> 00:08:29,530
-Steeplechase. Two men at the Olympics ran
+00:08:17,590 --> 00:08:18,560
+in an 800.
 
 198
-00:08:29,550 --> 00:08:31,600
-slower than the American high school record.
+00:08:19,290 --> 00:08:21,040
+Women 5 ,000.
 
 199
-00:08:32,230 --> 00:08:33,620
-One of them was from Australia.
+00:08:21,410 --> 00:08:23,680
+One Olympian ran 16.19.
 
 200
-00:08:34,850 --> 00:08:36,440
-Field events the same thing.
+00:08:24,590 --> 00:08:26,970
+Jane Hedengren ran 14.57 in high
 
 201
-00:08:36,970 --> 00:08:39,010
-Women's shot put the bottom of qualifying
+00:08:26,990 --> 00:08:29,520
+school. That's over a minute faster.
 
 202
-00:08:39,030 --> 00:08:40,480
-through 15.63.
+00:08:29,990 --> 00:08:31,300
+From a high school girl.
 
 203
-00:08:41,010 --> 00:08:42,850
-The girls' high school record is 17
+00:08:32,250 --> 00:08:35,030
+Steeplechase. Two men at the Olympics ran
 
 204
-00:08:42,870 --> 00:08:45,500
-.41. Same 4 kilo ball.
+00:08:35,050 --> 00:08:36,760
+slower than our high school record.
 
 205
-00:08:46,170 --> 00:08:47,300
-Women pole vault.
+00:08:37,130 --> 00:08:38,530
+One of them ran on the same
 
 206
-00:08:47,670 --> 00:08:49,470
-The lowest bar somebody cleared was 4
+00:08:38,550 --> 00:08:39,420
+team as Josh.
 
 207
-00:08:49,490 --> 00:08:52,970
-.20. Hahnemann cleared 4.65 in high
+00:08:40,450 --> 00:08:42,040
+Field events the same thing.
 
 208
-00:08:52,990 --> 00:08:56,390
-school. High schoolers beaten Olympians in the
+00:08:42,570 --> 00:08:43,250
+Matter of fact,
 
 209
-00:08:56,410 --> 00:08:57,740
-sprints, the distance,
+00:08:43,270 --> 00:08:46,120
+it's worse. Every event got a standard.
 
 210
-00:08:57,830 --> 00:08:58,660
-and the field.
+00:08:46,230 --> 00:08:47,410
+The mark you supposed to hit to
 
 211
-00:08:59,810 --> 00:09:01,900
-So when people say pay the Olympians,
+00:08:47,430 --> 00:08:49,430
+get in. Most of them ain't hitting
 
 212
-00:09:02,050 --> 00:09:02,960
-I say pay who?
+00:08:49,450 --> 00:08:51,440
+it. Men long jump,
 
 213
-00:09:03,470 --> 00:09:05,080
-Pay the dude who ran 12.11?
+00:08:51,650 --> 00:08:52,940
+the standard 8.27.
 
 214
-00:09:05,690 --> 00:09:07,410
-Pay a relay guy who ran 46
+00:08:53,610 --> 00:08:55,400
+In qualifying at the last Olympics,
 
 215
-00:09:07,430 --> 00:09:10,710
-.3? Nah. The Olympics already told you
+00:08:55,750 --> 00:08:56,900
+33 men jumped.
 
 216
-00:09:10,730 --> 00:09:12,220
-what most of these athletes is.
+00:08:57,510 --> 00:08:59,380
+One of them went past 8.27.
 
 217
-00:09:12,870 --> 00:09:15,220
-Amateurs. That's why they don't pay them.
+00:08:59,990 --> 00:09:02,240
+One. Men triple jump,
 
 218
-00:09:15,710 --> 00:09:16,760
-And for most of the field,
+00:09:02,390 --> 00:09:04,140
+the standard 17.22.
 
 219
-00:09:16,950 --> 00:09:17,750
-they right.
+00:09:04,590 --> 00:09:06,400
+Two men got past it.
 
 220
-00:09:25,900 --> 00:09:26,790
-Pay the finalists.
+00:09:06,610 --> 00:09:07,600
+Women triple jump,
 
 221
-00:09:27,520 --> 00:09:28,510
-Pay the medalists.
+00:09:08,010 --> 00:09:09,200
+standard 14.55.
 
 222
-00:09:28,680 --> 00:09:30,280
-The Noah's, the Julian's,
+00:09:09,810 --> 00:09:12,060
+One woman. Women long jump,
 
 223
-00:09:30,300 --> 00:09:32,780
-the Sydney's. They the reason anybody even
+00:09:12,410 --> 00:09:15,180
+three. And our own men long jumpers?
 
 224
-00:09:32,800 --> 00:09:35,510
-watch. Everybody else got a free trip,
+00:09:15,650 --> 00:09:16,560
+At the trials,
 
 225
-00:09:35,600 --> 00:09:36,730
-a jacket, and a tattoo.
+00:09:16,690 --> 00:09:18,140
+the winner jumped 8.20.
 
 226
-00:09:37,440 --> 00:09:39,010
-I ran 10.24,
+00:09:18,770 --> 00:09:20,020
+Nobody hit the standard.
 
 227
-00:09:39,140 --> 00:09:41,410
-20.5, and 45.85.
+00:09:20,590 --> 00:09:21,580
+Then at the Olympics,
 
 228
-00:09:41,760 --> 00:09:43,510
-And I ain't never call myself elite.
+00:09:22,030 --> 00:09:23,470
+none of our three guys even made
 
 229
-00:09:43,800 --> 00:09:45,360
-So don't tell me a dude who
+00:09:23,490 --> 00:09:26,290
+the final. Women's shot put the bottom
 
 230
-00:09:45,380 --> 00:09:46,980
-ran 10.41 is one of the
+00:09:26,310 --> 00:09:28,280
+of qualifying through 15.63.
 
 231
-00:09:47,000 --> 00:09:48,380
-best in the world cause he got
+00:09:28,850 --> 00:09:30,530
+The girls high school record is 17
 
 232
-00:09:48,400 --> 00:09:49,370
-rings on his arm.
+00:09:30,550 --> 00:09:33,400
+.41. Same for a kilo ball.
+
+233
+00:09:34,110 --> 00:09:35,200
+Women pole vault?
+
+234
+00:09:35,510 --> 00:09:37,370
+The lowest bar somebody cleared was 4
+
+235
+00:09:37,390 --> 00:09:40,850
+.20. Hahnemal cleared 4.65 in high
+
+236
+00:09:40,870 --> 00:09:43,920
+school. High schoolers beating Olympians.
+
+237
+00:09:44,090 --> 00:09:44,970
+In the sprints,
+
+238
+00:09:44,990 --> 00:09:46,540
+the distance, and the field.
+
+239
+00:09:47,290 --> 00:09:49,140
+And that's a real problem for track.
+
+240
+00:09:49,690 --> 00:09:51,330
+These the same people track gotta pay
+
+241
+00:09:51,350 --> 00:09:52,770
+on the circuit and they can't even
+
+242
+00:09:52,790 --> 00:09:53,590
+hit the standard.
+
+243
+00:09:54,150 --> 00:09:55,790
+You paying people who ain't enough to
+
+244
+00:09:55,810 --> 00:09:56,620
+get in the door.
+
+245
+00:09:57,930 --> 00:09:59,860
+So when people say pay the Olympians,
+
+246
+00:09:59,990 --> 00:10:00,900
+I say pay who?
+
+247
+00:10:01,430 --> 00:10:02,980
+Pay the dude who ran 12.11?
+
+248
+00:10:03,630 --> 00:10:05,270
+Pay a relay guy who ran 46
+
+249
+00:10:05,290 --> 00:10:08,610
+-3? Nah. The Olympics already told you
+
+250
+00:10:08,630 --> 00:10:09,920
+what these athletes is.
+
+251
+00:10:10,430 --> 00:10:12,920
+Amateurs. That's why they don't pay them.
+
+252
+00:10:13,370 --> 00:10:14,170
+And they right.
+
+253
+00:10:22,500 --> 00:10:23,830
+Now look at it like a business.
+
+254
+00:10:24,580 --> 00:10:26,020
+You got athletes who show up for
+
+255
+00:10:26,040 --> 00:10:28,180
+free. They train as hard as they
+
+256
+00:10:28,200 --> 00:10:29,680
+want or as hard as they able
+
+257
+00:10:29,700 --> 00:10:31,910
+to. Some of them taking drugs,
+
+258
+00:10:31,980 --> 00:10:33,290
+putting their health on the line,
+
+259
+00:10:33,340 --> 00:10:34,860
+and they know the whole time it's
+
+260
+00:10:34,880 --> 00:10:36,470
+an amateur meet that don't pay.
+
+261
+00:10:37,100 --> 00:10:38,890
+So if I owned a business,
+
+262
+00:10:39,140 --> 00:10:40,540
+why would I take money out my
+
+263
+00:10:40,560 --> 00:10:42,060
+pocket and out the pocket of my
+
+264
+00:10:42,080 --> 00:10:44,320
+people at the top to pay dudes
+
+265
+00:10:44,340 --> 00:10:46,310
+who already happy running for free?
+
+266
+00:10:46,860 --> 00:10:48,730
+That don't make no sense business wise.
+
+267
+00:10:49,440 --> 00:10:51,340
+Nobody pay for something they already getting
+
+268
+00:10:51,360 --> 00:10:54,550
+for free. I ran 10.24,
+
+269
+00:10:54,560 --> 00:10:57,070
+20.5, and 45.85.
+
+270
+00:10:57,200 --> 00:10:58,930
+And I ain't never call myself elite.
+
+271
+00:10:59,520 --> 00:11:00,740
+So don't tell me a dude who
+
+272
+00:11:00,760 --> 00:11:02,240
+ran 10.41 is one of
+
+273
+00:11:02,260 --> 00:11:03,580
+the best in the world cause he
+
+274
+00:11:03,600 --> 00:11:04,750
+got rings on his arm.
 
