@@ -4,3 +4,4 @@
 - Changes: no countries/nationalities in narration (on screen only), women's 5000 repeat removed, Cooper = high schooler at 16, not an Olympian; field standards (1 of 33 past 8.27 in men's LJ qualifying, TJ men 2, TJ women 1, LJ women 3; US Trials LJ winner 8.20, no American in the final); business ending; no "pay these people" lines.
 - Description: desc_v3.txt. Captions: captions_mr.srt (uploaded by the scheduled check at 08:10Z).
 - Gates: overlap PASS; completeness only flagged "four by four" (stem says "4x4"), checked by ear and transcript.
+- TikTok: posted 19 Dec 2026 ~01:50Z to Erin Spider Brown (public, comments on), cover tiktok_cover.jpg (make_tiktok_cover.py), vidIQ post 4511c651.
