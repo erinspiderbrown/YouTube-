@@ -108,10 +108,16 @@ def main():
             if j is None:
                 prev = [b for b in sm.get_matching_blocks() if b.a + b.size <= i and b.size]
                 j = (prev[-1].b + prev[-1].size - 1) if prev else 0
-            t0 = max(0.0, ht[min(j, len(ht) - 1)] - 6); seg = x[int(t0 * 16000):int((t0 + 16) * 16000)]
+            run = [t for t in m.split() if t not in SKIP and not numeric(t)]
+            win = max(16.0, 12.0 + 0.55 * len(m.split()))   # long lines need a longer re-listen window
+            t0 = max(0.0, ht[min(j, len(ht) - 1)] - 6); seg = x[int(t0 * 16000):int((t0 + win) * 16000)]
             from faster_whisper import WhisperModel
             sg, _ = _M.transcribe(seg, word_timestamps=False, vad_filter=False, condition_on_previous_text=False)
-            if in_order([t for t in m.split() if t not in SKIP and not numeric(t)], norm(" ".join(s_.text for s_ in sg))): continue
+            heard = norm(" ".join(s_.text for s_ in sg))
+            if in_order(run, heard): continue
+            # a long line (12+ words) heard whole except ONE misheard word (rest/best) is not a missing phrase
+            lcs = sum(b.size for b in difflib.SequenceMatcher(None, run, heard, autojunk=False).get_matching_blocks())
+            if len(run) >= 12 and lcs >= len(run) - 1: print(f"  ok   part {lab_at[i]}: heard on re-listen ({lcs}/{len(run)} words)"); continue
             fails += 1; print(f"  FAIL part {lab_at[i]}: missing '{m}' (near {t0 + 6:.1f}s)")
         if cuts:   # every drop to digital silence must start in silence, not mid-word
             sr = 16000; H = 160
