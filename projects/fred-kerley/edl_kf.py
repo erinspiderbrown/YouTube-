@@ -21,7 +21,7 @@ NM = lambda n, r, w="": dict(name=(n, r, w))
 PRE_SB = ("egdoc", 9.25, 18.55, TAGS["egdoc"], dict(subs=1, subfix=SUBFIX_))
 SB_LIST = [
     # 2a "he ain't fail no drug test" -> his own words: the story is whereabouts
-    L("^", "2b", "egdoc", 24.75, 28.75, raw=1),
+    L("^", "2b", "egdoc", 24.75, 28.75, raw=1, vsrc="egdoc", vss=49.0),
     # 3b regular jobs -> 99% of athletes end up broke, 9 to 5
     L("^", "3c", "egdoc", 73.3, 91.95, raw=1),
     # 4a Enhanced Games allows drugs -> "are you going to take the enhancements? No sir."
