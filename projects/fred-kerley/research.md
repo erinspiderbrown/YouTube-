@@ -19,3 +19,15 @@ cbsnews.com/miami (Miami Beach arrest video), miaminewtimes.com, local10.com (20
 
 ## Footage rules for this one
 NO NBC (the NBC-affiliate arrest packages like nbcmiami/NBC6 are OUT; check local news for the NBC/Peacock bug), no Olympic/Worlds/DL broadcasts. Use: Miami Beach PD bodycam (via CBS Miami/WPLG Local 10/WSVN), WPLG Local 10 court/charges-dropped reports, CBS News Miami, Enhanced Games' own footage/fan video, Pivot Podcast clips (his own words), his own IG/X videos, CITIUS MAG / LetsRun interviews, fan video from stands.
+
+## NEW ANGLE (user, 20 Dec 2026): the suspension came at the right time; can Fred make the LA 2028 team?
+- Enhanced Games May 24 2026: heats 9.93 (fastest in the heats, SwimSwam live recap https://swimswam.com/enhanced-games-live-recap/), final 9.97 (official; the on-screen clock showed 9.98). Final: Matadi 10.05, Bracy 10.39.
+- Bolt: 2008 opener 10.03 (G.C. Foster Classics, Spanish Town, March 2008, WA); 2009 opener 9.93w (+2.3, G.C. Foster, 14 Mar 2009, WA "yet to start any speed work"); 9.92 at Hampton Games May 2008.
+- 2026 USATF (Jul 24, Icahn): Lyles 9.79, Baker 9.88, Bednarek 9.88, Coleman 9.93. Lyles strained in the 200 final, ended season, missed Ultimate Champs (Sep 2026).
+- 2025 USATF: Bednarek 9.79, Lindsey 9.82, McCallum 9.83.
+- Kishane Thompson 2026: 60m indoor silver 6.45 (Torun); withdrew from Shanghai DL; reported injured, missed his trials and the Ultimate Champs; no outdoor 100s found.
+- Kerley teams 2017-2024: 2017 WC (400), 2019 WC 400 bronze, 2021 OG 100 silver, 2022 WC 100 gold, 2023 WC, 2024 OG 100 bronze. Ban ends Aug 11 2027.
+- CONFIRMED: heat 9.93 (+1.7), Matadi 9.95 second (Turbo track zone tV_JJcZDVo0; SwimSwam). User's own Short 14mNcLMtlu0 "Fred Kerley 9.93 Prelim Opener".
+- Noah 2026: lost US indoor 60 (3rd), pulled up in the USATF 200 final (Kaalund 20.04), ended his season Sep 4 with a hamstring strain; withdrew from his 2025 Atlanta opener (ankle).
+- New imports (20 Dec): 14mNcLMtlu0, urMexs_dxXY (EG doc on Kerley), n5yZIyVouyo, D6HCfjjqPPE, TXlLt5Tgwlo (CITIUS Noah cramp), s1oGgThrErY (trackoholic; check for an NBC bug).
+- Footage that is not usable: NBC Sports uploads (vzTLo-IZHxI, iToyUpFk82M), RunnerSpace (xnDt9azw2S4).
