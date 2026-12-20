@@ -452,7 +452,7 @@ def vo_track(end):
         fo = min(len(seg), int(0.12 * SR)); seg[len(seg) - fo:] *= np.linspace(1, 0, fo)[:, None]
         if last: fi = min(len(seg), int(0.04 * SR)); seg[:fi] *= np.linspace(0, 1, fi)[:, None]
         parts.append(seg); parts.append(np.zeros((int((s["dur"] + 2 * PAD + BEAT) * SR), 2), np.float32)); last = cut
-    seg = x[last:].copy(); fi = int(0.04 * SR); seg[:fi] *= np.linspace(0, 1, fi)[:, None]; parts.append(seg); y = np.concatenate(parts)
+    seg = x[last:].copy(); fi = min(len(seg), int(0.04 * SR)); seg[:fi] *= np.linspace(0, 1, fi)[:, None]; parts.append(seg); y = np.concatenate(parts)
     if os.environ.get("TEST"): y = y[:int(end * SR)].copy(); y[-int(1.5 * SR):] *= np.linspace(1, 0, int(1.5 * SR))[:, None]
     y = np.concatenate([y, np.zeros((max(0, int(end * SR) - len(y)), 2), np.float32)])[:int(end * SR)]
     p = f"{R}/vo_full.wav"

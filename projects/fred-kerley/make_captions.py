@@ -6,6 +6,11 @@ ws = [dict(w) for w in B.WORDS]
 MRD = 23.2
 MR = float(sys.argv[1])   # mid-roll insert time in the rendered (pre-mid-roll) file, measured
 for w in ws: w["w"] = w["w"].strip()
+_m = []   # glue split numbers ("9" ".97", "$250" ",000") back into one word
+for w in ws:
+    if _m and w["w"][:1] in ".," and w["w"][1:2].isdigit(): _m[-1] = dict(_m[-1], w=_m[-1]["w"] + w["w"], e=w["e"])
+    else: _m.append(w)
+ws = _m
 cues, cur = [], []
 for w in ws:
     cur.append(w)
@@ -23,6 +28,9 @@ for c in cues:
     if split:
         k = max(1, sum(1 for w in c if w["s"] < split[0]))
         if k < len(c): parts = [c[:k], c[k:]]
+    elif B.FT(a) < MR < B.FT(c[-1]["e"]):   # never let a cue run across the mid-roll
+        k = max(1, sum(1 for w in c if B.FT(w["s"]) < MR))
+        if k < len(c): parts = [c[:k], c[k:]]
     for p in parts:
         fa, fb = B.FT(p[0]["s"]), B.FT(p[-1]["e"]) + 0.15
         fa, fb = (fa + MRD if fa >= MR else fa), (fb + MRD if fb > MR else fb)
@@ -30,7 +38,7 @@ for c in cues:
 for i in range(len(out) - 1):
     if out[i][1] > out[i + 1][0]: out[i] = (out[i][0], out[i + 1][0] - 0.02, out[i][2])
 srt = "".join(f"{i + 1}\n{s2t(a)} --> {s2t(b)}\n{t}\n\n" for i, (a, b, t) in enumerate(out))
-FIX = [("Kylie Humphries","Kaillie Humphries"),("Don Harper","Dawn Harper"),("Kelly Wells","Kellie Wells"),("Sally Pearson","Sally Pearson"),("Proctor & Gamble","Procter & Gamble"),("Azevedo","Azevedo"),("Eberling","Eberling"),("brake man","brakeman"),("hype","hype"),("height was","hype was"),("can't run into her","came runnin' to her"),("Dan at 39","Then at 39"),("lsu","LSU"),("ncaa","NCAA"),("hbo","HBO"),("tv","TV")]
+FIX = [("Curly","Kerley"),("Curley","Kerley"),("Kearney","Kerley"),("Kishan ","Kishane "),("Kishawn","Kishane"),("Bednarik","Bednarek"),("Seville","Seville"),("Matadi","Matadi"),("tv","TV"),("Keeshane","Kishane"),("Liles","Lyles"),("Oblixaville","Oblique Seville"),("enhanced games","Enhanced Games"),("His band","His ban"),("that band","that ban"),("2.3 years","2, 3 years")]
 for a_, b_ in FIX: srt = srt.replace(a_, b_)
 for a_, b_ in [(r"\bolympics\b", "Olympics"), (r"\bolympians\b", "Olympians"), (r"\bolympic\b", "Olympic"), (r"\bioc\b", "IOC"), (r"\bi\b", "I"), (r"\bi'ma\b", "I'ma"), (r"\bnba\b", "NBA")]:
     srt = re.sub(a_, b_, srt)
