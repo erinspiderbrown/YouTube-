@@ -110,10 +110,12 @@ def main():
                 j = (prev[-1].b + prev[-1].size - 1) if prev else 0
             run = [t for t in m.split() if t not in SKIP and not numeric(t)]
             win = max(16.0, 12.0 + 0.55 * len(m.split()))   # long lines need a longer re-listen window
-            t0 = max(0.0, ht[min(j, len(ht) - 1)] - 6); seg = x[int(t0 * 16000):int((t0 + win) * 16000)]
-            from faster_whisper import WhisperModel
-            sg, _ = _M.transcribe(seg, word_timestamps=False, vad_filter=False, condition_on_previous_text=False)
-            heard = norm(" ".join(s_.text for s_ in sg))
+            t0 = max(0.0, ht[min(j, len(ht) - 1)] - 6); heard = []
+            for off in (0.0, 3.0, 6.0):   # whisper sometimes gives up on one window (hears 3 words, Trackflation 6b): try 3 starts
+                seg = x[int((t0 + off) * 16000):int((t0 + off + win) * 16000)]
+                sg, _ = _M.transcribe(seg, word_timestamps=False, vad_filter=False, condition_on_previous_text=False)
+                heard = norm(" ".join(s_.text for s_ in sg))
+                if in_order(run, heard): break
             if in_order(run, heard): continue
             # a long line (12+ words) heard whole except ONE misheard word (rest/best) is not a missing phrase
             lcs = sum(b.size for b in difflib.SequenceMatcher(None, run, heard, autojunk=False).get_matching_blocks())
