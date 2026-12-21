@@ -62,13 +62,13 @@ def edl(a, S, O, number, title, name, quote, date, chapter, PART):
     # ---- hook: the legend
     N(P["1a"] + 1.0, 4.6, "9.69", "seconds · wind +5.7", "El Paso · April 13, 1996")
     VS(P["1a"] + 6.0, 5.2, "Obadele Thompson · 1996", "9.69", "Usain Bolt · 2008", "9.69", "Twelve years apart.")
-    TL(P["1b"] + 3.4, 9.6, "Back home in Barbados", [("Sports complex", "named after him at Harrison College"), ("Schools zone", "the Obadele Thompson Zone, primary-school champs"),
-                                                     ("\"Obadele\"", "the song won the 1995 Party Monarch")], "")
+    TL(P["1b"] + 3.4, 9.6, "Back home in Barbados", [("Complex", "sports complex named after him, Harrison College"), ("Zone", "the Obadele Thompson Zone, primary-school champs"),
+                                                     ("Song", "\"Obadele\" won the 1995 Party Monarch")], "")
     IN(P["1c"] + 0.4, 4.4, "Obadele Thompson", "Barbados · 100m bronze", "Sydney 2000")
     N(P["1c"] + 5.2, 5.0, "1", "Olympic medal for Barbados as a nation", "Twenty-six years later, still the only one")
     title(P["1d"] + 4.0, 4.6, "", "The man who ran 9.69 first.")
     # ---- 1: the prodigy
-    chapter(P["2a"] - 0.05, 1, "The kid from Harrison College")
+    chapter(P["2a"] - 0.05, 1, "The prodigy")
     date(P["2a"] + 6.0, 3.6, "Age 17", "senior national 100m title")
     TL(P["2b"] + 7.0, 6.4, "In the classroom too", [("Summa", "cum laude · economics"), ("3x", "Academic All-American")], "")
     N(P["2c"] + 0.4, 4.6, "10.08", "world junior record, equalled", "El Paso · 1994")
@@ -92,7 +92,7 @@ def edl(a, S, O, number, title, name, quote, date, chapter, PART):
     date(P["4b"] + 0.6, 3.8, "June 1996", "Torn hamstring · two months before Atlanta")
     IN(P["4b"] + 7.0, 4.4, "Obadele Thompson", "Barbados flagbearer", "Atlanta 1996")
     N(P["4c"] + 4.2, 5.2, "20.14", "4th in the Olympic 200m final", "Barbados record · on a torn hamstring")
-    TL(P["4d"] + 2.6, 9.0, "UTEP, 1993-97", [("4", "NCAA titles"), ("5.99", "55m indoors · 1997 · only man ever under 6")], "")
+    TL(P["4d"] + 2.6, 9.0, "UTEP, 1993-97", [("4", "NCAA titles"), ("5.99", "55m indoors · only man ever under 6")], "")
     # ---- 4: the world stage
     chapter(P["5a"] - 0.05, 4, "The world stage")
     N(P["5a"] + 4.0, 5.6, "9.87", "World Cup winner · Johannesburg, 1998", "still the Barbados record")
