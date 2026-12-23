@@ -94,7 +94,7 @@ def main():
                 print(f"  FAIL {lab}: " + ("; ".join(f"missing '{m}'" for _, m in bad) or "") + ("" if tl else f"  (line does not end on '{' '.join(s[-3:])}')"))
             else: print(f"  ok   {lab}")
     elif mode == "stem":
-        x, w = transcribe(target)
+        x, w = transcribe(target); _XC = None
         s_all, lab_at = [], []
         for lab, text in P.items():
             t = norm(text); s_all += t; lab_at += [lab] * len(t)
@@ -111,8 +111,21 @@ def main():
             run = [t for t in m.split() if t not in SKIP and not numeric(t)]
             win = max(16.0, 12.0 + 0.55 * len(m.split()))   # long lines need a longer re-listen window
             t0 = max(0.0, ht[min(j, len(ht) - 1)] - 6); heard = []
+            # soundbite gaps in the VO stem are digital silence, often longer than the window (Kersee 6g: 23 s):
+            # re-listen to the stem with those stretches (>0.5 s at < -80 dB) squeezed out, so the window reaches the resumed line
+            if _XC is None:
+                q = np.abs(x) < 1e-4; keep = np.ones(len(x), bool); k = 0
+                while k < len(x):
+                    if q[k]:
+                        e = k
+                        while e < len(x) and q[e]: e += 1
+                        if e - k > 8000: keep[k + 800:e - 800] = False
+                        k = e
+                    else: k += 1
+                _XC = (x[keep], np.cumsum(keep))
+            xc, cm = _XC; c0 = int(cm[min(int(t0 * 16000), len(cm) - 1)])
             for off in (0.0, 3.0, 6.0):   # whisper sometimes gives up on one window (hears 3 words, Trackflation 6b): try 3 starts
-                seg = x[int((t0 + off) * 16000):int((t0 + off + win) * 16000)]
+                seg = xc[c0 + int(off * 16000):c0 + int((off + win) * 16000)]
                 sg, _ = _M.transcribe(seg, word_timestamps=False, vad_filter=False, condition_on_previous_text=False)
                 heard = norm(" ".join(s_.text for s_ in sg))
                 if in_order(run, heard): break

@@ -19,7 +19,7 @@ def L(ph, part, src, a, b, **o):
 NM = lambda n, r, w="": dict(name=(n, r, w))
 # cold open: Justin Gatlin on Athing Mu's fall in the 2024 trials final (fan footage of the fall underneath)
 PRE_SB = ("rsg_gatlin_mu", 32.40, 46.30, "Ready Set Go podcast",
-          dict(subs=1, subfix=SUBFIX_, vsrc="fan_mufall", vss=62.4, name=("Justin Gatlin", "on Athing Mu's fall, 2024 trials", "Ready Set Go podcast")))
+          dict(subs=1, subfix=SUBFIX_, vsrc="fan_mufall", vss=67.4, name=("Justin Gatlin", "on Athing Mu's fall, 2024 trials", "Ready Set Go podcast")))
 SB_LIST = [
     # 2d "...here go what he was doin'." -> Gail Devers: he was cursing out Jackie
     L("^", "3a", "rsg_devers", 3407.30, 3419.05, raw=1, **NM("Gail Devers", "3-time Olympic champion", "Ready Set Go podcast")),
@@ -28,7 +28,7 @@ SB_LIST = [
     # 3d "...won three golds without him." -> Flo-Jo: one of the best coaches, outside of my husband
     L("^", "3e", "flojo92", 80.30, 84.95, **NM("Florence Griffith Joyner", "interview", "")),
     # 4e "...somethin' wild about Bobby own wife." -> Conte
-    L("^", "4f", "conte_jjk", 2.80, 23.10, **NM("Victor Conte", "BALCO founder", "")),
+    L("^", "4f", "conte_jjk", 2.80, 23.10, vsrc="bbc_jjk", vss=1040.0, **NM("Victor Conte", "BALCO founder", "")),
     # 6b "Listen to her." -> Mu trusts her coach / whatever Bobby says I'll do it
     L("^", "6c", "lr_mutrain", 550.65, 558.40, **NM("Athing Mu", "2023", "LetsRun.com")),
     L("^", "6c", "lr_mutrain", 379.30, 381.80),
