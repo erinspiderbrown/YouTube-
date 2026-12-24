@@ -1,0 +1,93 @@
+{
+ "picks": {
+  "1a": [
+   "1a_Pikh6bl9uvJ1REVQyaQh",
+   null
+  ],
+  "1b": [
+   "1b_3qoDXk2ktE5BTmixxVv6",
+   null
+  ],
+  "1c": [
+   "1c_eHfNuraHwS94qfck97Uy",
+   [
+    0,
+    11.21
+   ]
+  ],
+  "2a": [
+   "2a_RTfWRw5PG7Ld3K6hwbhY",
+   null
+  ],
+  "2b": [
+   "2b_SsxfIEc0WMQPOeTGIMw7",
+   null
+  ],
+  "2c": [
+   "2c_gXMpK5XWp5JMOYMh4kby",
+   null
+  ],
+  "2d": [
+   "2d_xVzvgdMcDR9DCrr2Jgk8",
+   null
+  ],
+  "3a": [
+   "3a_sup9djmhcCbqKPbrztJD",
+   null
+  ],
+  "3c": [
+   "3c_2odeYESHBub7HXm8dZMO",
+   null
+  ],
+  "3e": [
+   "3e_I4T55yOStXuBEKaja61w",
+   null
+  ],
+  "3f": [
+   "3f_F9lEfn6MHfPwI4Xbnsx3",
+   null
+  ],
+  "4b": [
+   "4b_SiisJNvBq2XwE41wsviR",
+   null
+  ],
+  "4c": [
+   "4c_Hfo5HuF46ILBCnbnpOMj",
+   null
+  ],
+  "4d": [
+   "4d_biUw7HRCAqHnr9nF9XvQ",
+   null
+  ],
+  "4e": [
+   "4e_e0pkU0fOpT0c9dmgtZQf",
+   null
+  ],
+  "5a": [
+   "5a_XtuePv8XD4c9RjgPzccr",
+   [
+    0,
+    7.42
+   ]
+  ],
+  "5b": [
+   "5b_tVwdtJdEQW70UujU9fxV",
+   null
+  ],
+  "5c": [
+   "5c_TeYYEluT640sQ7ZqOlgT",
+   null
+  ],
+  "5d": [
+   "5d_UlSbAfrJTZQxwZ9rsx60",
+   null
+  ]
+ },
+ "todo_after_reset": [
+  "3b",
+  "3d",
+  "4a",
+  "6a",
+  "6b..9d"
+ ]
+}
