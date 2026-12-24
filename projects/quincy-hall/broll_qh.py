@@ -36,7 +36,7 @@ SHOTS = {
     "5a": [("waymaker", 526.0, {}), ("waymaker", 189.0, {}), ("footprints_final", 148.0, {})],
     "5b": [("nightcap", 333.0, BW), ("waymaker", 863.0, BW), ("lonestar26", 4.0, BW)],
     "5c": [("nightcap", 2181.0, {}), ("nightcap", 702.0, {}), ("citius_trials", 80.0, {})],
-    "5d": [("waymaker", 1074.0, {}), ("trailride26", 17.0, {})],
+    "5d": [("waymaker", 1074.0, {}), ("trailride26", 40.0, {})],
     # the vanishing
     "6a": [("lonestar26", 14.0, BW), ("lonestar26", 43.0, BWS)],
     "6b": [("citius_semi", 122.0, {}), ("sj_heat", 82.0, SL)],
