@@ -1,5 +1,5 @@
 import re
-"""Assemble the Hunter Woodhall clone VO (voice C: Erin Brown Real, eleven_v4, stab 0.35, sim 0.95). Every take PASSED tools/accent_gate.py; repeats trimmed in procvo.py."""
+"""Assemble the Quincy Hall clone VO (voice C: Erin Brown Real, eleven_v4, stab 0.35, sim 0.95). Every take PASSED tools/accent_gate.py; repeats trimmed in procvo.py."""
 import subprocess, json, numpy as np
 V = "/tmp/claude-0/s/851109951036/scratchpad/qh"; SR = 48000
 LABS = list(json.load(open("/home/user/YouTube-/projects/quincy-hall/parts.json")))
@@ -19,5 +19,5 @@ for i, lab in enumerate(LABS):
         out.append(np.zeros(int(gap*SR), np.float32)); t += gap
     offs[lab] = round(t, 2); out.append(x); t += len(x)/SR
 y = np.concatenate(out)
-subprocess.run(["ffmpeg","-v","error","-y","-f","f32le","-ar",str(SR),"-ac","1","-i","-","-c:a","libmp3lame","-b:a","256k","/home/user/YouTube-/projects/quincy-hall/vo_hw.mp3"], input=y.tobytes(), check=True)
+subprocess.run(["ffmpeg","-v","error","-y","-f","f32le","-ar",str(SR),"-ac","1","-i","-","-c:a","libmp3lame","-b:a","256k","/home/user/YouTube-/projects/quincy-hall/vo_qh.mp3"], input=y.tobytes(), check=True)
 json.dump(offs, open("/home/user/YouTube-/projects/quincy-hall/parts_off.json","w"), indent=1); print(round(t,1))

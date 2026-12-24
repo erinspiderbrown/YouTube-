@@ -1,93 +1,194 @@
 {
  "picks": {
   "1a": [
-   "1a_Pikh6bl9uvJ1REVQyaQh",
+   "Pikh6bl9uvJ1REVQyaQh",
    null
   ],
   "1b": [
-   "1b_3qoDXk2ktE5BTmixxVv6",
+   "3qoDXk2ktE5BTmixxVv6",
    null
   ],
   "1c": [
-   "1c_eHfNuraHwS94qfck97Uy",
+   "eHfNuraHwS94qfck97Uy",
    [
     0,
     11.21
    ]
   ],
   "2a": [
-   "2a_RTfWRw5PG7Ld3K6hwbhY",
+   "RTfWRw5PG7Ld3K6hwbhY",
    null
   ],
   "2b": [
-   "2b_SsxfIEc0WMQPOeTGIMw7",
+   "SsxfIEc0WMQPOeTGIMw7",
    null
   ],
   "2c": [
-   "2c_gXMpK5XWp5JMOYMh4kby",
+   "gXMpK5XWp5JMOYMh4kby",
    null
   ],
   "2d": [
-   "2d_xVzvgdMcDR9DCrr2Jgk8",
+   "xVzvgdMcDR9DCrr2Jgk8",
    null
   ],
   "3a": [
-   "3a_sup9djmhcCbqKPbrztJD",
+   "sup9djmhcCbqKPbrztJD",
    null
   ],
   "3c": [
-   "3c_2odeYESHBub7HXm8dZMO",
+   "2odeYESHBub7HXm8dZMO",
    null
   ],
   "3e": [
-   "3e_I4T55yOStXuBEKaja61w",
+   "I4T55yOStXuBEKaja61w",
    null
   ],
   "3f": [
-   "3f_F9lEfn6MHfPwI4Xbnsx3",
+   "F9lEfn6MHfPwI4Xbnsx3",
    null
   ],
   "4b": [
-   "4b_SiisJNvBq2XwE41wsviR",
+   "SiisJNvBq2XwE41wsviR",
    null
   ],
   "4c": [
-   "4c_Hfo5HuF46ILBCnbnpOMj",
+   "Hfo5HuF46ILBCnbnpOMj",
    null
   ],
   "4d": [
-   "4d_biUw7HRCAqHnr9nF9XvQ",
+   "biUw7HRCAqHnr9nF9XvQ",
    null
   ],
   "4e": [
-   "4e_e0pkU0fOpT0c9dmgtZQf",
+   "e0pkU0fOpT0c9dmgtZQf",
    null
   ],
   "5a": [
-   "5a_XtuePv8XD4c9RjgPzccr",
+   "XtuePv8XD4c9RjgPzccr",
    [
     0,
     7.42
    ]
   ],
   "5b": [
-   "5b_tVwdtJdEQW70UujU9fxV",
+   "tVwdtJdEQW70UujU9fxV",
    null
   ],
   "5c": [
-   "5c_TeYYEluT640sQ7ZqOlgT",
+   "TeYYEluT640sQ7ZqOlgT",
    null
   ],
   "5d": [
-   "5d_UlSbAfrJTZQxwZ9rsx60",
+   "UlSbAfrJTZQxwZ9rsx60",
+   null
+  ],
+  "3d": [
+   "JzzerWqhzSUnEsO0OZzZ",
+   [
+    4.06,
+    99
+   ]
+  ],
+  "6b": [
+   "d22fJLR5mdhnMkivMrto",
+   null
+  ],
+  "6c": [
+   "J1IbbXUfsDgEBJfjWXdA",
+   [
+    0,
+    6.23
+   ]
+  ],
+  "6d": [
+   "0g6PMfcVcBYWr0cCBjif",
+   null
+  ],
+  "6e": [
+   "4TNWAypHZFTORQTFy82Y",
+   null
+  ],
+  "6f": [
+   "ETC4eWO4EZck88YKco9l",
+   null
+  ],
+  "7a": [
+   "sIBxRHUy3U3ErcIUE0ob",
+   null
+  ],
+  "7b": [
+   "y5SdExcyMGO00m2kzS6R",
+   [
+    0,
+    11.16
+   ]
+  ],
+  "7c": [
+   "coVIo5NVgrdnRWuCLXjf",
+   null
+  ],
+  "7d": [
+   "jQ2wEBoVvLqQU08ElKx4",
+   null
+  ],
+  "8b": [
+   "0WCGsNYFzc6dYT9G9zOD",
+   null
+  ],
+  "8c": [
+   "8F2iL41z1oMCyn1qxaPE",
+   [
+    0,
+    5.54
+   ]
+  ],
+  "8f": [
+   "lJVE3hDSGvYmCpx0OwZ7",
+   null
+  ],
+  "9b": [
+   "LTDf9WOtlgUSVbkagJ8M",
+   null
+  ],
+  "9c": [
+   "FWer4jyQdwyj5IkzsMhO",
+   null
+  ],
+  "9d": [
+   "OjIt5Fnhaj3GUkCxz0RP",
+   null
+  ],
+  "3b": [
+   "Q3bWUAT9Y2bMPq9sGOi0",
+   null
+  ],
+  "4a": [
+   "rGDrsXCVPFyapHc6zIY3",
+   null
+  ],
+  "8a": [
+   "dYVes6wnPheBF5xOYXYU",
+   null
+  ],
+  "9a": [
+   "ufR7egDeun2sNU3o5M9R",
+   null
+  ],
+  "8e": [
+   "oLrEn3nafAxo2WzjbSBF",
+   [
+    0,
+    11.28
+   ]
+  ],
+  "8d": [
+   "uglAXCyxxa7OUYV84jBH",
+   null
+  ],
+  "6a": [
+   "cpyNXtxRJ3XRD2m4HnAS",
    null
   ]
  },
- "todo_after_reset": [
-  "3b",
-  "3d",
-  "4a",
-  "6a",
-  "6b..9d"
- ]
+ "todo_after_reset": []
 }

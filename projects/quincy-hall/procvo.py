@@ -1,13 +1,15 @@
-"""Hunter Woodhall VO (voice C). Every take PASSED tools/accent_gate.py. eleven_v4 sometimes says a sentence twice:
+"""Quincy Hall VO (voice C). Every take PASSED tools/accent_gate.py. eleven_v4 sometimes says a sentence twice:
 KEEP lists raw-time ranges of one clean read; each edge moved into measured silence (safe_point).
 Then match_rhythm (no slow-down: user picked regular speed, 13 Dec 2026) -> scratchpad/qh/proc/<lab>.mp3"""
 import sys,subprocess,json,os,numpy as np
 sys.path.insert(0,"/home/user/YouTube-/tools"); from safe_cuts import safe_point
 S="/tmp/claude-0/s/851109951036/scratchpad/qh"; os.makedirs(f"{S}/proc",exist_ok=True)
-PK=json.load(open("/home/user/YouTube-/projects/quincy-hall/vo_picks.json")); SR=44100
-KEEP=json.load(open("/home/user/YouTube-/projects/quincy-hall/vo_keep.json")) if os.path.exists("/home/user/YouTube-/projects/quincy-hall/vo_keep.json") else {}
+_VP=json.load(open("/home/user/YouTube-/projects/quincy-hall/vo_picks.json"))["picks"]; SR=44100
+PK={l:v[0] for l,v in _VP.items()}
+KEEP={l:[v[1]] for l,v in _VP.items() if v[1]}
 def rd(f): return np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f,"-f","f32le","-ac","1","-ar",str(SR),"-"],capture_output=True).stdout,np.float32)
-def path(k): return f"{S}/vo_raw/{k}.mp3"
+def path(k):
+    import glob; return glob.glob(f"{S}/vo_raw/*_{k}.mp3")[0]
 only=sys.argv[1:]
 for lab,k in PK.items():
     if (only and lab not in only) or not k: continue
