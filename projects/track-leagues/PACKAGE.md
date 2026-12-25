@@ -638,8 +638,8 @@ Graded **HIGH** (wrong or contradicts the notes; fix before upload), **MEDIUM** 
 
 ## 10. Titles (10)
 
-1. How America Destroyed Its Own Running League  ← used
-2. Why Every Pro Track League Fails
+1. How America Destroyed Its Own Running League
+2. Why Every Pro Track League Fails  ← used (user pick, 25 Dec 2026)
 3. Michael Johnson Wasn't The First To Fail
 4. Track Tried This 4 Times. It Failed Every Time.
 5. The $40 Million Mistake Track Keeps Making
