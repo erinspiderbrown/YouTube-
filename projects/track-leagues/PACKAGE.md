@@ -194,7 +194,7 @@ On-screen chapter cards (`E(...)` in OVS) are numbered 1-8 and start at chapter 
 | Chapter | Parts | Video time (final, with mid-roll; total 24:45) | What it covers | Revelation beat |
 |---|---|---|---|---|
 | Cold open + 1. Hook | PRE_SB, 1a-1c | 0:00 (hook 0:25) | GST wasn't the first pro league here, or even the third: it's the same story for 50 years |
-| 2. The amateur era (card 1) | 2a-2f | 1:56 (mid-roll 1:33-1:56) | The "amateurs" were already paid, quietly, often more than a pro league could offer |
+| 2. The amateur era (card 1) | 2a-2f | 1:56 (mid-roll 1:32-1:56) | The "amateurs" were already paid, quietly, often more than a pro league could offer |
 | 3. ITA 1973-76 (card 2) | 3a-3l | 3:59 | Pros earned less than "amateurs" (Ryun $100 in 1975); after Montreal, staying amateur paid better, so the tour lost its pipeline |
 | 4. Grand Prix era / overseas money vs NBA-NFL TV (card 3) | 4a-4d | 8:20 | The global pro circuit started in San Jose, but only 2 of 15 meets were here, and the money settled overseas |
 | 5. Track & Field Association 1999 (card 4) | 5a-5e | 9:52 | ESPN didn't pay: the founder bought the airtime, and 3,184 came while 85,818 went to the Belmont the day before |
