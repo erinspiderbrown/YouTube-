@@ -43,7 +43,7 @@ K.source = source
 def iname(t, dur, nm, role="", where=""):
     """The name opens up letter-width first, then the role slides out from under it."""
     im = ground("low", .62 * life(t, dur, .5, .5)); lay = blank(); a = life(t, dur, .35, .45)
-    k = ease(t / 1.1); g = glyphs(nm, round(50 + 80 * k), 850, 104); y = 590 if role else 660
+    k = ease(t / 1.1); g = glyphs(nm, round(50 + 80 * k), 850, 104); y = 590
     put(lay, g, 92, y, WHITE, a)
     if role: small(lay, 94 - 26 * (1 - ease((t - .35) / .8)), y + g.height + 50, role, 36, a * io((t - .35) / .5), WARM, 108, 620)
     if where: small(lay, 94 - 26 * (1 - ease((t - .5) / .8)), y + g.height + 94, where, 27, a * .85 * io((t - .5) / .5), SOFT)

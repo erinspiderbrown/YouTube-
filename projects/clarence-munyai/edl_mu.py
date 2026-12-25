@@ -8,12 +8,12 @@ TAGS = {BT: "Backtrack", GR: "SABC broadcast via Grigora", BH: "SABC broadcast v
  S22: "African Championships, Mauritius 2022", H22: "African Championships, Mauritius 2022", T04: "Backtrack, 2022", T22: "Backtrack", N3: "Newton Classic Shoot-Out, Backtrack", RIO: "Road to Rio interview, 2016",
  SIAS: "The Sias du Plessis Show, March 2026", DOH: "Doha, 2019, trackside interview", EGF: "Enhanced Games, May 2026", EGH: "Enhanced Games, May 2026", EGN: "7NEWS Australia, 2026", EGS: "Enhanced Games, 2026", KN: "Enhanced Games, 2026",
  NEWS: "SABC News, December 25, 2026", E1: "Enhanced Games week, May 2026", E2: "Enhanced Games week, May 2026", ANIM: ""}
-CROPS_ = {U20: "crop=816:459:232:200", GR: "crop=1000:562:140:100", SIAS: "crop=1130:636:20:84", S18: "crop=1080:607:20:60", U18: "crop=1080:607:20:60", H22: "crop=1700:956:60:124", S22: "crop=1700:956:60:124",
- NEWS: "crop=1500:844:40:90", EGN: "crop=1720:967:0:0", RIO: "crop=1240:697:20:0"}
+CROPS_ = {U20: "crop=816:459:232:200", GR: "crop=1000:562:140:100", SIAS: "crop=1110:548:20:0,pad=1110:624:0:76", S18: "crop=1080:607:20:60", U18: "crop=1080:607:20:60", H22: "crop=1700:956:60:124", S22: "crop=1700:956:60:124",
+ NEWS: "crop=1500:844:40:90", EGN: "crop=1560:878:0:0", RIO: "crop=1240:697:20:0"}
 LAND = set(); VERTCROP = set(); SPLIT_AT = {}
 BANNED_ = {EGN: [(81.0, 88.5)], RIO: [(6.5, 13.5), (61.5, 73.0)], NEWS: [(37.0, 60.0)], GR: [(0.0, 6.0)], S18: [(0.0, 6.0), (38.0, 47.0)], U18: [(0.0, 5.0), (38.0, 44.0)], U20: [(0.0, 3.0), (60.0, 71.0)], T04: [(58.0, 66.0)], T22: [(0.0, 2.0), (17.5, 26.0)],
            EGS: [(0.0, 38.1), (42.5, 48.0)], EGF: [(47.0, 54.0)], N3: [(0.0, 26.0), (130.0, 172.0), (172.0, 212.0)], BT: [(0.0, 5.0), (73.0, 80.0)], TB: [(46.0, 50.0)]}
-FIX = [("I love the clock", "I looked at the clock"), ("looked the clock", "looked at the clock"), ("it mall", "it my all"), ("what a coach", "what did coach"), ("19 6 at each 20", "19.6 at age 20"), ("1 000", "$1,000"), ("20 0 4", "20.04"), ("a stay", "it stays"), ("I stay", "I say"), ("19 6", "19.6"), ("goin", "going"), ("cuz", "'cause"), ("Munnay", "Munyai"), ("Munier", "Munyai"), ("Monyai", "Munyai"), ("Connor", "Conor"), ("league meets", "league meets"), ("tux.", "Tuks."), ("Asian", "area"), ("19 1970", "19.70"), ("breaked", "break")]
+FIX = [("freaking", "streaking"), ("Lord Law and Engel", "..."), ("I was really good kids", "I was rooming with Akani"), ("20.04-", "20.04"), ("I think of it better", "I think are better"), ("I love the clock", "I looked at the clock"), ("looked the clock", "looked at the clock"), ("it mall", "it my all"), ("what a coach", "what did coach"), ("19 6 at each 20", "19.6 at age 20"), ("1 000", "$1,000"), ("20 0 4", "20.04"), ("a stay", "it stays"), ("I stay", "I say"), ("19 6", "19.6"), ("goin", "going"), ("cuz", "'cause"), ("Munnay", "Munyai"), ("Munier", "Munyai"), ("Monyai", "Munyai"), ("Connor", "Conor"), ("league meets", "league meets"), ("tux.", "Tuks."), ("Asian", "area"), ("19 1970", "19.70"), ("breaked", "break")]
 NM = lambda n, r="", w="": dict(name=(n, r, w))
 CM = "Clarence Munyai"
 def L(ph, part, src, a, b, **o):
@@ -42,15 +42,15 @@ B = {
  "1a": [("START", E1, .2, {}), ("he told me he", E2, .2, {}), ("then christmas eve", H22, 31.0, BWS)],
  "1a2": [("START", "st_title", 0, {}), ("when he ran", BH, 0.0, {}), ("and aint nobody", BT, 47.0, SL)],
  "1b": [("START", NEWS, 1.0, {}), ("they said they in", S18, 31.0, BWS), ("they aint say what", BT, 58.0, BWS), ("dis about who he was", SIAS, 3356.0, {})],
- "1c": [("START", TB, 3.0, {}), ("dey dont know he was", U20, 51.6, dict(crop="crop=740:416:200:95")), ("dey dont know he made", RIO, 17.0, {}), ("or dat by", SIAS, 2064.5, BW), ("so ima tell", SIAS, 3406.5, {})],
+ "1c": [("START", TB, 3.0, {}), ("dey dont know he was", U20, 51.6, dict(crop="crop=740:416:200:20")), ("dey dont know he made", RIO, 17.0, {}), ("or dat by", SIAS, 2064.5, BW), ("so ima tell", SIAS, 3406.5, {})],
  "2a": [("START", "st_c2", 0, {}), ("he wasnt no track", SIAS, 441.5, {}), ("puttin up", SIAS, 595.5, {}), ("but his coach told", U18, 20.0, {}), ("go try", N3, 72.0, {})],
  "2b": [("START", SIAS, 662.0, {}), ("one of dem coaches", SIAS, 911.5 + .8, {}), ("so he switched", S18, 8.0, {}), ("and his teachers", RIO, 20.0, {})],
  "3a": [("START", "st_c3", 0, {}), ("and he go win", S18, 21.0, {}), ("he was hittin", S18, 31.0, SL), ("but da year before", RIO, 48.0, BWS)],
  "3b": [("START", U20, 27.0, {}), ("aint no other kid", U20, 40.0, BW), ("he said dey told", SIAS, 1215.0, BW)],
  "3c": [("START", S18, 32.0, {}), ("a schoolboy", RIO, 37.0, {}), ("and he told a", SB16, 5.2, {})],
- "3d": [("START", RIO, 31.5, {}), ("and da night before", "st_screen", 0, BW)],
- "3e": [("START", U20, 28.0, {}), ("and dat wasnt enough", U20, 52.0, dict(crop="crop=740:416:200:95", bw=1, slow=.6)), ("most of dem dudes", RIO, 54.0, {})],
- "4a": [("START", U20, 29.0, {}), ("in da 300", N3, 84.0, {}), ("and people back home", U20, 52.0, dict(crop="crop=740:416:200:95", slow=.6))],
+ "3d": [("START", RIO, 31.5, {}), ("and da night before", RIO, 57.0, BWS)],
+ "3e": [("START", U20, 28.0, {}), ("and dat wasnt enough", U20, 52.0, dict(crop="crop=740:416:200:20", bw=1, slow=.6)), ("most of dem dudes", RIO, 54.0, {})],
+ "4a": [("START", U20, 29.0, {}), ("in da 300", N3, 84.0, {}), ("and people back home", U20, 52.0, dict(crop="crop=740:416:200:20", slow=.6))],
  "4b": [("START", "st_c4", 0, {}), ("its nationals", GR, 7.0, {}), ("he already told his", GR, 22.0, {}), ("but dat mornin", SIAS, 1382.8, BW), ("then it start", GR, 36.0, {})],
  "4c": [("START", GR, 76.0, {}), ("his best before", BT, 47.5, SL), ("da national record", ANIM, 0.2, VNK), ("he was one", ANIM, 3.2, {}), ("fastest man ever", ANIM, 7.6, MUN), ("and he just fell", BT, 51.0, SL)],
  "4d": [("START", TB, 42.3, {})],
@@ -59,13 +59,13 @@ B = {
  "5c": [("START", T22, 3.0, {}), ("two years later", T04, 6.0, {}), ("then dey took it", "st_screen", 1, {}), ("clarence aint do", H22, 32.0, BWS), ("he said it was somethin", SIAS, 1506.0, BW)],
  "5d": [("START", S22, 1.0, {}), ("he ran", T04, 3.0, {}), ("and got bronze", H22, 28.0, {}), ("most people would", H22, 33.0, SL)],
  "6a": [("START", "st_c6", 0, {}), ("he lost his puma", H22, 31.5, BW), ("and he told a", SIAS, 2095.0, BW), ("he got on a podcast", SIAS, 2168.0, {})],
- "6b": [("START", EGN, 58.0, {}), ("dats da one where", EGN, 65.0, {}), ("aint nothin a track", EGN, 18.0, {}), ("but he said", EGS, 39.0, {}), ("dey ran tests", EGN, 47.0, {}), ("he said dats what", SIAS, 3298.5, {})],
+ "6b": [("START", EGS, 38.2, dict(slow=.75)), ("dats da one where", EGN, 65.0, {}), ("aint nothin a track", EGN, 18.0, {}), ("but he said", EGS, 39.0, {}), ("dey ran tests", EGN, 47.0, {}), ("he said dats what", SIAS, 3298.5, {})],
  "6c": [("START", EGF, 1.0, {}), ("but clarence wasnt", EGS, 38.3, dict(slow=.75)), ("right next to", EGH, 0.5, {}), ("and he was proud", SIAS, 3324.5, {})],
  "6d": [("START", EGN, 22.0, {}), ("he grew up watchin", EGN, 29.0, {})],
  "6e": [("START", KN, 13.5, {}), ("come may", EGH, 1.5, {}), ("kerley won", EGF, 11.0, {}), ("it aint go", EGH, 13.0, BWS), ("but he got to run", EGF, 5.0, SL)],
  "6f": [("START", E2, 1.0, {}), ("we partied", E1, 1.0, {}), ("and da money", EGN, 24.0, {}), ("money he could use", SIAS, 3360.0, {}), ("so when people", E1, 6.0, {})],
  "7a": [("START", "st_c7", 0, {}), ("da people over track", NEWS, 12.0, {}), ("and da man who", S18, 29.5, SL)],
- "7b": [("START", H22, 30.5, SL), ("a rugby player", U20, 51.6, dict(crop="crop=740:416:200:95")), ("a kid dey left", RIO, 44.0, {}), ("20 years old", BT, 46.5, SL), ("and a daddy", SIAS, 3366.0, {})],
+ "7b": [("START", H22, 30.5, SL), ("a rugby player", U20, 51.6, dict(crop="crop=740:416:200:20")), ("a kid dey left", RIO, 44.0, {}), ("20 years old", BT, 46.5, SL), ("and a daddy", SIAS, 3366.0, {})],
  "7c": [("START", BH, 0.2, {}), ("almost nine", BT, 56.0, BWS), ("im glad i got", E1, 2.0, {}), ("rest easy", "st_end", 4.6, {})],
 }
 OPEN = [(("4b", 19.0), ("4c", 23.2)), (("7c", 6.0), ("END", 0))]
