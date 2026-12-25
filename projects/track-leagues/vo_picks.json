@@ -137,7 +137,10 @@
   ],
   "5b": [
    "4a7J9YbxKbKznsW2ipKD",
-   null
+   [
+    0,
+    17.65
+   ]
   ],
   "5c": [
    "Daz4sHImKVIfN1lYfoF4",
@@ -187,7 +190,7 @@
    "0mQTS83Nl6M5ldCK8pgX",
    [
     0,
-    7.5
+    3.82
    ]
   ],
   "7d2": [
@@ -244,7 +247,16 @@
   ],
   "8d": [
    "4AX953I92qnN2MvumEeq",
-   null
+   [
+    [
+     0,
+     7.7
+    ],
+    [
+     12.65,
+     99
+    ]
+   ]
   ],
   "8e": [
    "YOTcUxKSfc9Y0dgm7JLQ",

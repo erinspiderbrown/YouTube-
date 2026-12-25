@@ -17,7 +17,7 @@ TAGS = {KING: "Grand Slam Track \u00b7 Kingston, April 2025", T10: "Grand Slam T
         FLM: "Sports Talk Tech \u00b7 with Margaret Fleming"}
 CROPS_ = {UNV: "crop=1280:652:0:0", FLM: "crop=600:338:652:70", LEW: "crop=1080:608:0:1120"}
 LAND = {LEW}; VERTCROP = set()
-BANNED_ = {}
+BANNED_ = {PRE_: [(28.0, 92.0), (266.0, 284.0)]}   # likely Munich 1972 Olympic broadcast inside the "pre" compilation
 SPLIT_AT = {}
 SUBFIX_N = [("Grand Slam track", "Grand Slam Track"), ("Lavrone", "Levrone")]
 NM = lambda n, r, w="": dict(name=(n, r, w))
@@ -53,7 +53,7 @@ SB_LIST = [
     # 8b end -> Lewis on why grand slams in tennis and golf work
     L("^", "8c", UNV, 1814.0, 1841.3, **NM("Carl Lewis", "Grand Slam Track launch", "CITIUS MAG \u00b7 June 2024")),
     # 9b "pay in full before you promise big" -> Fleming on escrow
-    L("^", "9c", FLM, 549.78, 560.0, **NM("Margaret Fleming", "Front Office Sports", "Sports Talk Tech")),
+    L("^", "9c", FLM, 547.6, 560.2, **NM("Margaret Fleming", "Front Office Sports", "Sports Talk Tech")),
 ]
 
 BW = dict(bw=1); SL = dict(slow=0.6); BWS = dict(bw=1, slow=0.6)
@@ -65,11 +65,11 @@ B = {
         ("and whether it could", T10, 252.0, SL)],
  "2a": [("START", NR, 9.0, {}), ("the millrose games", MIL, 97.0, {}), ("madison square garden", MIL, 141.0, {}), ("people packed", NR, 44.0, {}),
         ("in 1979", MIL, 249.0, {})],
- "2b": [("START", NR, 21.0, {}), ("the olympics was on", PRE_, 55.0, {}), ("and prefontaine", PRE_, 39.0, {}), ("the people was there", MIL, 357.0, {})],
+ "2b": [("START", NR, 21.0, {}), ("the olympics was on", PRE_, 210.0, {}), ("and prefontaine", PRE_, 304.0, {}), ("the people was there", MIL, 357.0, {})],
  "2c": [("START", NR, 27.0, BW), ("and if you took", NR, 56.0, BW), ("jim ryun told", PRE_, 117.0, {}), ("he said they hold", NR, 68.0, BWS)],
  "2d": [("START", NR, 50.0, BW), ("off that alone", NR, 74.0, BW), ("and sent telegrams", NR, 3.0, BW), ("they only cleared", NR, 80.0, BWS)],
- "2e": [("START", PRE_, 179.0, {}), ("as an amateur", PRE_, 210.0, {}), ("so the amateurs", PRE_, 273.0, BWS)],
- "2f": [("START", PRE_, 39.0, {}), ("and if you aint", PRE_, 288.0, {}), ("track and field news", PRE_, 304.0, {}), ("two months later", PRE_, 164.0, BWS)],
+ "2e": [("START", PRE_, 179.0, {}), ("as an amateur", PRE_, 210.0, {}), ("so the amateurs", PRE_, 290.0, BWS)],
+ "2f": [("START", PRE_, 117.0, {}), ("and if you aint", PRE_, 288.0, {}), ("track and field news", PRE_, 304.0, {}), ("two months later", PRE_, 164.0, BWS)],
  "3a": [("START", OT, 142.0, {}), ("played in the", OT, 52.0, BW), ("he bought a hockey", OT, 261.0, {}), ("so this man", OT, 172.0, {})],
  "3b": [("START", OT, 202.0, BW), ("he put in", OT, 127.0, {}), ("he called it", OT, 172.0, {}), ("and he told", OT, 142.0, SL)],
  "3c1": [("START", PRE_, 335.0, {}), ("so when this offer", PRE_, 351.0, {})],
@@ -105,7 +105,7 @@ B = {
  "7b": [("START", T10, 10.0, {}), ("forty eight contracted", T10, 51.0, {}), ("four slams", T10, 132.0, {}), ("sydney mclaughlin", T10, 638.0, {}),
         ("and reports said", T10, 699.0, {})],
  "7c": [("START", KING, 60.0, {}), ("the telegraph later", KING, 150.0, SL), ("days after that", T10, 111.0, BW), ("johnson later said", TEL, 1300.0, BW)],
- "7d1": [("START", KERR, 20.0, {}), ("masai russell", T10, 618.0, {})],
+ "7d1": [("START", KERR, 20.0, {}),("racing was real", T10, 618.0, {})],
  "7d2": [("START", T10, 314.0, BW), ("by july", TEL, 1500.0, BW)],
  "7e": [("START", TEL, 1600.0, BW), ("in october", T10, 172.0, BW), ("then on december", T10, 496.0, BWS)],
  "7f": [("START", KING, 100.0, BW), ("winners alliance alone", UNV, 700.0, BW), ("johnson himself put", TEL, 900.0, BW), ("and on the list", T10, 638.0, BW)],
@@ -116,7 +116,7 @@ B = {
  "8a": [("START", KING, 60.0, BWS), ("number one is", OT, 142.0, BW), ("vandenberg bought", U98, 88.0, BW), ("and grand slam track promised", T10, 233.0, BW)],
  "8b": [("START", T10, 192.0, BW), ("football got the fall", NR, 44.0, BW), ("tracks real season", T10, 253.0, BW), ("in 2025", KERR, 60.0, BW)],
  "8c": [("START", KING, 20.0, {}), ("every league had", U98, 213.0, BW), ("fans show up", MIL, 97.0, {})],
- "8d": [("START", U98, 88.0, BW), ("vandenberg paid", U98, 113.0, BW), ("and grand slam track biggest", T10, 334.0, BW), ("in football tv pays", T10, 111.0, BWS)],
+ "8d": [("START", U98, 88.0, BW), ("vandenberg paid", U98, 113.0, BW), ("in football tv pays", T10, 111.0, BWS)],
  "8e": [("START", OT, 217.0, {}), ("teams called", TT, 6.0, {}), ("every league tried", T10, 415.0, BW), ("and fans aint know", KING, 60.0, BWS)],
  "8f": [("START", OT, 112.0, BW), ("the grand slam athletes", T10, 496.0, BW), ("and like one agent", T10, 699.0, BWS)],
  "8g": [("START", T10, 294.0, BW), ("in track you got", U98, 388.0, BW), ("so every new league", KING, 100.0, BWS)],
@@ -145,12 +145,12 @@ OVS = [   # (phrase or START, part, delay, dur, spec)
  ("in 1929", "2a", 0.0, 3.6, FG("15,000", "packed the Garden to watch a mile", "Millrose Games \u00b7 1929")),
  ("START", "2b", 0.3, 4.2, FG("No. 5", "most popular sport in the country", "Harris Poll \u00b7 end of 1972")),
  ("jim ryun told", "2c", 0.0, 7.6, QT("Their power is based on the Olympics every four years. They certify you for the Olympics and hold it over you.", "Jim Ryun", "New York Times \u00b7 June 7, 1973")),
- ("in 1970", "2d", 0.0, 4.0, FG("$1,000", "paid to each of three Americans", "per a promoter overseas \u00b7 1970 (SI)")),
+ ("in 1970", "2d", 0.0, 4.0, FG("$1,000", "up to, for each of three Americans", "a promoter's claim \u00b7 1970 (SI)")),
  ("as an amateur he", "2e", 0.0, 8.0, QT("For a single race, I made $4,000... After two weeks in Europe, I could take home $24,000... And it was tax free.", "Ben Jipcho", "Sports Illustrated \u00b7 May 1974")),
  ("in march of", "2f", 0.0, 7.4, QT("If I decide to compete at Montr\u00e9al, to make all the sacrifices necessary, I'll be a poor man... If you're not a millionaire, there's no way.", "Steve Prefontaine", "AP \u00b7 March 1975")),
  ("START", "3a", 0.0, 4.2, E(2, "International Track Association", "1973\u20131976", "The first pro tour", 1)),
  ("mike o'hara was", "3a", 0.0, 4.0, IN("Mike O'Hara", "Founder, International Track Association", "1964 Olympic volleyball")),
- ("he put in", "3b", 0.0, 5.4, ST([("O'Hara's own money", "$100,000"), ("Nine investors", "$500,000")], "Start-up money", "Sports Illustrated \u00b7 1972")),
+ ("he put in", "3b", 0.0, 5.4, ST([("O'Hara's own money", "$100,000"), ("Nine investors", "$500,000")], "Start-up money", "WSJ, 1973 \u00b7 O'Hara interview, 1993 (via Heyse)")),
  ("and he told sports", "3b", 0.0, 5.0, QT("We want to make track and field the primary sport in the world; it was there once.", "Mike O'Hara", "Sports Illustrated \u00b7 Dec. 1972")),
  ("jim ryun had", "3c1", 0.0, 6.0, QT("My first thought was, 'Where do I sign?'", "Jim Ryun", "had $200 in his checking account \u00b7 SI, 1972")),
  ("he went and got", "3c2", 0.0, 7.6, ("roster", "The ITA signed", [("Jim Ryun", "mile"), ("Kip Keino", "1500"), ("Lee Evans", "400"), ("Larry James", "400"),
@@ -176,13 +176,14 @@ OVS = [   # (phrase or START, part, delay, dur, spec)
  ("a chicago lawyer", "5a", 0.0, 4.0, IN("Brian Vandenberg", "Founder, Track & Field Association", "Chicago lawyer and athlete manager")),
  ("espn aint pay", "5b", 0.0, 4.0, FG("$0", "ESPN paid for the meet", "Vandenberg bought the time slot \u00b7 T&FN")),
  ("START", "5c", 0.0, 3.4, DT("SUNDAY, JUNE 6, 1999", "TFA pro championship \u00b7 Long Island")),
- ("printed the attendance", "5c", 1.4, 4.2, FG("3,184", "paid attendance", "Track & Field News \u00b7 June 1999")),
+ ("printed the attendance", "5c", 1.4, 4.2, FG("3,184", "attendance", "Track & Field News \u00b7 June 1999")),
  ("the day before", "5d", 0.0, 10.4, ST([("Belmont Stakes \u00b7 Sat.", "85,818"), ("Knicks vs Pacers \u00b7 Sat.", "19,763"), ("Mets vs Yankees \u00b7 Sun.", "56,294"),
       ("Track & Field Association \u00b7 Sun.", "3,184", 1)], "New York, June 5-6, 1999")),
  ("START", "5e", 0.0, 4.2, FG("~$1.5M", "estimated loss", "per Brian Vandenberg")),
  ("START", "6a", 0.0, 4.0, E(5, "TrackTown Summer Series", "2016\u20132017", "Teams, a draft, and ESPN", 1)),
  ("a win paid", "6b", 0.0, 3.6, FG("$4,000", "for a win", "TrackTown Summer Series \u00b7 2016")),
  ("the new york final", "6c", 0.0, 4.6, ST([("Portland", "a few hundred", 1), ("New York final (reported)", "~3,800")], "Crowds, 2017")),
+ ("in february", "6d", 0.6, 5.4, DT("FEB. 2018", "Lananna on leave: conflict-of-interest concerns tied to that inquiry")),
  ("an agent named", "6e", 0.0, 4.0, IN("Paul Doyle", "American Track League", "agent \u00b7 from 2014")),
  ("START", "7a", 0.0, 4.2, E(6, "Grand Slam Track", "2024\u20132025", "Michael Johnson's league", 1)),
  ("he told a business", "7a", 0.0, 6.0, QT("Track has a problem, for sure, but it's not a demand problem. The demand is there. The supply is the problem.", "Michael Johnson", "Sports Business Journal \u00b7 2024")),
@@ -192,16 +193,16 @@ OVS = [   # (phrase or START, part, delay, dur, spec)
  ("then on december", "7e", 0.0, 3.6, DT("DECEMBER 11, 2025", "Grand Slam Track files Chapter 11")),
  ("START", "7f", 0.0, 9.0, ("sheet", "Grand Slam Track", "Chapter 11 \u00b7 filed Dec. 11, 2025", [("Revenue, 2025", "$1.8M", 0), ("Owed to Winners Alliance", "$17M+", 1),
       ("Johnson's own money in", "$2.7M+", 0)], ("Total liabilities", "$40.6M"), None, "Grand Slam Track Chapter 11 filing")),
- ("START", "7g", 0.0, 11.0, ("sheet", "Top unsecured creditors", "Grand Slam Track \u00b7 filed Dec. 2025", [("Sydney McLaughlin-Levrone", "$356,250", 1),
+ ("START", "7g", 0.0, 11.0, ("sheet", "Athletes on the creditor list", "Grand Slam Track \u00b7 filed Dec. 2025", [("Sydney McLaughlin-Levrone", "$356,250", 1),
       ("Gabby Thomas", "$249,375", 1), ("Kenny Bednarek", "$225,000", 1), ("Marileidy Paulino", "$211,875", 1), ("Melissa Jefferson-Wooden", "$190,625", 1)], None, 0,
       "Grand Slam Track Chapter 11 filing, top-20 unsecured creditors")),
- ("START", "7h", 0.0, 4.2, FG("$500,000", "Johnson paid himself, June 2025", "creditors: without proper board approval \u00b7 Johnson: reimbursement")),
+ ("START", "7h", 0.0, 4.2, FG("$500,000", "creditors say Johnson paid himself, June 2025", "Johnson: reimbursement \u00b7 returned without admitting wrongdoing")),
  ("START", "7i", 0.0, 5.0, ST([("Athletes", "~70%"), ("Vendors", "~15%", 1)], "The plan \u00b7 approved April 2026", "share of what each was owed")),
  ("bankruptcy aint fraud", "7i", 0.0, 5.0, FG("Chapter 11", "is not fraud", "No court has found Michael Johnson committed fraud")),
  ("START", "8a", 0.0, 4.0, E(7, "Seven problems", "1973\u20132026", "The same ones, every time")),
  ("number one is", "8a", 0.0, 3.4, FG("01", "The money", "spending like it was already big")),
  ("START", "8b", 0.0, 3.4, FG("02", "No home season", "")),
- ("in 2025", "8b", 0.0, 5.0, ST([("USATF tour meets", "19"), ("Grand Slam meets", "2"), ("Diamond League meet", "1"), ("Crammed into", "15 weeks", 1)], "One summer, 2025")),
+ ("in 2025", "8b", 0.0, 5.0, ST([("Continental Tour meets", "19"), ("Grand Slam meets", "2"), ("Diamond League meet", "1"), ("Crammed into", "15 weeks", 1)], "One summer, 2025")),
  ("START", "8c", 0.0, 3.4, FG("03", "Stars don't sell tickets", "not the way people think")),
  ("START", "8d", 0.0, 3.4, FG("04", "TV", "the leagues pay to be on")),
  ("START", "8e", 0.0, 3.4, FG("05", "The format", "")),
