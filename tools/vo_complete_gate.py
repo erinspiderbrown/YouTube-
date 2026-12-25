@@ -36,7 +36,15 @@ def norm(s):
             t += "g"
         t = EQ.get(t, t)
         out.append(t)
-    return out
+    # spelled acronyms: script "U S A T F" / "N B C" vs whisper "USATF" / "NBC": merge runs of 2+ single letters
+    merged, run = [], []
+    for t in out + [None]:
+        if t is not None and len(t) == 1 and t.isalpha(): run.append(t); continue
+        if len(run) >= 2: merged.append("".join(run))
+        else: merged.extend(run)
+        run = []
+        if t is not None: merged.append(t)
+    return merged
 
 NUMW = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million billion point oh".split())
 def numeric(tok): return bool(re.fullmatch(r"[0-9]+(st|nd|rd|th|s|k|m)?", tok)) or tok in NUMW
