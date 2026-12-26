@@ -9,7 +9,7 @@ PK={l:v[0] for l,v in _VP.items()}
 KEEP={l:(v[1] if isinstance(v[1][0],list) else [v[1]]) for l,v in _VP.items() if v[1]}
 def rd(f): return np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f,"-f","f32le","-ac","1","-ar",str(SR),"-"],capture_output=True).stdout,np.float32)
 def path(k):
-    import glob; return glob.glob(f"{S}/vo_raw/*_{k}.mp3")[0]
+    import glob; return glob.glob(f"{S}/vo2/*_{k}.mp3")[0]
 only=sys.argv[1:]
 for lab,k in PK.items():
     if (only and lab not in only) or not k: continue

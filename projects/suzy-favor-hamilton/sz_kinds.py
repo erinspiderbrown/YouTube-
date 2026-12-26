@@ -30,6 +30,8 @@ def source(t, dur, text):
     if not text: return blank()
     lay = blank(); ImageDraw.Draw(lay).text((W - 70, 920), text, font=font(22), fill=WHITE + (205,), anchor="rs"); return shade(lay, life(t, dur))
 def iname(t, dur, nm, role="", where=""): return stack(t, dur, [(role, 30, 0, .9), (nm, 46, 1, 1)])
+def tname(t, dur, nm, role="", where=""):
+    lay = blank(); d = ImageDraw.Draw(lay); d.text((X, 232), nm, font=font(42, 1), fill=WHITE + (255,), anchor="ls"); d.text((X, 274), role, font=font(27), fill=WHITE + (230,), anchor="ls"); return shade(lay, life(t, dur))
 def fact(t, dur, head, sub=""): return stack(t, dur, [(sub, 30, 0, .9), (head, 62, 1, 1)])
 def note(t, dur, text):
     lay = blank(); ImageDraw.Draw(lay).text((X, 200), text, font=font(24), fill=WHITE + (215,), anchor="ls"); return shade(lay, life(t, dur, .3, .3))
@@ -51,4 +53,4 @@ def subs(t, dur, words, size=42, y=880):
     if act is None: return blank()
     lay = blank(); ImageDraw.Draw(lay).text((960, y), " ".join(w[0] for w in act), font=font(size, 1), fill=WHITE + (255,), anchor="ms"); return shade(lay, 1)
 K.source = source
-K.KINDS.update(source=source, iname=iname, name=iname, fact=fact, subs=subs, note=note, help988=help988, last=last)
+K.KINDS.update(source=source, iname=iname, name=iname, tname=tname, fact=fact, subs=subs, note=note, help988=help988, last=last)

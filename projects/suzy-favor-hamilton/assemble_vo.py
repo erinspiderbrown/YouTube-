@@ -5,6 +5,7 @@ V = "/tmp/claude-0/s/851109951036/scratchpad/suzy"; SR = 48000
 LABS = list(json.load(open("/home/user/YouTube-/projects/suzy-favor-hamilton/parts.json")))
 def load(f): return np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f,"-af","loudnorm=I=-16:TP=-1.5","-ac","1","-ar",str(SR),"-f","f32le","-"],capture_output=True).stdout,np.float32)
 def trim(x):
+    x = np.concatenate([x, np.zeros(int(.4*SR), np.float32)])   # takes that end right on the word: fade over silence, not the word
     # Generous edges (onset -0.10 s, last sound +0.30 s at a -50 dB floor) plus fades, so no word tail is ever chopped (user, 18 Dec 2026).
     e = np.sqrt(np.convolve(x**2, np.ones(480)/480, mode="same")); on = np.where(e > 0.003)[0]
     y = x[max(0, on[0]-int(0.10*SR)):min(len(x), on[-1]+int(0.30*SR))].copy()

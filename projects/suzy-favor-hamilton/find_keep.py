@@ -2,7 +2,7 @@
 import sys,json
 sys.path.insert(0,"/home/user/YouTube-/tools"); import vo_complete_gate as G
 P=json.load(open("/home/user/YouTube-/projects/suzy-favor-hamilton/parts.json"))
-T=json.load(open("/tmp/claude-0/s/851109951036/scratchpad/suzy/takes_tx.json"))
+T=json.load(open("/tmp/claude-0/s/851109951036/scratchpad/suzy/takes_v2.json"))
 out={}
 for k in sys.argv[1:]:
     lab=k.split("_",1)[0]; s=G.norm(P[lab]); w0=T[k]["words"]
