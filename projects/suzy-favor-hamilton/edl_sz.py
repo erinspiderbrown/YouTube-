@@ -3,9 +3,9 @@ A2, W3, HOF, SI, CG, BB, IT, UW, TR, FR, NK, C26, SG = "abc2020", "wisc3000", "h
 RACE, DOWN, ENDM = "anim_race_s", "anim_down_s", "end_mix"
 TAGS = {A2: "ABC News 20/20, 2015", W3: "WISC-TV, 2015", HOF: "Collegiate Athlete Hall of Fame, 2022", SI: "SI Now, 2015", CG: "CGTN Full Frame, 2016", BB: "Bob Babbitt, Tri Club San Diego, 2015",
  IT: "Track club interview, January 2012", UW: "Wisconsin Reflections, UW-Madison", TR: "Chicago Tribune", FR: "French TV interview", NK: "Nike commercial, 2000", C26: "Runner's World, November 2026", ENDM: "WISC-TV, 2015", RACE: "", DOWN: ""}
-CROPS_ = {A2: "crop=570:321:10:0", SI: "crop=1120:630:70:0", CG: "crop=1700:956:110:0", UW: "crop=400:225:0:36", IT: "crop=480:270:150:30", C26: "crop=560:220:704:500,pad=560:315:0:47:black", BB: "crop=640:360:0:0"}
+CROPS_ = {A2: "crop=570:321:10:0", SI: "crop=1120:630:70:0", CG: "crop=1700:956:110:0", UW: "crop=400:225:0:36", IT: "crop=480:270:150:30", C26: "crop=560:216:684:506,pad=560:315:0:50:black", BB: "crop=640:360:0:0"}
 LAND = set(); VERTCROP = set(); SPLIT_AT = {}
-BANNED_ = {A2: [(0.0, 9.0), (13.9, 15.0), (39.0, 45.0), (54.0, 60.0), (271.0, 275.5), (279.0, 291.0), (323.0, 327.5), (600.0, 602.0), (784.0, 830.0), (951.0, 960.5), (964.0, 968.5), (1150.0, 1156.5), (1322.0, 1324.0), (1348.0, 1351.0), (1398.0, 1404.5), (1446.0, 1450.0), (1565.0, 1568.0), (1616.0, 1650.0), (1882.0, 1883.9), (1886.9, 1890.9)],
+BANNED_ = {A2: [(1692.0, 1696.7), (0.0, 9.0), (13.9, 15.0), (39.0, 45.0), (54.0, 60.0), (271.0, 275.5), (279.0, 291.0), (323.0, 327.5), (600.0, 602.0), (784.0, 830.0), (951.0, 960.5), (964.0, 968.5), (1150.0, 1156.5), (1322.0, 1324.0), (1348.0, 1351.0), (1398.0, 1404.5), (1446.0, 1450.0), (1565.0, 1568.0), (1616.0, 1650.0), (1882.0, 1883.9), (1886.9, 1890.9)],
  HOF: [(10.5, 23.0), (31.0, 42.0), (47.0, 59.5)], CG: [(216.4, 246.0)], FR: [(70.0, 84.0)], SI: [(292.0, 300.5), (311.0, 318.0)], W3: [(68.0, 72.5), (118.2, 121.2), (296.0, 307.0)], NK: [(13.5, 16.0), (19.0, 21.0), (54.5, 61.0)]}
 FIX = [("Susie", "Suzy"), ("Susie's", "Suzy's"), ("Faver", "Favor"), ("anti-depressant", "antidepressant"), ("all the way", "all the way")]
 SF = "Suzy Favor Hamilton"
@@ -38,33 +38,33 @@ BW = dict(bw=1); SL = dict(slow=.6); BWS = dict(bw=1, slow=.6)
 B = {
  "1a": [("START", IT, 24.0, {}), ("talking to a", IT, 52.0, dict(crop="crop=640:360:60:20")), ("dude asked", IT, 634.0, {}), ("she bring up", A2, 9.6, SL)],
  "1b": [("START", IT, 667.0, {}), ("she had a whole", A2, 45.2, dict(slow=.7)), ("and you know that", TR, 33.0, {}), ("and them clients", A2, 1371.0, {}), ("her parents", A2, 254.6, SL), ("her sponsors", TR, 95.0, {}), ("her husband", A2, 1028.0, SL)],
- "1c": [("START", W3, 101.5, {}), ("she going through", SI, 119.8, SL), ("but people only", A2, 1884.1, dict(slow=.6)), ("and the headline", A2, 1873.0, dict(slow=.45)), ("tell it by", A2, 357.6, SL)],
- "2a": [("START", "obj_favor", 0, {}), ("little girl from", A2, 215.6, SL), ("running through the woods", A2, 174.2, SL), ("they put all", A2, 191.6, SL), ("and beat", A2, 195.0, SL)],
+ "1c": [("START", W3, 101.5, {}), ("she going through", SI, 121.9, SL), ("but people only", A2, 1884.1, dict(slow=.6)), ("and the headline", A2, 1873.0, dict(slow=.45)), ("tell it by", A2, 357.6, SL)],
+ "2a": [("START", "obj_favor", 0, {}), ("little girl from", A2, 215.6, SL), ("running through the woods", A2, 407.0, SL), ("they put all", A2, 191.6, SL), ("and beat", A2, 195.0, SL)],
  "2b": [("START", A2, 344.0, SL), ("her brother dan", A2, 1954.5, SL), ("the best thing", A2, 335.5, SL), ("so here goes", A2, 339.6, SL), ("trying to fix it", A2, 215.8, BWS)],
  "2c": [("START", A2, 223.6, SL), ("200 colleges", A2, 310.6, SL), ("9 ncaa", HOF, 43.4, dict(slow=.7)), ("she ran 56", A2, 362.0, dict(slow=.5)), ("and the big", HOF, 2.6, dict(slow=.7))],
  "2d": [("START", A2, 370.8, SL), ("and aint nobody", A2, 332.0, SL), ("she had an eating", A2, 382.6, dict(slow=.7)), ("and she hit it", A2, 387.0, SL)],
  "3a": [("START", A2, 294.2, dict(slow=.6)), ("so now she got", "obj_hamilton", 0, {}), ("reebok", A2, 50.6, SL), ("magazine covers", HOF, 43.4, SL)],
  "3a2": [("START", NK, 4.0, {}), ("running from", NK, 37.0, {}), ("and people got", NK, 45.0, {})],
  "3b": [("START", A2, 426.4, SL), ("92", FR, 165.6, SL), ("96", SI, 180.6, SL), ("now its 2000", SI, 107.6, SL), ("and she just ran", SI, 240.6, SL)],
- "3c": [("START", A2, 1954.2, BWS), ("susie went to the funeral", A2, 349.0, BWS), ("got on", A2, 1431.0, SL), ("aint", A2, 407.0, SL), ("back in her name", TR, 9.0, {}), ("and she told herself", SI, 249.6 - 3, SL)],
+ "3c": [("START", A2, 1954.2, BWS), ("susie went to the funeral", A2, 349.0, BWS), ("got on", A2, 1431.0, SL), ("aint", A2, 183.6, SL), ("back in her name", TR, 9.0, {}), ("and she told herself", SI, 249.6 - 3, SL)],
  "3d": [("START", RACE, 0, {}), ("and then her legs", RACE, 5.0, {}), ("and she went down", DOWN, 0, {})],
  "3e": [("START", DOWN, 6.0, {}), ("and for years", SI, 65.8, SL), ("now watch this", UW, 1156.0, {}), ("telling", UW, 996.0, {})],
  "3f": [("START", UW, 956.0, {}), ("and it went right", UW, 1162.0, SL)],
- "4a": [("START", A2, 939.0, SL), ("she got real low", A2, 915.6, SL), ("so she go see", A2, 1946.5, SL), ("told her it was", A2, 2017.4, SL), ("wrote her a", A2, 995.8, SL), ("family", A2, 1989.6, SL), ("asked about dan", A2, 1955.0, BWS)],
- "4b": [("START", A2, 1961.0, {}), ("and her own", A2, 2017.0, SL), ("it can shoot", A2, 2003.0, {}), ("now i aint", A2, 1199.0, SL), ("but thats what", A2, 1187.8, SL)],
- "4c": [("START", A2, 1690.0, {}), ("20 year anniversary", A2, 991.4, SL), ("they jumped", A2, 1059.0, SL), ("she said that trip", A2, 1031.0, {}), ("she went back home", A2, 1184.2, {}), ("back to selling", A2, 930.6, SL), ("and all she could", A2, 1143.6, dict(slow=.7)), ("she had a new name", "obj_kelly", 0, {})],
- "4d": [("START", A2, 1217.0 - 2, SL), ("they had a website", A2, 1761.1, dict(slow=.35)), ("she had to be", A2, 2059.0, SL), ("she got all the way", A2, 1759.9, dict(slow=.3)), ("thats the same", A2, 192.0, BWS), ("she aint never", HOF, 60.0, SL)],
- "4e": [("START", A2, 1087.0, SL), ("he said he told", A2, 1380.6, {}), ("he kept hoping", A2, 1096.2, SL)],
- "4f": [("START", A2, 1702.6, {}), ("on stage", A2, 1717.0, {}), ("waiting on the elevator", A2, 1769.6, {}), ("he was a", A2, 1784.0, {})],
- "4g": [("START", A2, 1873.1, dict(slow=.55)), ("and it went everywhere", A2, 1875.0, dict(slow=.8)), ("disney", TR, 95.0, {}), ("mark got 600", A2, 1926.0, SL), ("some of them", A2, 2136.0, SL), ("because of all that", A2, 1947.0, SL), ("somebody finally", A2, 1188.0, SL)],
+ "4a": [("START", A2, 939.0, SL), ("she got real low", A2, 915.6, SL), ("so she go see", A2, 1905.6, SL), ("told her it was", A2, 1140.4, dict(slow=.7)), ("wrote her a", A2, 995.8, SL), ("family", A2, 339.8, SL), ("asked about dan", A2, 1955.0, BWS)],
+ "4b": [("START", A2, 1961.0, {}), ("and her own", A2, 2017.0, SL), ("it can shoot", A2, 2003.0, {}), ("now i aint", A2, 1199.0, SL), ("but thats what", A2, 2004.0, {})],
+ "4c": [("START", A2, 1690.0, dict(slow=.55)), ("20 year anniversary", A2, 991.4, SL), ("they jumped", A2, 1059.0, SL), ("she said that trip", A2, 1031.0, {}), ("she went back home", A2, 1137.4, SL), ("back to selling", A2, 930.6, SL), ("and all she could", A2, 1143.6, dict(slow=.7)), ("she had a new name", "obj_kelly", 0, {})],
+ "4d": [("START", A2, 2059.0, dict(slow=.5)), ("they had a website", A2, 1761.1, dict(slow=.35)), ("she had to be", A2, 1763.2, SL), ("she got all the way", A2, 1759.9, dict(slow=.3)), ("thats the same", A2, 192.0, BWS), ("she aint never", HOF, 60.0, SL)],
+ "4e": [("START", A2, 1089.6, SL), ("he said he told", A2, 1384.6, {}), ("he kept hoping", A2, 1096.2, SL)],
+ "4f": [("START", A2, 1404.6, dict(slow=.5)), ("on stage", A2, 1717.0, {}), ("waiting on the elevator", A2, 1769.6, {}), ("he was a", A2, 1784.0, {})],
+ "4g": [("START", A2, 1873.1, dict(slow=.55)), ("and it went everywhere", A2, 1875.0, dict(slow=.8)), ("disney", TR, 95.0, {}), ("mark got 600", A2, 1926.0, SL), ("some of them", A2, 2136.0, SL), ("because of all that", A2, 1947.0, SL), ("somebody finally", A2, 1199.0, SL)],
  "4h": [("START", HOF, 3.6, SL), ("mark wrote", A2, 1927.6, SL), ("he told him", A2, 1941.0, SL)],
- "4i": [("START", A2, 358.0, dict(slow=.4, bw=1)), ("and i get why", A2, 187.4, SL), ("but i done seen", A2, 165.0, SL), ("she was sick", A2, 2114.0, SL)],
- "5a": [("START", W3, 27.0, {}), ("she moved out", W3, 73.0, SL), ("she wrote the book", CG, 38.0, {}), ("she admitted", SI, 66.6, BWS), ("and that reporter", A2, 1784.6, SL)],
- "5b": [("START", A2, 1696.0, dict(slow=.5)), ("and the next year", A2, 1200.0, SL), ("somebody called", HOF, 63.6, SL)],
+ "4i": [("START", HOF, 44.8, dict(slow=.5, bw=1)), ("and i get why", A2, 187.4, SL), ("but i done seen", A2, 165.0, SL), ("she was sick", A2, 2114.0, SL)],
+ "5a": [("START", W3, 27.0, {}), ("she moved out", W3, 73.0, SL), ("she wrote the book", CG, 38.0, {}), ("she admitted", DOWN, 1.0, {}), ("and that reporter", A2, 1784.6, SL)],
+ "5b": [("START", A2, 1696.8, dict(slow=.45)), ("and the next year", A2, 1200.0, SL), ("somebody called", HOF, 63.6, SL)],
  "5c": [("START", HOF, 71.4, {}), ("one of them took", A2, 361.0, dict(slow=.4, bw=1)), ("and another one", HOF, 100.0, {})],
- "5d": [("START", C26, 182.0, {}), ("she already", SI, 174.6, SL), ("doctors expect", FR, 224.0, SL), ("and she told people", FR, 100.0 - 4, SL), ("keep asking", FR, 296.0, SL)],
+ "5d": [("START", C26, 182.0, {}), ("she already", SI, 176.4, SL), ("doctors expect", A2, 1189.6, SL), ("and she told people", HOF, 83.6, SL), ("keep asking", SI, 122.2, SL)],
  "5e": [("START", A2, 216.0, SL), ("something was off", A2, 330.0, SL), ("because she was", A2, 366.6, SL)],
- "5f": [("START", A2, 1215.4, SL), ("i think shes", W3, 113.0, SL), ("and she fought", A2, 164.6, SL), ("with everybody", A2, 184.0, SL), ("we pulling", "obj_suzy", 1.0, {})],
+ "5f": [("START", A2, 1877.9, SL), ("i think shes", W3, 113.0, SL), ("and she fought", A2, 164.6, SL), ("with everybody", A2, 316.0, SL), ("we pulling", "obj_suzy", 1.0, {})],
 }
 OPEN = [(("3d", 10.4), ("3e", 0.4))]
 OVS = [
@@ -76,16 +76,15 @@ OVS = [
  ("96", "3b", .1, 2.9, ("fact", "Atlanta 1996", "800 meters, missed the final")),
  ("START", "3c", .4, 7.5, ("help988",)),
  ("START", "3d", .1, 14.2, ("note", "Animation")),
+ ("she admitted", "5a", .05, 1.6, ("note", "Animation")),
  ("START", "3d", .4, 4.6, ("fact", "Sydney 2000", "Olympic final, women's 1,500 meters")),
  ("START", "3e", .0, 2.35, ("fact", "4:23.05", "Twelfth and last")),
  ("START", "4c", .4, 3.4, ("fact", "Las Vegas, 2011", "")),
- ("she got all the way", "4d", .1, 2.2, ("fact", "No. 2", "On the Las Vegas ranking")),
  ("START", "4f", .3, 3.6, ("fact", "December 2012", "Las Vegas marathon weekend")),
  ("some of them", "4g", .0, 6.0, ("help988",)),
  ("START", "4i", .3, 3.4, ("fact", "July 2, 2013", "Big Ten takes her name off the award")),
  ("START", "5a", .3, 3.6, ("fact", "Fast Girl, 2015", "Her book")),
  ("somebody called", "5b", .1, 2.6, ("fact", "2022", "Ten years later")),
- ("START", "5d", .3, 4.0, ("fact", "November 10, 2026", "Suzy shares her diagnosis")),
  ("we pulling", "5f", 1.6, 9.0, ("last", "Suzy Favor Hamilton", "If something in your body feels off, keep asking.")),
 ]
 OVS = [o for o in OVS if o[4]]
