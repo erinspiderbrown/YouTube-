@@ -3,6 +3,7 @@
 ## Angle (user)
 One of the best sprinters of the 90s, right after Ben Johnson (Seoul 1988). Accused of cheating because of his
 physique, tested constantly, never failed, close to bullied out of the sport.
+**Approved by the user 27 Dec 2026: "it was on online forums and all of that"; script attributes it to forum talk / opinion. ESPN 1990 Festival clip approved for this video.**
 **STATUS: accusations, test count, "never failed" and "pushed out" are NOT sourced yet.** Web, T&FN forum and
 T&FN newsletters 1995 to early 1997 show no doping allegation, positive or ban. Absence of a hit is not proof.
 Do not script these as fact without a source; otherwise attribute ("what I heard", "people was sayin'").
@@ -32,10 +33,14 @@ Do not script these as fact without a source; otherwise attribute ("what I heard
 
 ## Footage
 - youtu.be/6QUn1r6dvMY (Jim Muchmore re-upload), 4:34. Only Neal footage found. ESPN broadcast with ESPN logos:
-  conflicts with the "avoid ESPN race broadcasts" rule; needs the user's OK.
+  the user OK'd it for this video only.
 - 1995 and 1996 Millrose / Trials TV was NBC-era national TV: check, do not use NBC.
 
 ## Sources
 sports.yahoo.com (Herald Banner, 12 Jul 2025; 5 Jul 2024; 17 May 2025), spokesman.com 4 Feb and 12 Mar 1995,
 trackandfieldnews.com eTN1995_04/05/06/08/21, eTN1996_22_OT, eTN1997_01/02, uiltexas.org 1990 results.
 Not readable: heraldbanner.com 2010 and 2019 pieces (429), statesman.com 2012 (gated).
+
+## Added while building
+- No forum thread about the accusations turned up; none is shown or quoted on screen.
+- Tim Montgomery: Blinn 1993-94, listed 5-10/160; two-year ban Dec 2005, 9.78 voided, never tested positive, admitted doping.
