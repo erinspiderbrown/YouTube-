@@ -25,3 +25,11 @@ LetsRun and Athletic Business refuse automated reads. No FloTrack footage.
 - 2026 mile, men: 390 runners raced BU and elsewhere. Average BU time 2.65 s faster than their average elsewhere; best vs best 1.28 s faster. Women (301): 2.63 s and 1.04 s.
 - Dempsey (Seattle, oversized track) shows a BIGGER mile gap than BU (men 2.92 s best vs best). Must be stated.
 - Caveat: BU meets are paced and runners target them, so the gap is track + field + pacing, not the track alone.
+
+## Fastest at BU vs their best anywhere else (World Athletics all-time lists)
+- Full tables: `top100_5000.txt`, `top100_mile.txt` (`bu_top.py`). List floors: 5000 13:30.00, mile 3:56.00.
+- 5000, top 30 at BU: vs best ANYWHERE else the average gap is about zero (BU 0.08 s slower), BU is the PB for 18 of 29. Vs best at another INDOOR track: 18.3 s faster at BU, 9 of 9.
+- Mile, top 30 at BU: vs anywhere else BU is 0.40 s slower on average (PB for 11 of 28); vs other indoor tracks 1.36 s faster (17 of 24).
+- "Boston, MA (USA) (i)" with no track name may be BU (e.g. 26 Feb 2017), so those marks are excluded.
+- Other-indoor 5000s are often tactical championship finals: say so if the 18 s is used.
+- Don't say "none of them can repeat it anywhere else": Fisher, Young, Mills, Blanks, Robinson, Ahmed ran near or faster outdoors.
