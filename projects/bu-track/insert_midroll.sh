@@ -3,7 +3,7 @@
 # Renders three pieces separately (the one-pass filter ran out of memory on a 13-min video), then joins them.
 # Usage: insert_midroll.sh IN.mp4 OUT.mp4 [T]
 set -e
-IN=$1; OUT=$2; T=${3:-65.0}
+IN=$1; OUT=$2; T=${3:-88.95}
 MR=/home/user/YouTube-/projects/midroll/midroll_subscribe_join.mp4
 D=0.35; W=$(mktemp -d)
 ENC="-c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p -r 24 -c:a aac -b:a 192k -ar 48000 -ac 2"
