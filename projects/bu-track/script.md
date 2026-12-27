@@ -11,7 +11,7 @@ So what I did was go through World Athletics results for four seasons, da mile, 
 > MID-ROLL HERE (end of Part 2, under 2:00)
 
 ## Part 3
-Boston University opened dis track back in two thousand and two, and if you just walked in there you probably wouldn't think nothin' of it. It's two hundred meters around, six lanes, regular size for indoors. But look at what it's made of. It's rubber on top of plywood, and da plywood sittin' on a wood frame, so when you put yo' foot down da floor give a lil bit and den it push back. And da turns is banked, up to eighteen degrees, so you ain't gotta slow down and fight da curve da way you do on a flat track. Think about how much dat matter in a five K. Dat's twenty-five laps, so you hittin' fifty turns, and every one of 'em is helpin' you out.
+Boston University opened dis track back in two thousand and two, and if you just walked in there you probably wouldn't think nothin' of it. It's two hundred meters around, six lanes, regular size for indoors. But look at what it's made of. It's rubber on top of plywood, and da plywood sittin' on a wood frame, so when you put yo' foot down da floor give a lil bit and den it push back. And da turns is banked, up to eighteen degrees, so you don't gotta slow down and fight da curve da way you do on a flat track. Think about how much dat matter in a five K. Dat's twenty-five laps, so you hittin' fifty turns, and every one of 'em is helpin' you out.
 > 200 m, 6 lanes, wood frame, rubber-coated plywood, banked up to 18 degrees. Source: BU Today, 2023
 > Labelled "Animation": cutaway of the floor, foot landing, frame flexing
 
