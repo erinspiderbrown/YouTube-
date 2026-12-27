@@ -18,3 +18,10 @@ User brief: "the most fraudulent track in America gets shut down"; explain how t
 - "15-22 seconds slower everywhere else": unproven. Needs athlete-by-athlete BU vs best-elsewhere table (TFRRS / World Athletics). Championship finals are tactical, don't use them as the comparison.
 
 LetsRun and Athletic Business refuse automated reads. No FloTrack footage.
+
+## Time comparison (World Athletics season lists; in progress)
+- Source: worldathletics.org season top lists, all results, venue on every mark. `wa_pull.js` downloads, `bu_compare.py` compares each runner with themselves in the same season (Nov-Dec counts with the next year).
+- TFRRS blocks automated access and names Claude's bots in robots.txt: not used, don't work around it.
+- 2026 mile, men: 390 runners raced BU and elsewhere. Average BU time 2.65 s faster than their average elsewhere; best vs best 1.28 s faster. Women (301): 2.63 s and 1.04 s.
+- Dempsey (Seattle, oversized track) shows a BIGGER mile gap than BU (men 2.92 s best vs best). Must be stated.
+- Caveat: BU meets are paced and runners target them, so the gap is track + field + pacing, not the track alone.
