@@ -33,3 +33,8 @@ LetsRun and Athletic Business refuse automated reads. No FloTrack footage.
 - "Boston, MA (USA) (i)" with no track name may be BU (e.g. 26 Feb 2017), so those marks are excluded.
 - Other-indoor 5000s are often tactical championship finals: say so if the 18 s is used.
 - Don't say "none of them can repeat it anywhere else": Fisher, Young, Mills, Blanks, Robinson, Ahmed ran near or faster outdoors.
+
+## Season averages, 2025 + 2026 seasons (`season_compare_2025_26.txt`; n = runner-seasons, same runner, same season)
+BU average vs their average at OTHER INDOOR tracks (BU faster by): men mile 2.76 s (728), 3000 6.27 s (647), 5000 13.63 s (407); women mile 2.96 s (600), 3000 6.28 s (627), 5000 10.91 s (386).
+- Men's 5000, best vs best other indoor: 13.05 s, faster at BU 79% of the time. Against best ANYWHERE incl. outdoors: 1.81 s average, 0.13 s median (basically even). Women's 5000 vs anywhere: BU 2.18 s SLOWER.
+- Seattle's Dempsey (oversized) beats BU's gap in every event. Never say "no other indoor track": say "no other 200 m track" and check JDL (small positive in the 3000 only).
