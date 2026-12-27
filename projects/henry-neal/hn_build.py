@@ -265,7 +265,7 @@ def sub_words(src, ss, dur, end=None, fix=None):
     fix: [(old phrase, new phrase)] applied to consecutive words (whisper mishears), plus the global SUBFIX."""
     try: segs = json.load(open(f"{REAL}/{src}_words.json"))
     except FileNotFoundError: return []
-    lim = min(ss + dur, end + 0.15) if end else ss + dur
+    lim = min(ss + dur, end - 0.02) if end else ss + dur
     ws = [[w["w"].strip(), round(w["s"] - ss, 2), round(w["e"] - ss, 2)] for sg in segs for w in sg["words"]
           if w["s"] >= ss - 0.05 and w["s"] <= lim and w["w"].strip()]
     def norm(x): return "".join(c for c in x.lower() if c.isalnum())
