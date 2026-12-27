@@ -38,3 +38,8 @@ LetsRun and Athletic Business refuse automated reads. No FloTrack footage.
 BU average vs their average at OTHER INDOOR tracks (BU faster by): men mile 2.76 s (728), 3000 6.27 s (647), 5000 13.63 s (407); women mile 2.96 s (600), 3000 6.28 s (627), 5000 10.91 s (386).
 - Men's 5000, best vs best other indoor: 13.05 s, faster at BU 79% of the time. Against best ANYWHERE incl. outdoors: 1.81 s average, 0.13 s median (basically even). Women's 5000 vs anywhere: BU 2.18 s SLOWER.
 - Seattle's Dempsey (oversized) beats BU's gap in every event. Never say "no other indoor track": say "no other 200 m track" and check JDL (small positive in the 3000 only).
+
+## FINAL season averages, 2023-2026 (`season_compare_2023_26.txt`) - USE THESE in the script
+BU average vs own average at OTHER INDOOR tracks, same season (runner-seasons): men mile 2.58 s (1233), 3000 6.75 s (1069), 5000 13.76 s (756); women mile 2.94 s (1006), 3000 6.89 s (1078), 5000 10.84 s (678).
+- Men's 5000 best vs best other indoor: 13.72 s, faster at BU 80%. Best vs best outdoors: 1.07 s average, median 0.70 s slower at BU. Women's 5000 best vs best outdoors: 1.62 s slower at BU.
+- Dempsey still shows a bigger gap than BU in all six (best there vs best everywhere else).
