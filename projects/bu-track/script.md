@@ -6,7 +6,7 @@ Nico Young ran twelve fifty-seven for da five K on Boston University track in Ja
 > 12:57.14, BU, Jan 26, 2024 / 13:25.29, The Track at New Balance, Mar 8, 2024 (NCAA final, 1st). Source: World Athletics
 
 ## Part 2
-So what I did was go through World Athletics results for four seasons, da mile, da three K and da five K, men and women. And I ain't compare one runner to another runner, 'cause dat don't tell you nothin'. I compared each runner to theyself. What you average at B U, and what you average on every other indoor track dat same season. In da five K da men was almost fourteen seconds faster at B U. Da women was almost eleven. Same legs, same shoes, same winter, and da only thing I changed was da buildin'.
+So what I did was go through World Athletics results for four seasons, da mile, da three K and da five K, men and women. And I ain't compare one runner to another runner, 'cause dat don't tell you nothin'. I compared each runner to theyself. What you average at B U, and what you average on every other indoor track dat same season. In da five K da men was almost fourteen seconds faster at B U. Da women was almost eleven. Same legs, same winter, and da only thing I changed was da buildin'.
 > Men 13.8 s (756 runner-seasons), women 10.8 s (678), 2023-2026. Source: World Athletics results, our own comparison
 > MID-ROLL HERE (end of Part 2, under 2:00)
 
@@ -16,7 +16,7 @@ Boston University opened dis track back in two thousand and two, and if you just
 > Labelled "Animation": cutaway of the floor, foot landing, frame flexing
 
 ## Part 4
-And dis ain't no new idea neither. Back in da seventies a couple of scientists at Harvard, right across da river, figured out you could tune a track to da human leg. If da floor too hard you wastin' energy, and if it's too soft you runnin' in sand, but it's a spot in da middle where da floor give you somethin' back. So dey built one. And da Harvard runners got about three percent faster at home, and da teams dat came to visit got about two percent faster, just from bein' in da buildin'. Two percent don't sound like nothin' 'til you put it on a thirteen minute five K, and now you talkin' about fifteen seconds.
+And dis ain't no new idea neither. Back in da seventies a couple of scientists at Harvard, right up da road, figured out you could tune a track to da human leg. If da floor too hard you wastin' energy, and if it's too soft you runnin' in sand, but it's a spot in da middle where da floor give you somethin' back. So dey built one. And da Harvard runners got about three percent faster at home, and da teams dat came to visit got about two percent faster, just from bein' in da buildin'. Two percent don't sound like nothin' 'til you put it on a thirteen minute five K, and now you talkin' about fifteen seconds.
 > Harvard tuned track, McMahon and Greene. 3% home / 2% visitors (via Geoff Burns)
 > 2% of 13:00 = 15.6 s (our math). Harvard's track, not BU's
 
@@ -38,7 +38,7 @@ Now somebody already typin' in da comments dat it's da pacers and da competition
 > Fisher 12:44.09 (Feb 14, 2025) / 12:46.96 (2022). Young 12:45.27 outdoors (June 2025)
 
 ## Part 9
-So I ran da same test on da other busy tracks. I took da best five K a man ran on dat track, and put it next to da best he ran anywhere else dat season. At New Balance, right there in Boston, brand new, banked, built to be fast, dey was ten seconds slower. Virginia Beach, thirteen seconds slower. Da Armory in New York, da most famous indoor track in da country, about three seconds slower. B U da one dat come out on da other side. And when you put a man best B U time up against his best on any other indoor track, B U win eighty percent of da time. Seattle got a track dat show a big gap too, I ain't gon' hide it, but dat track oversized, it's way bigger than two hundred meters, so everybody already know what dat is. So name me another two hundred meter track in America where dese guys run like dis. I looked, and I ain't find it.
+So I ran da same test on da other busy tracks. I took da best five K a man ran on dat track, and put it next to da best he ran anywhere else dat season. At New Balance, right there in Boston, a newer track dat was built to be fast, dey was ten seconds slower. Virginia Beach, thirteen seconds slower. Da Armory in New York, da most famous indoor track in da country, about three seconds slower. B U da one dat come out on da other side. And when you put a man best B U time up against his best on any other indoor track, B U win eighty percent of da time. Seattle got a track dat show a big gap too, I ain't gon' hide it, but dat track oversized, it's way bigger than two hundred meters, so everybody already know what dat is. So name me another two hundred meter track in America where dese guys run like dis. I looked, and I ain't find it.
 > Men's 5000, best there vs best elsewhere, 2023-26: New Balance -10.6 s, Virginia Beach -13.4 s, Armory -2.9 s, BU +1.2 s. Vs other indoor tracks only: faster at BU 80%, by 13.7 s
 > THE LINE on screen, bars open: "Name me another 200 meter track in America where these guys run like this."
 
