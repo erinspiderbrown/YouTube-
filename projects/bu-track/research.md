@@ -1,0 +1,20 @@
+# BU track video: research (27 Dec 2026)
+User brief: "the most fraudulent track in America gets shut down"; explain how the track is built, the science, inflated mile/3k/5k times, pros and college athletes who only run fast there.
+
+## Confirmed
+- World Athletics, 2027 Worlds: times from 200 m+ races on short (200 m) tracks can't meet entry standards; still count for world rankings; oversized tracks still count (Citius 26 May 2026; Yahoo/FloSports 2 Dec 2026). Rule covers EVERY 200 m track, doesn't name BU. "Clearly aimed at BU's magic track" is Citius's opinion.
+- BU opener meet info (Dec 2024 PDF): "In 2023, 56% of NCAA Indoor Qualifying performances in the Mile, 3k, and 5k occurred at Boston University home meets, including all 16 men's qualifiers in the 5000m."
+- 2026 NCAA indoor: 53 of 96 qualifiers in mile/3k/5k (55.2%) ran the mark at BU; men's 3k 14 of 16 (golobos.com 3 Dec 2026).
+- BU opener 5 Dec 2026: 18 men under 13:30 (FloTrack). Meet went ahead; the track is open.
+- Track: 200 m, 6 lanes, wood frame + rubber-coated plywood, asymmetric bank up to 18 deg, opened 2002 (BU Today 2023). BU coach Gabe Sanders: "We've been accused, formally, of having an illegal track"; he answered with NCAA certification paperwork.
+- Harvard tuned track (McMahon & Greene): home runners ~3% faster, visitors ~2% (via Geoff Burns 2022; also had a ~10 deg bank).
+- Burns guess: BU worth ~2.5 s in the mile vs steel-framed track, self-described "napkin" speculation.
+- Fisher 12:44.09 at BU 14 Feb 2025; outdoor best then 12:46.96, only 2.87 s apart.
+- NCAA 2026-27 criteria p.4 (updated 10/06/2026): D-I ended altitude and track-size conversions; only banked tracks over 220 yards excluded. BU raw times STILL COUNT.
+
+## Not true / not found
+- WA calling BU fraudulent: not found. Track shut down: no. NCAA rejecting BU times: no, the rule book says otherwise.
+- "BU track is two meters short" = LetsRun April Fools, 1 Apr 2025. NEVER use.
+- "15-22 seconds slower everywhere else": unproven. Needs athlete-by-athlete BU vs best-elsewhere table (TFRRS / World Athletics). Championship finals are tactical, don't use them as the comparison.
+
+LetsRun and Athletic Business refuse automated reads. No FloTrack footage.
