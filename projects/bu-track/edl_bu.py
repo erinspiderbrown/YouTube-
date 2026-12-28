@@ -28,7 +28,7 @@ B={
  "01a":[("START",N1,8,dict(slow=.6,hold=1)),("6 weeks later",N2,5,SL),("running for a national",N2,60,SL),("thats 28 seconds","obj_clock_b",2,{}),("and he aint even","obj_clock_a",3,{})],
  "01b":[("START",N2,165,SL),("but when i seen",KE,311,{}),("i went and pulled",BV,216,{}),("cause i been saying",BV,234,{}),("and i wanted to see",BV,109,{})],
  "02a":[("START","obj_notebook",7,{}),("the mile the",F5,92,{}),("and i aint compare",F3,160,{}),("i compared each","anim_two",.3,{})],
- "02b":[("START",KE,283,{}),("and what you average",F3,232,{}),("in the 5k the men","obj_notebook",3,{}),("the women was",BV,24.5,SL),("same legs","anim_two",3.5,{}),("and the only thing",BV,0.5,{})],
+ "02b":[("START",KE,283,{}),("and what you average",F3,232,{}),("in the 5k the men","obj_notebook",3,{}),("the women was",BV,24.5,SL),("same legs","anim_two",3.5,{}),("and the only thing",BV,2.15,{"slow":0.68})],
  "03a":[("START",BV,3,{}),("and if you just walked",BV,6,{}),("its 200 meters",BV,195,{}),("but look at what",BV,192,SL),("its rubber on top","obj_layers",0,{}),("so when you put","anim_floor",0,dict(slow=.75,hold=1))],
  "03b":[("START",BV,157,{}),("so you dont gotta",BV,105.5,{}),("think about how","obj_lapcounter",0,{}),("so you hitting 50",F5,114.5,{}),("and every 1",F5,121,{})],
  "04a":[("START","obj_lab",0,{}),("figured out you could","anim_floor",4,dict(slow=.7,hold=1)),("if the floor too hard","obj_flatgym",0,{}),("and if its too soft","obj_layers",7,{}),("but its a spot","anim_floor",2.4,dict(slow=.7,hold=1))],
