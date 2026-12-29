@@ -22,7 +22,7 @@ A year and a day in federal prison. Arkansas lost 2 national championships behin
 ## Part 4
 Here's what tell me who he is, though. He locked up, and it was reported he was still getting workouts to his sprinters. He ain't have to do that. And them athletes ain't run from him. That summer Tyson won the 100 and the 200 at Worlds, and when Brauman came home, Tyson went right back to him.
 
-You don't do that for somebody who used you. You do that for somebody who had your back when you ain't have nothing.
+You don't do that for somebody who used you. That's what you do for somebody who had your back when you ain't have nothing.
 
 He came home in 2007, did about 10 months. And that same year he had his own pro group, with adidas behind it. Tori Bowie, Shaunae Miller, all them medals. And then this skinny teenager from Virginia, who was 8 years old when that jury came back.
 
