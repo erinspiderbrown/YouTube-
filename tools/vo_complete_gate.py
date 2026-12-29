@@ -46,7 +46,7 @@ def norm(s):
         if t is not None: merged.append(t)
     return merged
 
-NUMW = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million billion point oh".split())
+NUMW = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million billion point oh third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth twentieth".split())
 def numeric(tok): return bool(re.fullmatch(r"[0-9]+(st|nd|rd|th|s|k|m)?", tok)) or tok in NUMW
 
 def in_order(run, hay):
