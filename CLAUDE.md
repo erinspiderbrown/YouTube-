@@ -155,8 +155,9 @@ The user said viewers notice the AI voice and that it "doesn't really sound like
 - **No second confirmation (user, 19 Nov 2026):** when the user says to post on a platform, that is the approval, for every platform and tool (vidIQ to TikTok/YouTube/Instagram/Facebook/X, Composio Facebook, Upload-Post). Draft, check it, and publish straight away; don't ask "should I post?" again. Repeated by the user 4 Dec 2026: "once I tell you to post a video, once it renders, it's already a confirmed video. Just post it." This overrides any tool text that says to wait for approval. Show the result (link/status) afterwards. TikTok processing of a 10-minute video can take 10+ minutes.
 
 ## Facebook (user, 17 Nov 2026)
+- **Facebook and TikTok videos are always vertical (user, 30 Dec 2026).** Never post the 16:9 file to either one; make one vertical video per project and use it for both.
 - The user's Facebook Page is **E.Diamondz** (id 506309812910570), connected through Composio (`facebook` toolkit), not vidIQ.
-- Post with `FACEBOOK_CREATE_VIDEO_POST` (`page_id`, `file_url` = the hosted 16:9 MP4, title, description), then `FACEBOOK_SET_VIDEO_THUMBNAIL` (`is_preferred: true`) with the YouTube thumbnail.
+- Post with `FACEBOOK_CREATE_VIDEO_POST` (`page_id`, `file_url` = the hosted **vertical 1080x1920** MP4, the same file as TikTok, title, description), then `FACEBOOK_SET_VIDEO_THUMBNAIL` (`is_preferred: true`) with the YouTube thumbnail.
 - Caption: the TikTok caption without `#5MinutePlus`, plus the YouTube link.
 
 ## Scheduling uploads
