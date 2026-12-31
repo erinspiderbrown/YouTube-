@@ -7,7 +7,7 @@ TAGS={"hl25":AA,"hl26":AA,"fan25":"Maurie Plant Meet, 2025","mpm25":AA+", 2025",
  "jcarlos":"John Carlos","howie":"The Howie Games","min60":"60 Minutes","statue":"Peter Norman statue, Lakeside Stadium","lab":"File: anti-doping lab (AP)","sample":"File: sample collection (ITIA)"}
 for k in "photo asst agent medal find date meet".split(): TAGS["rc_p_"+k]="athletics.org.au"
 for k in "quote att let four".split(): TAGS["rc_p_"+k]="Indymedia Australia, quoting the Senate report and ABC Four Corners"
-for k in "rtgold rtnamed cathy".split(): TAGS["rc_p_"+k]="Runner's Tribe"
+for k in "rtgold rtnamed cathy poster poster2".split(): TAGS["rc_p_"+k]="Runner's Tribe"
 TAGS["rc_p_flem"]="The Canberra Times, 2023"; TAGS["rc_p_board"]=AA+", 2026"; TAGS["rc_p_res25"]=AA+", 2025"; TAGS["rc_p_pod"]=N730; TAGS["rc_p_msg"]="Facebook message to me"
 for k in "s_plant s_norman s_freeman bib report".split(): TAGS["rc_o_"+k]="Illustration"
 for k in "bottle chair room medal hand flush shelf phone javelin locker stall empty letter board hall files kit podium cash spikes".split(): TAGS["rc_o_"+k]=REC
@@ -21,7 +21,7 @@ def L(part,src,a,b,nm,en,**o):
     o.setdefault("raw",1); o["en"]=en
     if nm: o["name"]=(nm[0],nm[1],nm[2] if len(nm)>2 else "")
     return (("^",part),src,a,b,TAGS[src],o)
-PRE_SB=("hl25",96.35,103.9,AA+", 2025",dict(vsrc="norm26",vss=11.0,cuts=[(1.7,5.6,"rc_p_rtgold",0,"")],fin=.06,fout=.2,en=[(96.5,"Tremendous atmosphere."),(98.1,"Maurie himself, Maurie Plant, this meet's named after,"),(100.9,"would be beside himself."),(102.3,"It's back to the glory days.")]))
+PRE_SB=("hl25",96.35,103.9,AA+", 2025",dict(vsrc="norm26",vss=11.0,cuts=[(1.7,5.6,"rc_p_poster",0,"")],fin=.06,fout=.2,en=[(96.5,"Tremendous atmosphere."),(98.1,"Maurie himself, Maurie Plant, this meet's named after,"),(100.9,"would be beside himself."),(102.3,"It's back to the glory days.")]))
 SB_LIST=[
  L("02a","hl25",10.0,17.95,None,[(10.1,"The conclusion of the summer series,"),(12.8,"and we've got a sellout crowd for the Maurie Plant"),(15.1,"Continental Tour Gold meeting.")],vsrc="hl26",vss=8.5,cuts=[(0,4.4,"hl25",10.0,"")]),
  L("06d","acc13",82.6,97.6,("Jason Clare","Justice Minister, on drugs in pro sport, 2013"),[(82.8,"The findings indicate that drugs are being facilitated"),(88.3,"by sports scientists, coaches, support staff,"),(93.6,"as well as doctors and pharmacists.")],cuts=[(5.2,8.6,"lab",16.0,cr(.80,.0,.2))]),
@@ -45,7 +45,7 @@ B={
  "04a":[("START","rc_o_report",0,{}),("and the senators put","rc_p_quote",3.2,{}),("they called it","rc_p_att",0,{}),("you wanna hear","rc_p_photo",2.6,{}),("he said he took","rc_a_flush",1.0,H)],
  "04b":[("START","rc_a_hand",3.4,H),("and then i flushed","rc_a_flush",4.4,H),("brother why was you","rc_o_empty",0,{})],
  "05a":[("START","rc_o_locker",4,{}),("you'd figure","rc_o_board",0,{}),("jane got an","h94",745.3,dict(hold=1,slow=.7)),("they made an agreement","rc_p_let",0,{}),("letter said he","rc_p_let",4.3,{})],
- "05b":[("START","rc_p_rtgold",0,{}),("he was an agent","rc_p_agent",0,{}),("he was in the room","hl25",26,H)],
+ "05b":[("START","rc_p_poster2",0,{}),("he was an agent","rc_p_agent",0,{}),("he was in the room","hl25",26,H)],
  "05b2":[("START","rc_o_medal",0,{}),("and in 2006","rc_p_medal",.1,{}),("he tried to get","rc_o_empty",5,{}),("went and made","rc_p_medal",6,{})],
  "05c":[("START","rc_o_chair",2,{}),("he called the whole","rc_p_four",.3,{}),("27 years to come","rc_o_chair",7,{})],
  "06a":[("START","sample",83.6,H),("that's my opinion","lab",27.5,H)],
