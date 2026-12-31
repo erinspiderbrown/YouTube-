@@ -44,7 +44,7 @@ def subs(t, dur, words, size=42, y=975):
     lines, cur = [], []
     for w in words:
         cur.append(w); n = sum(len(x[0]) + 1 for x in cur)
-        if n >= 46 or (w[0].endswith((".", "?", "!", ",")) and n >= 22): lines.append(cur); cur = []
+        if n >= 46 or (len(w[0]) > 3 and w[0][-1] in ".?!") or (w[0].endswith((".", "?", "!", ",")) and n >= 22): lines.append(cur); cur = []
     if cur: lines.append(cur)
     act = None
     for i, ln in enumerate(lines):

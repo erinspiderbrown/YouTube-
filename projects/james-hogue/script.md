@@ -14,35 +14,31 @@ Structure: the 1991 police interview tape. Each of the detective's questions ope
 
 **02b** He ran two years at Wyoming. Den he went to college in Texas, got caught stealin' a bike frame, and dropped out one semester short of finishin'.
 
-**02c** So it's nineteen eighty-five, he in his mid twenties, and he walk up in Palo Alto High School in California and sign up for class. Sixteen years old. Orphan. Say his name Jay Huntsman.
+**02c** So it's nineteen eighty-five, he in his mid twenties, and he walk up in Palo Alto High School in California and sign up for class. Say he sixteen years old, he a orphan, and his name Jay Huntsman.
 
 [CLIP C: Jesse Moss: "He told us his name was Jay Huntsman, and that he'd grown up on a commune in Nevada, and we believed him."]
 
 **03a** Da English teacher could see da shadow of a beard on him. She felt rude for even thinkin' it. And da school hadn't cleared him to compete, so his coach let him jump in da big Stanford race wit his jersey flipped inside out, long as he ain't cross da line.
 
-**03b** Dis him in dat race. He was a few steps from beatin' everybody, and he just peeled off da course and disappeared. Well, now da newspaper want to know who dis kid is. One reporter went and pulled da birth records.
+**03b** He was a few steps from beatin' everybody, and he just peeled off da course and disappeared. Well, now da newspaper want to know who dis kid is. One reporter went and pulled da birth records.
 
 **03c** Jay Huntsman was a real person. He was a baby, and he died a couple days after he was born. Da parents was still alive, and dey had to get a phone call about it. Dat part ain't funny to me at all.
 
-**03d** James left town. He popped up in a ski town in Colorado callin' hisself Doctor Hogue, wit a Stanford degree he ain't have, teachin' at a trainin' camp next to real pro athletes. Dat lasted 'til somebody from Texas knew his face.
+**03d** James left town. He popped up in a ski town in Colorado callin' hisself Doctor Hoag, wit a Stanford degree he ain't have, teachin' at a trainin' camp next to real pro athletes. Dat lasted 'til somebody from Texas knew his face.
 
 [CLIP D: "Under what name did you make application at Princeton?" / "I made it under Alexi Santana."]
 
 **04a** Alexi Santana was seventeen. Never been to school a day in his life. He was a cowboy out in Utah, sleepin' outside, readin' philosophy under da stars, and his horse was named Good Enough.
 
-**04b** Princeton ate dat up. But dey ain't just take his word. Dey made him sit down for da S A T, and he got a fourteen ten. Dey asked da boy for proof he could run, and he mailed in newspaper clippings. Dem races was real. It was just a grown man in 'em, beatin' teenagers for da trophy.
+**04b** Princeton ate dat up. But dey ain't just take his word. Dey made him sit down for da S A T, and he got a fourteen ten. Dey asked da boy for proof he could run, and he mailed in newspaper clippings. Da times in 'em was real. It was just a grown man runnin' 'em, beatin' teenagers for da trophy.
 
 **04c** Da Princeton coach had just ran da Olympic team four years before dat, and he said, off dem times, dis was da best distance runner he ever recruited.
 
 **04d** Now while dat letter was in da mail, James was fixin' bikes out of a storage shed in Utah. One of his customers looked up at da wall and counted five frames of a bike dat's so rare, nobody got five. Dey was stolen. About twenty thousand dollars worth, from a friend dat let him stay at his house.
 
-**04e** So da police go in dat shed. Dey find da bikes, burglary tools, a pile of empty Rolex cases, and college applications. Da name Alexi Santana was all over da place. And ain't nobody call da colleges.
+**04e** So da police go in dat shed. Dey find da bikes, burglary tools, a pile of empty Rolex cases, and college applications. Da name Alexi Santana was all over da place. And ain't nobody call da colleges. He got arrested in March. Princeton said yes in April. In May he went to prison.
 
-**04f** He got arrested in March. Princeton said yes in April. In May he went to prison.
-
-**05a** You got into da Ivy League and you sittin' in da Utah State Prison. James wrote 'em a letter. He said his mama was dyin' of leukemia overseas, and could dey please hold his spot for a year. And Princeton said okay.
-
-**05b** He got paroled in March of eighty-nine. By summer he was on campus.
+**05a** You got into da Ivy League and you sittin' in da Utah State Prison. James wrote 'em a letter. He said his mama was dyin' of leukemia overseas, and could dey please hold his spot for a year. And Princeton said okay. He got paroled in March of eighty-nine. By summer he was on campus.
 
 [CLIP E: "Where did you obtain that name?" / "I made that name up."]
 
@@ -54,9 +50,7 @@ Structure: the 1991 police interview tape. Each of the detective's questions ope
 
 **07a** Den come February sixteenth, nineteen ninety-one. Princeton, Harvard and Yale all at one track meet. And it's a senior from Yale standin' dere named Renee. Six years before dat, she was a junior at Palo Alto High.
 
-**07b** She said she'd never forget dat face and dat bowl haircut. She walked right up on him. He looked at her and ain't recognize her. She wanted to scream at him, and she held it. She went and called her old coach instead.
-
-**07c** Da coach called a reporter. Da reporter called Princeton. Ten days later dey was in his geology class.
+**07b** She said she'd never forget dat face and dat bowl haircut. She walked right up on him. He looked at her and ain't recognize her. She wanted to scream at him, and she held it. She went and called her old coach instead. Da coach called a reporter. Da reporter called Princeton. Ten days later dey was in his geology class.
 
 [CLIP F: NJN anchor: "The 31-year-old parole violator who changed his name, wrote himself an exotic resume and gained admission to Princeton University was arraigned today on a number of charges including theft." / Spokesman: "We've been fooled, certainly."]
 
@@ -72,11 +66,11 @@ Structure: the 1991 police interview tape. Each of the detective's questions ope
 
 **09c** Da officer knock. A voice say, I'll be dere in just a minute. Den he went out da window. Fifty-six years old and gone in da woods. Next mornin' dey came back and da house was empty, and he had swept da floor.
 
-**09d** Six weeks later he up dere diggin' a new one. Dey put his picture in da paper, and dat same day somebody spot him on a computer in da library basement. Officer ask is he James Hogue. He say no, my name David Bee.
+**09d** Six weeks later he up dere diggin' a new one. Dey put his picture in da paper, and dat same day somebody spot him on a computer in da library basement. Officer ask is he James Hoag. He say no, my name David Bee.
 
 **10a** Da judge told him, you a very consistent thief, but you a very bad thief, 'cause you get caught a lot. He gave him six years. James did about two. And after all dat, da next time police wrote him up in Aspen, he was sixty-one, and it look like he was livin' in his truck, wit a cord runnin' to somebody apartment buildin'. Dat's da last time I could find him in da news.
 
-**10b** So go back to da tape, 'cause it's one more question on it.
+**10b** So go back to dat police tape from da beginnin', 'cause da detective had one more question for him, and dis da one I keep playin' back.
 
 [CLIP G: "For what purpose?" / "Because I wanted to start all over again, without any burdens of my past."]
 

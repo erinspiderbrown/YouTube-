@@ -548,6 +548,7 @@ def sfx_plan(shots, ov):
     for t, nm, g, pri, grp in cand:
         if t < 0 or any(abs(t - u) < 1.6 for u, *_ in kept): continue
         if grp == "w" and any(abs(t - u) < 7.0 for u, _, _, _, gg in kept if gg == "w"): continue
+        if grp == "p" and any(abs(t - u) < 38.0 for u, _, _, _, gg in kept if gg == "p"): continue   # not a rustle on every page
         if pri < 9 and any(abs(t - u) < 8.0 for u, nn, *_ in kept if nn == nm): continue   # same kind of sound never within 8 s
         kept.append((t, nm, g, pri, grp))
     kept.sort(); out = []; idx = {}; last = None

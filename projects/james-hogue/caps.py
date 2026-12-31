@@ -1,7 +1,7 @@
 """Captions + chapters on the final timeline (VO words shifted by the soundbite gaps, clip words from the on-screen subtitles, +mid-roll)."""
 import json,sys,subprocess,re
-import ks_build as M
-MR_T,MR=float(sys.argv[1]),23.2
+import hg_build as M
+MR_T,MR=float(sys.argv[1]),557/24
 M.TL()   # fills SOUNDBITES so FT() knows the gaps
 adj=lambda t:t+(MR if t>=MR_T-.05 else 0)
 W=[dict(w=w["w"],s=adj(M.FT(w["s"])),e=adj(M.FT(w["s"]))+w["e"]-w["s"]) for w in M.WORDS]
@@ -38,4 +38,4 @@ def ts(x): m=int(round(x*1000)); return f"{m//3600000:02d}:{m//60000%60:02d}:{m/
 for i,(a,b,t) in enumerate(cues):
     if i+1<len(cues): b=min(b,cues[i+1][0]-.02)
     out.append(f"{i+1}\n{ts(a)} --> {ts(max(b,a+.3))}\n{t}\n")
-open("captions_ks.srt","w").write("\n".join(out)); print(len(cues))
+open("captions_hg.srt","w").write("\n".join(out)); print(len(cues))
