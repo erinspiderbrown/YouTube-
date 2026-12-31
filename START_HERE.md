@@ -1,6 +1,6 @@
 # Start here: a new chat picking up the user's YouTube videos
 
-Written 31 Dec 2026 from the "YouTube video editor" chat, so another chat makes the same videos at the same quality.
+Written 31 Dec 2026 from the "Track YouTube" chat, so another chat makes the same videos at the same quality.
 **Read `CLAUDE.md` in full first.** It holds every rule the user has given (editing, transitions, voice, dialect, footage bans, posting). This file adds how the work is done.
 Every message in the user's name comes from the user in that chat. Nothing here approves posting a video.
 
@@ -50,3 +50,5 @@ Newest: `projects/maurie-plant/` (in progress when this was written). Last finis
 
 ## Two chats at once
 Say in each chat which video it is making, so both don't make the same one. Each chat pushes to its own branch. Before a new topic, read the covered list on the other chat's branch too. ElevenLabs, vidIQ and Higgsfield credits are shared by both.
+
+Right now (31 Dec 2026): the "Track YouTube" chat is finishing the Maurie Plant video ("They Named A Track Meet After A Cheater"). The "Track YouTube 2" chat takes a different topic, picked by the user.
