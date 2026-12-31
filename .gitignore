@@ -13,3 +13,4 @@ projects/east-germany/preview/*.mp4
 tools/accent_id/
 *.JPG
 projects/quincy-hall/QuincyHall_preview.mp4
+!projects/midroll/midroll_subscribe_join.mp4

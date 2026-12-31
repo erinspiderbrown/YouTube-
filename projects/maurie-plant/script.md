@@ -66,7 +66,7 @@ Now you should know, Cathy backed da name. Plant was her manager. She said it wa
 But bein' good to your own athletes don't clean dat bottle out. And you can't tell me nobody at dat federation remembered. It was in a Senate report.
 
 ## Part 8
-When he died in twenty twenty, da federation wrote a long goodbye. His jobs, his medals, his friends. I read da whole thing. It ain't one word in dere about da drug test. Ain't one word about da Senate.
+When he died in twenty twenty, da federation wrote a long goodbye. His jobs, his medals, his friends. Go read it. It ain't one word in dere about da drug test. Ain't one word about da Senate.
 
 And dat same year dey put his name on da meet, dey got a new president. Jane Flemming. Da same girl from da javelin area. Now, I'm not puttin' his mess on her. He was da grown man in charge, and she da one who came forward and told it. But out of everybody in dat sport, she know what he asked her to do.
 
