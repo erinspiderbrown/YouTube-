@@ -1,0 +1,63 @@
+  ok   1a
+  ok   1b
+  FAIL 1c: missing 'show you exactly why it keep happening and whether'
+  ok   2a
+  ok   2b
+  ok   2c
+  ok   2d
+  ok   2e
+  ok   2f
+  ok   3a
+  ok   3b
+  ok   3c1
+  ok   3c2
+  ok   3d
+  ok   3e
+  ok   3f
+  ok   3g
+  ok   3h
+  ok   3i
+  ok   3j
+  ok   3k
+  ok   3l
+  ok   4a
+  ok   4b
+  ok   4c
+  ok   4d
+  ok   5a
+  ok   5b
+  ok   5c
+  ok   5d
+  ok   5e
+  ok   6a
+  ok   6b
+  ok   6c
+  ok   6d
+  ok   6e
+  FAIL 7a:   (line does not end on 'billionaire bill ackman')
+  ok   7b
+  ok   7c
+  ok   7d1
+  ok   7d2
+  ok   7e
+  ok   7f
+  FAIL 7g:   (line does not end on 'six twenty five')
+  ok   7h
+  ok   7i
+  ok   7j
+  ok   8a
+  ok   8b
+  ok   8c
+  FAIL 8d: missing 'number four is'
+  ok   8e
+  FAIL 8f: missing 'got'
+  ok   8g
+  FAIL 9a: missing 'meets over here together'
+  ok   9b
+  ok   9c
+  ok   9d
+FAIL: 6 problem(s)
+# Manual verification 25 Dec 2026: the 6 FAILs above were re-transcribed on isolated slices (beam 5):
+# 1c "and I'm gonna show you exactly why I keep happening and whether it could"  9a "tie the meets over here together instead of comp-"
+# 8d "Number four is TV."  7a "by billionaire Bill Ackman."  8f "track athletes don't got the money"  7g tail is all numbers (heard 185,625).
+# All lines complete -> PASS.

@@ -1,0 +1,105 @@
+
+##### m_mile: 2733 results down to 3:56.00; top 100 at BU
+ 1 Yared NUGUSE               USA BU 3:47.22 2025-03-02 | else 3:43.97  -3.25 2023-09-16 Hayward Field, Eugene, OR (USA)        | indoor 3:46.63  -0.59 Armory Track&Field Center,
+ 2 Ethan STRAND               USA BU 3:48.32 2025-02-01 | else 3:46.97  -1.35 2026-07-04 Hayward Field, Eugene, OR (USA)        | indoor none listed
+ 3 Josh KERR                  GBR BU 3:48.87 2022-02-27 | else 3:42.66  -6.21 2026-07-18 Olympic Stadium, London (GBR)          | indoor 3:52.27  +3.40 Armory Track&Field Center,
+ 4 Sam RUTHE                  NZL BU 3:48.88 2026-01-31 | else 3:52.46  +3.58 2026-02-14 JDL Fast Track, Winston Salem, NC (USA | indoor 3:52.46  +3.58 JDL Fast Track, Winston Sa
+ 5 Robert FARKEN              GER BU 3:49.45 2025-02-01 | else 3:46.82  -2.63 2026-07-18 Olympic Stadium, London (GBR)          | indoor 3:49.93  +0.48 Armory Track&Field Center,
+ 6 Adam FOGG                  GBR BU 3:49.85 2025-02-01 | else 3:49.62  -0.23 2024-02-11 Armory Track&Field Center, New York, N | indoor 3:49.62  -0.23 Armory Track&Field Center,
+ 7 Pieter SISK                BEL BU 3:50.31 2026-01-31 | else none under 3:56.00                                           | indoor none listed
+ 8 Wes PORTER                 USA BU 3:50.37 2026-02-13 | else 3:51.76  +1.39 2026-06-16 Mestský Stadion, Ostrava (CZE)         | indoor 3:54.52  +4.15 Armory Track&Field Center,
+ 9 Amos BARTELSMEYER          GER BU 3:50.45 2023-02-11 | else 3:53.33  +2.88 2019-07-21 Olympic Stadium, London (GBR)          | indoor 3:55.32  +4.87 Seattle, WA (USA) (i)
+10 Anass ESSAYI               MAR BU 3:50.46 2023-02-11 | else 3:49.16  -1.30 2025-06-12 Bislett Stadion, Oslo (NOR)            | indoor none listed
+11 Oliver HOARE               AUS BU 3:50.77 2025-03-02 | else 3:47.48  -3.29 2022-06-16 Bislett Stadion, Oslo (NOR)            | indoor 3:50.83  +0.06 Armory Track&Field Center,
+12 Davis BOVE                 USA BU 3:51.08 2026-01-31 | else 3:51.42  +0.34 2026-07-03 Hayward Field, Eugene, OR (USA)        | indoor none listed
+13 Luke HOUSER                USA BU 3:51.14 2025-03-02 | else 3:51.73  +0.59 2024-01-27 Dempsey Indoor, Seattle, WA (USA) (i)  | indoor 3:51.73  +0.59 Dempsey Indoor, Seattle, W
+14 Geordie BEAMISH            NZL BU 3:51.22 2023-02-26 | else 3:49.09  -2.13 2024-05-25 Hayward Field, Eugene, OR (USA)        | indoor 3:55.14  +3.92 Ocean Breeze Athl. Complex
+15 Samuel PRAKEL              USA BU 3:51.25 2023-02-26 | else 3:49.63  -1.62 2026-07-18 Olympic Stadium, London (GBR)          | indoor 3:51.28  +0.03 Dempsey Indoor, Seattle, W
+16 Aaron AHL                  CAN BU 3:51.33 2026-02-13 | else none under 3:56.00                                           | indoor none listed
+17 Foster MALLECK             CAN BU 3:51.39 2026-01-31 | else 3:54.13  +2.74 2025-06-22 Alumni Stadium, London (CAN)           | indoor 3:54.42  +3.03 Virginia Beach Sports Cent
+18 Johnathan RENIEWICKI       USA BU 3:51.72 2024-02-10 | else 3:52.08  +0.36 2026-09-05 University of Stirling Track, Stirling | indoor none listed
+19 Samuel TANNER              NZL BU 3:51.85 2025-02-21 | else 3:49.51  -2.34 2023-09-16 Hayward Field, Eugene, OR (USA)        | indoor 3:51.70  -0.15 Armory Track&Field Center,
+20 Jack ANSTEY                AUS BU 3:51.97 2025-03-02 | else 3:51.51  -0.46 2024-03-02 Armory Track&Field Center, New York, N | indoor 3:51.51  -0.46 Armory Track&Field Center,
+21 Craig ENGELS               USA BU 3:52.05 2024-02-10 | else 3:51.60  -0.45 2019-06-30 Cobb Track and Angell Field, Palo Alto | indoor 3:54.18  +2.13 New York, NY (USA) (i)
+22 Vincent CIATTEI            USA BU 3:52.07 2024-02-03 | else 3:48.34  -3.73 2026-07-04 Hayward Field, Eugene, OR (USA)        | indoor 3:50.56  -1.51 Armory Track&Field Center,
+23 Benjamin ALLEN             USA BU 3:52.08 2026-02-13 | else 3:52.71  +0.63 2024-03-02 Armory Track&Field Center, New York, N | indoor 3:52.71  +0.63 Armory Track&Field Center,
+24 Colin SAHLMAN              USA BU 3:52.30 2026-02-13 | else 3:55.66  +3.36 2026-01-31 Liberty Indoor Complex, Lynchburg, VA  | indoor 3:55.66  +3.36 Liberty Indoor Complex, Ly
+25 Thomas RATCLIFFE           USA BU 3:52.30 2026-02-13 | else 3:52.27  -0.03 2026-01-30 Dempsey Indoor, Seattle, WA (USA) (i)  | indoor 3:52.27  -0.03 Dempsey Indoor, Seattle, W
+26 Elliott COOK               USA BU 3:52.32 2026-02-13 | else 3:53.57  +1.25 2026-01-31 Randal Tyson Indoor Center, Fayettevil | indoor 3:53.57  +1.25 Randal Tyson Indoor Center
+27 Eric HOLT                  USA BU 3:52.35 2024-02-10 | else 3:51.46  -0.89 2024-04-27 Franklin Field, Philadelphia, PA (USA) | indoor 3:52.60  +0.25 Armory Track&Field Center,
+28 Kieran LUMB                CAN BU 3:52.39 2025-02-21 | else 3:51.89  -0.50 2025-02-15 Dempsey Indoor, Seattle, WA (USA) (i)  | indoor 3:51.89  -0.50 Dempsey Indoor, Seattle, W
+29 Abel TEFFRA                USA BU 3:52.44 2025-02-08 | else 3:51.13  -1.31 2026-07-03 Hayward Field, Eugene, OR (USA)        | indoor 3:53.60  +1.16 Virginia Beach Sports Cent
+30 Pierre-Antoine ATTIOGBE    FRA BU 3:52.44 2026-02-13 | else 3:55.77  +3.33 2026-01-24 Armory Track&Field Center, New York, N | indoor 3:55.77  +3.33 Armory Track&Field Center,
+31 Henry WYNNE                USA BU 3:52.51 2023-02-26 | else 3:52.62  +0.11 2024-02-23 Dempsey Indoor, Seattle, WA (USA) (i)  | indoor 3:52.62  +0.11 Dempsey Indoor, Seattle, W
+32 Cameron PROCEVIAT          CAN BU 3:52.54 2022-02-27 | else none under 3:56.00                                           | indoor none listed
+33 Cooper TEARE               USA BU 3:52.56 2023-02-26 | else 3:50.17  -2.39 2022-02-11 Gately Indoor TF Center, Chicago, IL ( | indoor 3:50.17  -2.39 Gately Indoor TF Center, C
+34 Eduardo HERRERA            USA BU 3:52.58 2023-02-26 | else 3:54.12  +1.54 2026-02-14 JDL Fast Track, Winston Salem, NC (USA | indoor 3:54.12  +1.54 JDL Fast Track, Winston Sa
+35 Josh HOEY                  USA BU 3:52.61 2024-12-07 | else none under 3:56.00                                           | indoor none listed
+36 Festus LAGAT               KEN BU 3:52.64 2025-03-02 | else 3:48.93  -3.71 2025-07-05 Hayward Field, Eugene, OR (USA)        | indoor 3:50.94  -1.70 Armory Track&Field Center,
+37 Thomas VANOPPEN            BEL BU 3:52.66 2024-02-10 | else 3:55.85  +3.19 2024-08-24 University of Stirling Track, Stirling | indoor none listed
+38 Charles GRETHEN            LUX BU 3:52.67 2024-02-03 | else 3:52.57  -0.10 2023-09-06 TSV Stadion, Pfungstadt (GER)          | indoor 3:55.01  +2.34 Armory Track&Field Center,
+39 Flavien SZOT               FRA BU 3:52.67 2025-02-01 | else 3:54.00  +1.33 2026-01-24 Armory Track&Field Center, New York, N | indoor 3:54.00  +1.33 Armory Track&Field Center,
+40 Tyler BILYARD              GBR BU 3:52.73 2025-02-01 | else 3:54.43  +1.70 2024-08-24 University of Stirling Track, Stirling | indoor 3:54.43  +1.70 Dempsey Indoor, Seattle, W
+41 John GREGOREK              USA BU 3:52.80 2023-02-26 | else 3:51.82  -0.98 2023-02-11 Armory Track&Field Center, New York, N | indoor 3:51.82  -0.98 Armory Track&Field Center,
+42 AJ ERNST                   USA BU 3:52.81 2024-02-03 | else 3:54.33  +1.52 2024-04-27 Franklin Field, Philadelphia, PA (USA) | indoor none listed
+43 Carter CUTTING             USA BU 3:52.84 2026-02-13 | else 3:53.07  +0.23 2026-07-03 Hayward Field, Eugene, OR (USA)        | indoor none listed
+44 Harrison WITT              USA BU 3:52.87 2025-02-14 | else none under 3:56.00                                           | indoor none listed
+45 Matthew WILKINSON          USA BU 3:53.04 2026-01-31 | else none under 3:56.00                                           | indoor none listed
+46 Kasey KNEVELBAARD          USA BU 3:53.06 2026-01-31 | else 3:53.64  +0.58 2024-08-02 Meredith College, Raleigh, NC (USA)    | indoor none listed
+47 Sam ELLIS                  USA BU 3:53.13 2023-02-26 | else 3:53.84  +0.71 2023-01-28 Dempsey Indoor, Seattle, WA (USA) (i)  | indoor 3:53.84  +0.71 Dempsey Indoor, Seattle, W
+48 Derek JOHNSON              USA BU 3:53.13 2025-02-01 | else none under 3:56.00                                           | indoor none listed
+49 Callum ELSON               GBR BU 3:53.22 2024-02-10 | else none under 3:56.00                                           | indoor none listed
+50 Max DAVIES                 CAN BU 3:53.24 2026-02-13 | else 3:53.90  +0.66 2025-07-25 PEPS de l'Université Laval, Quebec Cit | indoor none listed
+51 Nathan GREEN               USA BU 3:53.25 2023-02-26 | else 3:48.05  -5.20 2026-07-18 Olympic Stadium, London (GBR)          | indoor 3:50.31  -2.94 Dempsey Indoor, Seattle, W
+52 James GORMLEY              IRL BU 3:53.38 2026-02-22 | else 3:53.69  +0.31 2024-08-24 University of Stirling Track, Stirling | indoor 3:55.66  +2.28 Rector Fieldhouse, Blacksb
+53 Charles PHILIBERT-THIBOUTO CAN BU 3:53.41 2024-01-26 | else 3:52.97  -0.44 2021-08-14 Falmouth High School, Falmouth, MA (US | indoor 3:53.12  -0.29 Armory Track&Field Center,
+54 Abraham ALVARADO           USA BU 3:53.48 2025-03-02 | else 3:51.95  -1.53 2026-08-07 Meredith College, Raleigh, NC (USA)    | indoor none listed
+55 Christian NOBLE            USA BU 3:53.50 2023-02-11 | else none under 3:56.00                                           | indoor none listed
+56 Luis GRIJALVA              GUA BU 3:53.53 2023-01-27 | else none under 3:56.00                                           | indoor none listed
+57 Isaac BASTEN               USA BU 3:53.54 2024-02-10 | else none under 3:56.00                                           | indoor none listed
+58 Aidan RYAN                 USA BU 3:53.62 2026-02-22 | else 3:54.08  +0.46 2026-08-07 Meredith College, Raleigh, NC (USA)    | indoor 3:55.43  +1.81 JDL Fast Track, Winston Sa
+59 Kristian Uldbjerg HANSEN   DEN BU 3:53.80 2025-02-08 | else none under 3:56.00                                           | indoor none listed
+60 Arthur GERVAIS             FRA BU 3:53.81 2025-02-08 | else 3:53.17  -0.64 2023-09-06 TSV Stadion, Pfungstadt (GER)          | indoor none listed
+61 Cooper CAWTHRA             USA BU 3:53.85 2026-02-13 | else none under 3:56.00                                           | indoor none listed
+62 Casey COMBER               USA BU 3:54.01 2023-02-26 | else 3:51.92  -2.09 2024-02-11 Armory Track&Field Center, New York, N | indoor 3:51.92  -2.09 Armory Track&Field Center,
+63 Rob NAPOLITANO             PUR BU 3:54.12 2024-02-10 | else none under 3:56.00                                           | indoor none listed
+64 Benne C. ANDERSON          GER BU 3:54.12 2025-02-14 | else none under 3:56.00                                           | indoor none listed
+65 Tinoda MATSATSA            USA BU 3:54.15 2024-12-07 | else none under 3:56.00                                           | indoor none listed
+66 Taha ER RAOUY              MAR BU 3:54.15 2025-02-01 | else none under 3:56.00                                           | indoor none listed
+67 Charlie O'DONOVAN          IRL BU 3:54.16 2024-02-10 | else none under 3:56.00                                           | indoor none listed
+68 James HARDING              NZL BU 3:54.19 2026-12-04 | else 3:55.78  +1.59 2026-01-31 Randal Tyson Indoor Center, Fayettevil | indoor 3:55.78  +1.59 Randal Tyson Indoor Center
+69 Tomas PALFREY              AUS BU 3:54.21 2025-02-14 | else 3:53.86  -0.35 2026-01-31 Randal Tyson Indoor Center, Fayettevil | indoor 3:53.86  -0.35 Randal Tyson Indoor Center
+70 Emanuel GALDINO            USA BU 3:54.23 2025-02-08 | else none under 3:56.00                                           | indoor none listed
+71 Devan KIPYEGO              USA BU 3:54.24 2025-02-08 | else none under 3:56.00                                           | indoor none listed
+72 Noah BALTUS                NED BU 3:54.28 2024-02-03 | else 3:52.47  -1.81 2023-09-06 TSV Stadion, Pfungstadt (GER)          | indoor none listed
+73 Damien DILCHER             USA BU 3:54.32 2025-02-14 | else 3:55.57  +1.25 2024-08-29 Christian Brothers Academy, Middletown | indoor none listed
+74 Connor MCCORMICK           USA BU 3:54.35 2026-02-13 | else none under 3:56.00                                           | indoor none listed
+75 Jack SALISBURY             USA BU 3:54.37 2025-03-02 | else none under 3:56.00                                           | indoor none listed
+76 Piers COPELAND             GBR BU 3:54.42 2025-02-01 | else 3:54.73  +0.31 2024-09-03 Østerbro Stadium, Copenhagen (DEN)     | indoor none listed
+77 Nick FOSTER                USA BU 3:54.48 2024-02-10 | else none under 3:56.00                                           | indoor none listed
+78 Mick STANOVSEK             AUS BU 3:54.48 2025-02-08 | else 3:53.38  -1.10 2025-02-14 The Track at New Balance, Boston, MA ( | indoor 3:53.38  -1.10 The Track at New Balance, 
+79 Jack YEARIAN               USA BU 3:54.54 2022-02-27 | else none under 3:56.00                                           | indoor none listed
+80 Brendan HERGER             USA BU 3:54.56 2026-02-13 | else 3:55.80  +1.24 2026-01-31 Randal Tyson Indoor Center, Fayettevil | indoor 3:55.80  +1.24 Randal Tyson Indoor Center
+81 Waleed SULIMAN             USA BU 3:54.58 2026-02-22 | else 3:51.89  -2.69 2024-08-02 Meredith College, Raleigh, NC (USA)    | indoor 3:53.70  -0.88 Dempsey Indoor, Seattle, W
+82 Kristian IMROTH            GBR BU 3:54.58 2026-12-04 | else none under 3:56.00                                           | indoor none listed
+83 Justin KIPKOECH            KEN BU 3:54.62 2025-02-01 | else none under 3:56.00                                           | indoor none listed
+84 Steven JACKSON             USA BU 3:54.70 2025-02-01 | else 3:52.71  -1.99 2025-02-14 The Track at New Balance, Boston, MA ( | indoor 3:52.71  -1.99 The Track at New Balance, 
+85 Kieran TUNTIVATE           THA BU 3:54.72 2025-02-14 | else 3:54.72  +0.00 2024-08-24 University of Stirling Track, Stirling | indoor none listed
+86 Kipkemboi Laban KIPTUM     KEN BU 3:54.73 2024-12-07 | else none under 3:56.00                                           | indoor none listed
+87 Rheinhardt HARRISON        USA BU 3:54.74 2025-02-14 | else 3:55.73  +0.99 2026-02-13 Dempsey Indoor, Seattle, WA (USA) (i)  | indoor 3:55.73  +0.99 Dempsey Indoor, Seattle, W
+88 Nick PLANT                 USA BU 3:54.75 2026-02-22 | else 3:53.13  -1.62 2026-07-03 Hayward Field, Eugene, OR (USA)        | indoor none listed
+89 Reed BROWN                 USA BU 3:54.77 2022-02-27 | else none under 3:56.00                                           | indoor none listed
+90 Lucas BONS                 USA BU 3:54.82 2024-01-26 | else 3:55.45  +0.63 2021-02-27 Dempsey Indoor, Seattle, WA (USA) (i)  | indoor 3:55.45  +0.63 Dempsey Indoor, Seattle, W
+91 Mike FOPPEN                NED BU 3:54.82 2024-02-03 | else none under 3:56.00                                           | indoor none listed
+92 Ryoma AOKI                 JPN BU 3:54.84 2024-02-10 | else none under 3:56.00                                           | indoor none listed
+93 Nathan MOUNTAIN            USA BU 3:54.88 2026-02-13 | else none under 3:56.00                                           | indoor none listed
+94 Brannon KIDDER             USA BU 3:54.91 2022-02-27 | else 3:53.09  -1.82 2024-01-27 Dempsey Indoor, Seattle, WA (USA) (i)  | indoor 3:53.09  -1.82 Dempsey Indoor, Seattle, W
+95 Liam LYONS                 IRL BU 3:54.98 2026-02-13 | else none under 3:56.00                                           | indoor none listed
+96 Paul SPECHT                GER BU 3:55.10 2025-02-14 | else 3:52.95  -2.15 2026-02-14 JDL Fast Track, Winston Salem, NC (USA | indoor 3:52.95  -2.15 JDL Fast Track, Winston Sa
+97 Isaac UPDIKE               USA BU 3:55.17 2024-01-26 | else none under 3:56.00                                           | indoor none listed
+98 Joe WASKOM                 USA BU 3:55.18 2026-02-22 | else 3:51.90  -3.28 2023-01-28 Dempsey Indoor, Seattle, WA (USA) (i)  | indoor 3:51.90  -3.28 Dempsey Indoor, Seattle, W
+99 Matthew ENDRÖDY            RSA BU 3:55.22 2026-01-31 | else none under 3:56.00                                           | indoor none listed
+100 Conor MURPHY               USA BU 3:55.24 2023-02-11 | else none under 3:56.00                                           | indoor none listed
+  vs best anywhere else: n=65 BU faster by mean -0.41s median -0.23s; BU is the PB for 29/65
+  vs best at another indoor track: n=49 BU faster by mean +0.55s median +0.48s; BU is the PB for 29/49
+  no other mark on the list: 35

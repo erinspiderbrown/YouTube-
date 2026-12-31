@@ -1,0 +1,43 @@
+Men's 100 m {'Entry standard – 10.00': 27, 'World Athletics Rankings': 25, 'Reallocation of rejected quotas': 4, 'Universality places': 45, 'Invitational Places': 3} TOTAL 104
+Men's 200 m {'Entry standard – 20.16': 26, 'World Athletics Rankings': 19, 'Reallocation of rejected quotas': 2} TOTAL 47
+Men's 400 m {'Entry standard – 45.00': 36, 'World Athletics Rankings': 6, 'Reallocation of rejected quotas': 4} TOTAL 46
+Men's 800 m {'Entry standard – 1:44.70': 40, 'World Athletics Rankings': 5, 'Universality places': 7, 'Invitational Places': 2} TOTAL 54
+Men's 1500 m {'Entry standard – 3:33.50': 31, 'World Athletics Rankings': 12, 'Reallocation of rejected quotas': 2} TOTAL 45
+Men's 5000 m {'Entry standard – 13:05.00': 33, 'World Athletics Rankings': 6, 'Reallocation of rejected quotas': 3, 'Invitational Places': 1} TOTAL 43
+Men's 10,000 m {'Entry standard – 27:00.00': 15, 'Cross Country Rankings': 8, 'World Athletics Rankings': 4} TOTAL 27
+Men's 110 m hurdles {'Entry standard – 13.27': 22, 'World Athletics Rankings': 15, 'Reallocation of rejected quotas': 3} TOTAL 40
+Men's 400 m hurdles {'Entry standard – 48.70': 37, 'World Athletics Rankings': 3} TOTAL 40
+Men's 3000 m steeplechase {'Entry standard – 8:15.00': 18, 'World Athletics Rankings': 13, 'Reallocation of rejected quotas': 5} TOTAL 36
+Women's 100 m {'Entry standard – 11.07': 26, 'World Athletics Rankings': 24, 'Reallocation of rejected quotas': 5, 'Universality places': 31, 'Invitational places': 6} TOTAL 92
+Women's 200 m {'Entry standard – 22.57': 19, 'World Athletics Rankings': 22, 'Reallocation of rejected quotas': 7} TOTAL 48
+Women's 400 m {'Entry standard – 50.95': 31, 'World Athletics Rankings': 11, 'Reallocation of rejected quotas': 6} TOTAL 48
+Women's 800 m {'Entry standard – 1:59.30': 36, 'World Athletics Rankings': 10, 'Universality places': 3, 'Invitational Places': 1} TOTAL 50
+Women's 1500 m {'Entry standard – 4:02.50': 28, 'World Athletics Rankings': 12, 'Reallocation of rejected quotas': 4, 'Invitational Places': 1} TOTAL 45
+Women's 5000 m {'Entry standard – 14:52.00': 22, 'World Athletics Rankings': 13, 'Reallocation of rejected quotas': 7} TOTAL 42
+Women's 10,000 m {'Entry standard – 30:40.00': 14, 'Cross Country Rankings': 5, 'World Athletics Rankings': 2, 'Reallocation of rejected quotas': 5} TOTAL 26
+Women's 100 m hurdles {'Entry standard – 12.77': 33, 'World Athletics Rankings': 7} TOTAL 40
+Women's 400 m hurdles {'Entry standard – 54.85': 32, 'World Athletics Rankings': 8} TOTAL 40
+Women's 3000 m steeplechase {'Entry standard – 9:23.00': 26, 'World Athletics Rankings': 8, 'Reallocation of rejected quotas': 2} TOTAL 36
+Men's marathon {'Entry standard – 2:08:10': 67, 'World Athletics Rankings': 5, 'Universality Places': 9} TOTAL 81
+Men's 20 km walk {'Entry standard – 1:20:10': 35, 'World Athletics Rankings': 11, 'Reallocation of rejected quotas': 3} TOTAL 49
+Women's marathon {'Entry standard – 2:26:50': 86, 'Universality Places': 6} TOTAL 92
+Women's 20 km walk {'Entry standard – 1:29:20': 32, 'World Athletics Rankings': 13} TOTAL 45
+Men's high jump {'Entry standard – 2.33': 9, 'World Athletics Rankings': 23} TOTAL 32
+Men's pole vault {'Entry standard – 5.82': 19, 'World Athletics Rankings': 13} TOTAL 32
+Men's long jump {'Entry standard – 8.27': 12, 'World Athletics Rankings': 18, 'Reallocation of rejected quotas': 2, 'Invitational Places': 1} TOTAL 33
+Men's triple jump {'Entry standard – 17.22': 12, 'World Athletics Rankings': 20} TOTAL 32
+Men's shot put {'Entry standard – 21.50': 14, 'World Athletics Rankings': 17} TOTAL 31
+Men's discus throw {'Entry standard – 67.20': 21, 'World Athletics Rankings': 11} TOTAL 32
+Men's hammer throw {'Entry standard – 78.20': 10, 'World Athletics Rankings': 20, 'Reallocation of rejected quotas': 2} TOTAL 32
+Men's javelin throw {'Entry standard – 85.50': 11, 'World Athletics Rankings': 21} TOTAL 32
+Women's high jump {'Entry standard – 1.97': 16, 'World Athletics Rankings': 16} TOTAL 32
+Women's pole vault {'Entry standard – 4.73': 13, 'World Athletics Rankings': 18} TOTAL 31
+Women's long jump {'Entry standard – 6.86': 16, 'World Athletics Rankings': 14, 'Reallocation of rejected quotas': 2} TOTAL 32
+Women's triple jump {'Entry standard – 14.55': 9, 'World Athletics Rankings': 20, 'Reallocation of rejected quotas': 3} TOTAL 32
+Women's shot put {'Entry standard – 18.80': 15, 'World Athletics Rankings': 13, 'Reallocation of rejected quotas': 4} TOTAL 32
+Women's discus throw {'Entry standard – 64.50': 13, 'World Athletics Rankings': 16, 'Reallocation of rejected quotas': 3} TOTAL 32
+Women's hammer throw {'Entry standard – 74.00': 13, 'World Athletics Rankings': 16, 'Reallocation of rejected quotas': 3} TOTAL 32
+Women's javelin throw {'Entry standard – 64.00': 8, 'World Athletics Rankings': 24} TOTAL 32
+Men's decathlon {'Entry standard – 8460': 17, 'World Athletics Rankings': 7} TOTAL 24
+Women's heptathlon {'Entry standard – 6480': 9, 'World Athletics Rankings': 15} TOTAL 24
+Marathon race walking mixed relay {'{{nowrap|2024 World Athletics Race Walking Te': 4} TOTAL 4

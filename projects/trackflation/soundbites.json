@@ -1,0 +1,11 @@
+{
+ "ryun":    {"clip":"ryun_hs_mile","in":240.8,"out":251.9,"text":"And it is Jim Grelle and Jim Ryun, the high schooler from Wichita, has defeated Peter Snell and Jim Grelle in the most amazing performance.","credit":"1965 Compton Invitational TV call"},
+ "arcadia": {"clip":"arcadia_3200_hd","in":408.6,"out":421.7,"text":"Never has there been a race in the United States with five high school boys who have run under four minutes for the mile. We have that race right now.","credit":"Arcadia Invitational stream"},
+ "q4410":   {"clip":"quincy_4410_runnnsphere","in":86.4,"out":98.6,"text":"44.10. Ladies and gentlemen, that equals the fourth fastest time in the world this year.","credit":"runnnsphere / Ed Murphy Classic"},
+ "spikes":  {"clip":"old_vs_super_spikes","in":25.9,"out":34.4,"text":"These look more substantial, right? There's way more foam. There's a plate. Mine have none of that, but they're still heavier.","credit":"YouTube hx51JQT2c4w"},
+ "nil":     {"clip":"quincy_wjla","in":96.6,"out":117.9,"text":"My coach calls me and my NIL agent calls me at around 11 o'clock...","credit":"ABC7 WJLA"},
+ "mom":     {"clip":"quincy_wjla","in":183.9,"out":198.3,"text":"My mom was just elated... so did he not make it?","credit":"ABC7 WJLA"},
+ "heckle":  {"clip":"quincy_heckle_nbno","in":0.95,"out":3.6,"text":"...ready to get rolled?","credit":"fan video"},
+ "joelee":  {"clip":"joelee_pressure","in":66.95,"out":76.85,"text":"I don't know any kid at 16 years old or 17 years old or 26 years old or whatever that can handle the pressure that he's under.","credit":"Joe Lee interview"},
+ "asinga":  {"clip":"asinga_2048_citius","in":312.6,"out":321.8,"text":"What's one thing you want the world to know...? Just know I'm here, and I'm here to stay.","credit":"CITIUS Mag"}
+}

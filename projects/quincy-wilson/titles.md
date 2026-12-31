@@ -1,0 +1,8 @@
+# Quincy Wilson: title ideas v2 (rise + future angle; vidIQ scores, 27 Nov 2026)
+1. America's Fastest High Schooler Ever Is Going To College (96)
+2. We've Never Seen A Kid Like Quincy Wilson (95)
+3. A 16-Year-Old Won Olympic Gold. Now What? (91)
+4. The Fastest High Schooler In History (90)
+5. How Fast Will Quincy Wilson Get? (85)
+6. Quincy Wilson Is Just Getting Started (83)
+(v1 "fall-off" titles dropped at the user's request.)

@@ -1,0 +1,138 @@
+
+##### m_mile: 14745 marks, 6761 athletes, BU 1705 marks
+ BU vs every other track  BEST n= 836 mean gap  +1.27s (95% +0.95 to +1.58) median  +1.24  faster there 65%
+                           AVG  n= 836 mean gap  +2.54s (95% +2.22 to +2.85) median  +2.48  faster there 74%
+ BU vs other indoor       BEST n= 728 mean gap  +1.58s (95% +1.25 to +1.90) median  +1.55  faster there 68%
+                           AVG  n= 728 mean gap  +2.76s (95% +2.44 to +3.08) median  +2.64  faster there 75%
+ BU vs outdoor            BEST n= 253 mean gap  +2.10s (95% +1.46 to +2.74) median  +1.73  faster there 70%
+                           AVG  n= 253 mean gap  +1.90s (95% +1.32 to +2.49) median  +1.71  faster there 66%
+ same test, other indoor tracks (best there vs best everywhere else):
+   Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)       n= 836 mean gap  +1.27s (95% +0.95 to +1.58) median  +1.24  faster there 65%
+   Dempsey Indoor, Seattle, WA (USA) (i)                          n= 260 mean gap  +2.36s (95% +1.73 to +2.91) median  +2.15  faster there 70%
+   The Track at New Balance, Boston, MA (USA) (i)                 n= 322 mean gap  -2.26s (95% -2.77 to -1.77) median  -2.26  faster there 31%
+   GVSU Kelly Family Sports Cente, Allendale, MI (USA) (i)        n= 121 mean gap  +0.16s (95% -0.73 to +1.04) median  +0.55  faster there 54%
+   Ott Center for Track & Field, Philadelphia, PA (USA) (i)       n= 187 mean gap  -1.13s (95% -1.76 to -0.49) median  -1.12  faster there 36%
+   Armory Track&Field Center, New York, NY (USA) (i)              n= 229 mean gap  -2.13s (95% -2.74 to -1.50) median  -1.90  faster there 28%
+   Randal Tyson Indoor Center, Fayetteville, AR (USA) (i)         n= 214 mean gap  -0.20s (95% -0.91 to +0.55) median  -0.38  faster there 46%
+   Norton Sports Center, Louisville, KY (USA) (i)                 n= 164 mean gap  -2.74s (95% -3.51 to -1.97) median  -2.68  faster there 27%
+   Fall Creek Pavilion, Indianapolis, IN (USA) (i)                n= 163 mean gap  -3.01s (95% -3.94 to -2.09) median  -3.21  faster there 26%
+   The Podium, Spokane, WA (USA) (i)                              n= 106 mean gap  -1.49s (95% -2.36 to -0.59) median  -1.26  faster there 36%
+   Vanderbilt Multipurpose Facility, Nashville, TN (USA) (i)      n= 146 mean gap  -0.64s (95% -1.43 to +0.05) median  -0.73  faster there 43%
+   Robert W. Plaster Center, Pittsburg, KS (USA) (i)              n=  98 mean gap  +0.34s (95% -0.67 to +1.34) median  +0.41  faster there 58%
+   Virginia Beach Sports Center, Virginia Beach, VA (USA) (i)     n= 161 mean gap  -3.05s (95% -3.80 to -2.28) median  -3.25  faster there 25%
+   JDL Fast Track, Winston Salem, NC (USA) (i)                    n=  83 mean gap  -0.11s (95% -1.33 to +0.98) median  -0.34  faster there 48%
+
+##### m_3000: 24955 marks, 11835 athletes, BU 1493 marks
+ BU vs every other track  BEST n= 687 mean gap  +4.20s (95% +3.55 to +4.90) median  +3.49  faster there 69%
+                           AVG  n= 687 mean gap  +6.09s (95% +5.47 to +6.75) median  +6.02  faster there 77%
+ BU vs other indoor       BEST n= 647 mean gap  +4.77s (95% +4.11 to +5.47) median  +4.00  faster there 71%
+                           AVG  n= 647 mean gap  +6.27s (95% +5.61 to +6.94) median  +6.34  faster there 78%
+ BU vs outdoor            BEST n= 101 mean gap  +4.73s (95% +2.51 to +6.89) median  +3.54  faster there 63%
+                           AVG  n= 101 mean gap  +6.00s (95% +3.92 to +8.07) median  +5.20  faster there 68%
+ same test, other indoor tracks (best there vs best everywhere else):
+   Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)       n= 687 mean gap  +4.20s (95% +3.55 to +4.90) median  +3.49  faster there 69%
+   Dempsey Indoor, Seattle, WA (USA) (i)                          n= 199 mean gap  +9.41s (95% +7.50 to +10.97) median  +9.01  faster there 79%
+   GVSU Kelly Family Sports Cente, Allendale, MI (USA) (i)        n=  89 mean gap  -0.00s (95% -2.07 to +1.98) median  -0.22  faster there 47%
+   Ott Center for Track & Field, Philadelphia, PA (USA) (i)       n= 147 mean gap  +0.06s (95% -1.39 to +1.59) median  -0.32  faster there 48%
+   Norton Sports Center, Louisville, KY (USA) (i)                 n= 167 mean gap  -2.00s (95% -3.45 to -0.59) median  -1.97  faster there 42%
+   The Podium, Spokane, WA (USA) (i)                              n= 102 mean gap  -5.49s (95% -7.55 to -3.46) median  -5.94  faster there 32%
+   Randal Tyson Indoor Center, Fayetteville, AR (USA) (i)         n= 166 mean gap  +1.19s (95% -0.57 to +2.85) median  +1.11  faster there 55%
+   Fall Creek Pavilion, Indianapolis, IN (USA) (i)                n= 168 mean gap  -5.14s (95% -6.95 to -3.19) median  -4.01  faster there 30%
+   Armory Track&Field Center, New York, NY (USA) (i)              n= 140 mean gap  -0.71s (95% -2.21 to +0.60) median  -0.30  faster there 46%
+   Vanderbilt Multipurpose Facility, Nashville, TN (USA) (i)      n= 137 mean gap  +0.38s (95% -0.95 to +1.78) median  -0.28  faster there 48%
+   Robert W. Plaster Center, Pittsburg, KS (USA) (i)              n=  80 mean gap  +0.01s (95% -2.08 to +1.84) median  -1.87  faster there 46%
+   JDL Fast Track, Winston Salem, NC (USA) (i)                    n=  64 mean gap  +2.93s (95% +0.81 to +5.15) median  +2.82  faster there 67%
+   CrossPlex Athletic Facility, Birmingham, AL (USA) (i)          n= 164 mean gap  -3.27s (95% -4.66 to -1.80) median  -1.75  faster there 38%
+   The Track at New Balance, Boston, MA (USA) (i)                 n= 133 mean gap  -1.70s (95% -3.15 to -0.08) median  -2.10  faster there 44%
+
+##### m_5000: 30550 marks, 12569 athletes, BU 1251 marks
+ BU vs every other track  BEST n= 746 mean gap  +1.81s (95% +0.68 to +2.98) median  +0.13  faster there 51%
+                           AVG  n= 746 mean gap +10.21s (95% +9.06 to +11.32) median +10.17  faster there 76%
+ BU vs other indoor       BEST n= 407 mean gap +13.05s (95% +11.53 to +14.62) median +11.62  faster there 79%
+                           AVG  n= 407 mean gap +13.63s (95% +12.07 to +15.17) median +11.82  faster there 83%
+ BU vs outdoor            BEST n= 659 mean gap  +1.97s (95% +0.70 to +3.32) median  +0.01  faster there 50%
+                           AVG  n= 659 mean gap  +9.48s (95% +8.23 to +10.78) median  +9.72  faster there 74%
+ same test, other indoor tracks (best there vs best everywhere else):
+   Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)       n= 746 mean gap  +1.81s (95% +0.68 to +2.98) median  +0.13  faster there 51%
+   GVSU Kelly Family Sports Cente, Allendale, MI (USA) (i)        n= 177 mean gap  -3.63s (95% -5.77 to -1.27) median  -3.99  faster there 37%
+   Dempsey Indoor, Seattle, WA (USA) (i)                          n= 132 mean gap  +5.96s (95% +2.71 to +9.28) median  +1.93  faster there 56%
+   Fall Creek Pavilion, Indianapolis, IN (USA) (i)                n= 129 mean gap -14.47s (95% -17.24 to -11.67) median -15.08  faster there 15%
+   The Track at New Balance, Boston, MA (USA) (i)                 n=  82 mean gap  -8.33s (95% -11.18 to -5.59) median  -6.68  faster there 28%
+   Vanderbilt Multipurpose Facility, Nashville, TN (USA) (i)      n= 110 mean gap  -5.63s (95% -8.47 to -2.67) median  -6.08  faster there 30%
+   Norton Sports Center, Louisville, KY (USA) (i)                 n= 107 mean gap  -6.83s (95% -9.25 to -4.44) median  -7.98  faster there 26%
+   CrossPlex Athletic Facility, Birmingham, AL (USA) (i)          n= 116 mean gap  -9.16s (95% -12.53 to -5.94) median  -9.69  faster there 26%
+   Robert W. Plaster Center, Pittsburg, KS (USA) (i)              n=  60 mean gap  -8.15s (95% -12.49 to -4.39) median  -6.67  faster there 32%
+   Virginia Beach Sports Center, Virginia Beach, VA (USA) (i)     n=  92 mean gap -12.20s (95% -15.51 to -9.12) median -10.40  faster there 20%
+   Armory Track&Field Center, New York, NY (USA) (i)              n=  64 mean gap  -1.34s (95% -4.61 to +2.00) median  +0.13  faster there 50%
+   JDL Fast Track, Winston Salem, NC (USA) (i)                    n=  39 mean gap  -2.56s (95% -7.76 to +2.89) median  -6.39  faster there 41%
+   The Podium, Spokane, WA (USA) (i)                              n=  73 mean gap -13.74s (95% -17.89 to -9.62) median -16.23  faster there 26%
+   Alachua County Sports Complex, Gainesville, FL (USA) (i)       n=  55 mean gap  -2.36s (95% -7.29 to +2.19) median  -2.66  faster there 42%
+
+##### w_mile: 12633 marks, 5650 athletes, BU 1234 marks
+ BU vs every other track  BEST n= 640 mean gap  +1.19s (95% +0.76 to +1.56) median  +1.26  faster there 62%
+                           AVG  n= 640 mean gap  +2.84s (95% +2.43 to +3.18) median  +2.95  faster there 76%
+ BU vs other indoor       BEST n= 600 mean gap  +1.39s (95% +0.93 to +1.83) median  +1.30  faster there 62%
+                           AVG  n= 600 mean gap  +2.96s (95% +2.55 to +3.38) median  +2.95  faster there 76%
+ BU vs outdoor            BEST n= 106 mean gap  +2.06s (95% +0.89 to +3.16) median  +2.53  faster there 68%
+                           AVG  n= 106 mean gap  +1.64s (95% +0.50 to +2.76) median  +1.97  faster there 68%
+ same test, other indoor tracks (best there vs best everywhere else):
+   Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)       n= 640 mean gap  +1.19s (95% +0.76 to +1.56) median  +1.26  faster there 62%
+   The Track at New Balance, Boston, MA (USA) (i)                 n= 444 mean gap  -2.95s (95% -3.50 to -2.45) median  -2.41  faster there 30%
+   Dempsey Indoor, Seattle, WA (USA) (i)                          n= 243 mean gap  +3.28s (95% +2.50 to +4.09) median  +3.18  faster there 71%
+   Armory Track&Field Center, New York, NY (USA) (i)              n= 242 mean gap  -2.04s (95% -2.74 to -1.35) median  -2.08  faster there 34%
+   Randal Tyson Indoor Center, Fayetteville, AR (USA) (i)         n= 174 mean gap  -2.58s (95% -3.45 to -1.67) median  -2.31  faster there 35%
+   Vanderbilt Multipurpose Facility, Nashville, TN (USA) (i)      n= 192 mean gap  -0.68s (95% -1.64 to +0.30) median  -0.42  faster there 48%
+   GVSU Kelly Family Sports Cente, Allendale, MI (USA) (i)        n= 113 mean gap  +0.36s (95% -0.66 to +1.42) median  +0.46  faster there 53%
+   Ott Center for Track & Field, Philadelphia, PA (USA) (i)       n= 151 mean gap  -1.78s (95% -2.65 to -0.85) median  -1.71  faster there 38%
+   Fall Creek Pavilion, Indianapolis, IN (USA) (i)                n= 158 mean gap  -3.03s (95% -3.96 to -2.23) median  -2.95  faster there 27%
+   Norton Sports Center, Louisville, KY (USA) (i)                 n= 149 mean gap  -2.10s (95% -3.00 to -1.19) median  -2.06  faster there 32%
+   Virginia Beach Sports Center, Virginia Beach, VA (USA) (i)     n= 168 mean gap  -4.02s (95% -5.10 to -2.95) median  -3.84  faster there 27%
+   The Podium, Spokane, WA (USA) (i)                              n= 102 mean gap  -3.24s (95% -4.71 to -2.00) median  -2.93  faster there 35%
+   Loftus Sports Center, Notre Dame, IN (USA) (i)                 n= 136 mean gap  +0.11s (95% -0.84 to +1.06) median  +0.41  faster there 53%
+   Liberty Indoor Complex, Lynchburg, VA (USA) (i)                n= 122 mean gap  -2.61s (95% -3.60 to -1.64) median  -2.40  faster there 30%
+
+##### w_3000: 23427 marks, 10122 athletes, BU 1273 marks
+ BU vs every other track  BEST n= 660 mean gap  +3.86s (95% +2.99 to +4.74) median  +3.90  faster there 65%
+                           AVG  n= 660 mean gap  +6.14s (95% +5.28 to +6.97) median  +6.15  faster there 74%
+ BU vs other indoor       BEST n= 627 mean gap  +4.36s (95% +3.53 to +5.24) median  +4.35  faster there 66%
+                           AVG  n= 627 mean gap  +6.28s (95% +5.50 to +7.12) median  +6.23  faster there 75%
+ BU vs outdoor            BEST n= 105 mean gap  +5.52s (95% +2.89 to +8.08) median  +6.49  faster there 70%
+                           AVG  n= 105 mean gap  +4.93s (95% +2.37 to +7.47) median  +5.54  faster there 66%
+ same test, other indoor tracks (best there vs best everywhere else):
+   Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)       n= 660 mean gap  +3.86s (95% +2.99 to +4.74) median  +3.90  faster there 65%
+   Dempsey Indoor, Seattle, WA (USA) (i)                          n= 222 mean gap +12.30s (95% +10.59 to +14.09) median +11.38  faster there 82%
+   CrossPlex Athletic Facility, Birmingham, AL (USA) (i)          n= 220 mean gap  -1.62s (95% -3.12 to -0.20) median  -1.16  faster there 47%
+   Randal Tyson Indoor Center, Fayetteville, AR (USA) (i)         n= 185 mean gap  -0.58s (95% -2.13 to +1.02) median  -1.47  faster there 45%
+   Fall Creek Pavilion, Indianapolis, IN (USA) (i)                n= 189 mean gap  -4.34s (95% -6.00 to -2.58) median  -5.29  faster there 31%
+   GVSU Kelly Family Sports Cente, Allendale, MI (USA) (i)        n=  98 mean gap  +1.39s (95% -0.73 to +3.51) median  +1.23  faster there 52%
+   Liberty Indoor Complex, Lynchburg, VA (USA) (i)                n= 153 mean gap  -1.71s (95% -3.83 to +0.27) median  -1.73  faster there 46%
+   Armory Track&Field Center, New York, NY (USA) (i)              n= 151 mean gap  -0.20s (95% -1.92 to +1.45) median  -1.76  faster there 44%
+   The Podium, Spokane, WA (USA) (i)                              n= 115 mean gap  -5.49s (95% -8.41 to -2.54) median  -6.02  faster there 34%
+   Vanderbilt Multipurpose Facility, Nashville, TN (USA) (i)      n= 161 mean gap  -1.54s (95% -3.36 to +0.17) median  -1.80  faster there 44%
+   Norton Sports Center, Louisville, KY (USA) (i)                 n= 141 mean gap  -1.45s (95% -3.20 to +0.27) median  -1.91  faster there 45%
+   JDL Fast Track, Winston Salem, NC (USA) (i)                    n=  86 mean gap  +2.50s (95% +0.16 to +4.91) median  +2.15  faster there 63%
+   The Track at New Balance, Boston, MA (USA) (i)                 n= 166 mean gap  -4.30s (95% -5.82 to -2.77) median  -4.69  faster there 30%
+   Ott Center for Track & Field, Philadelphia, PA (USA) (i)       n= 109 mean gap  -2.88s (95% -4.92 to -0.76) median  -4.13  faster there 37%
+
+##### w_5000: 22762 marks, 8492 athletes, BU 1005 marks
+ BU vs every other track  BEST n= 586 mean gap  -2.18s (95% -3.78 to -0.37) median  -3.57  faster there 40%
+                           AVG  n= 586 mean gap  +8.70s (95% +7.10 to +10.28) median  +8.72  faster there 68%
+ BU vs other indoor       BEST n= 386 mean gap  +9.66s (95% +7.61 to +11.83) median  +7.92  faster there 68%
+                           AVG  n= 386 mean gap +10.91s (95% +8.88 to +13.01) median  +9.76  faster there 71%
+ BU vs outdoor            BEST n= 497 mean gap  -0.82s (95% -2.70 to +1.07) median  -3.27  faster there 42%
+                           AVG  n= 497 mean gap  +8.39s (95% +6.48 to +10.13) median  +7.65  faster there 63%
+ same test, other indoor tracks (best there vs best everywhere else):
+   Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)       n= 586 mean gap  -2.18s (95% -3.78 to -0.37) median  -3.57  faster there 40%
+   GVSU Kelly Family Sports Cente, Allendale, MI (USA) (i)        n= 159 mean gap  -9.95s (95% -13.21 to -6.72) median  -9.68  faster there 32%
+   CrossPlex Athletic Facility, Birmingham, AL (USA) (i)          n= 152 mean gap  -8.50s (95% -11.78 to -5.29) median  -8.09  faster there 28%
+   The Track at New Balance, Boston, MA (USA) (i)                 n=  95 mean gap -15.25s (95% -19.30 to -11.23) median -12.24  faster there 20%
+   Fall Creek Pavilion, Indianapolis, IN (USA) (i)                n= 148 mean gap -15.70s (95% -18.27 to -12.93) median -16.70  faster there 16%
+   Vanderbilt Multipurpose Facility, Nashville, TN (USA) (i)      n= 111 mean gap -12.01s (95% -15.45 to -8.35) median -12.03  faster there 27%
+   Dempsey Indoor, Seattle, WA (USA) (i)                          n= 107 mean gap  +2.66s (95% -1.52 to +6.57) median  +0.70  faster there 50%
+   Robert W. Plaster Center, Pittsburg, KS (USA) (i)              n=  69 mean gap -13.67s (95% -18.27 to -8.66) median -15.76  faster there 25%
+   Armory Track&Field Center, New York, NY (USA) (i)              n=  77 mean gap  -8.16s (95% -13.29 to -3.55) median  -8.65  faster there 32%
+   Virginia Beach Sports Center, Virginia Beach, VA (USA) (i)     n= 103 mean gap -11.44s (95% -14.96 to -8.00) median -10.47  faster there 23%
+   Norton Sports Center, Louisville, KY (USA) (i)                 n=  90 mean gap -12.73s (95% -16.75 to -8.43) median -11.09  faster there 27%
+   Liberty Indoor Complex, Lynchburg, VA (USA) (i)                n=  77 mean gap -13.45s (95% -18.50 to -8.23) median -12.57  faster there 29%
+   Loftus Sports Center, Notre Dame, IN (USA) (i)                 n=  73 mean gap  -9.62s (95% -14.02 to -5.47) median  -9.97  faster there 29%
+   The Podium, Spokane, WA (USA) (i)                              n=  76 mean gap -11.54s (95% -16.76 to -6.53) median -16.47  faster there 28%

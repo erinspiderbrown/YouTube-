@@ -1,0 +1,12 @@
+# Kevin Dare: upload package (27 Nov 2026)
+- Video: scratchpad/output/Dare_2026.mp4 (9:05, -17 LUFS, v2: NPR soundbite windows tightened). Web preview: Dare_2026_web.mp4.
+- Voice: Erin Brown 2026 clone, A3b + [quiet, respectful] (vo_dare.mp3, ElevenLabs flow V5mIKe2zsJkw9quZMDcy, D 01-10). Own score K1-K6 (music/).
+- Real voice of Ed Dare (Kevin's father): NPR All Things Considered, April 24, 2002 (ondemand.npr.org 20020424_atc_16.mp3), played over B-roll with his words on screen.
+- No video of Kevin or his family exists online; photos: Penn State Athletics headshot, Eric Dare (StateCollege.com 2017).
+- Title: He Died At A Track Meet... In Front Of His Parents (user pick, vidIQ 98). Thumbnail: thumbnail_user_dead_at_19.jpg (user, "dead at 19", colorized Penn State headshot).
+- Description: description.txt (chapters filled). Tags: Kevin Dare, Penn State, pole vault, pole vault death, pole vault safety, Big Ten, track and field tragedy, Ed Dare, box collar, pole vault helmet
+- Scheduled Thursday 3 Dec 2026 6:00 AM MT (13:00 UTC). Moved on 1 Dec so the East Germany video could take 2 Dec (earlier moved from Sun 29 Nov for Gout Gout). YouTube publishAt 2026-12-03T13:00Z, Facebook 1191133003923621 scheduled 2026-12-03T13:00Z, TikTok post 1c70430b rescheduled 2026-12-03T13:00Z:
+  - YouTube: https://www.youtube.com/watch?v=mW50vmjxdIE (vidIQ post ebf11b6f; v2 render with clean NPR cuts; private + publishAt, category 17, tags, user thumbnail). Captions uploaded 27 Nov (id AUieDaYfYrU4CDyiFDM_Kxv5YUCxZrWIXRHuEK7AA5oYMop9Fiyeu3Hk). publishAt moved to 2026-12-02T13:00:00Z on 28 Nov, category 17, 12 tags, thumbnail.
+  - Old first upload nQW7eP45Y5s (tiny NPR narrator leaks): renamed "[old copy - do not publish]", set private; no longer on the channel (27 Nov 08:22 UTC check: the YouTube API returns nothing for it).
+  - Facebook (E.Diamondz): video 1191133003923621 (v2), scheduled_publish_time 1796216400 (2 Dec), thumbnail set. (v1 2535423406982299 deleted.)
+  - TikTok (Erin Spider Brown): vidIQ post 1c70430b (v2 media), scheduled 2026-12-02 13:00 UTC, public, comments on, music confirmed; tiktok_cover.jpg on the first 1.2 s; caption starts #5MinutePlus.
