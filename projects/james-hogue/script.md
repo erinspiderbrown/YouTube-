@@ -70,7 +70,7 @@ Structure: the 1991 police interview tape. Each of the detective's questions ope
 
 **09b** He got out in twenty twelve. And in twenty sixteen, tools start missin' off Aspen Mountain. An officer hike up through da trees and it's a whole house up dere. Dis it right here. Painted like da woods. Insulation, a bed, a laptop, satellite radio, two locks on da door.
 
-**09c** Da officer knock. A voice say, I'll be dere in just a minute. Den he went out da window. Fifty-six years old, out da window and gone in da woods. Next mornin' dey came back and da house was empty, and he had swept da floor.
+**09c** Da officer knock. A voice say, I'll be dere in just a minute. Den he went out da window. Fifty-six years old and gone in da woods. Next mornin' dey came back and da house was empty, and he had swept da floor.
 
 **09d** Six weeks later he up dere diggin' a new one. Dey put his picture in da paper, and dat same day somebody spot him on a computer in da library basement. Officer ask is he James Hogue. He say no, my name David Bee.
 
