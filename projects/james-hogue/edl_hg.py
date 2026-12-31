@@ -62,11 +62,11 @@ B={
 }
 F_=lambda h,s="":("fact",h,s)
 OVS=[
- ("START","02c",.5,3.6,F_("Palo Alto, California","1985")),
+ ("say he sixteen","02c",.2,2.7,F_("Palo Alto, California","1985")),
  ("START","03d",.3,3.4,F_("Colorado, 1986")),
  ("START","04d",.4,3.4,F_("St. George, Utah","Early 1988")),
  ("START","05a",.4,3.2,F_("Utah State Prison","1988")),
- ("he took a","06b",.2,3.2,F_("Princeton, 1989 to 1991")),
+ ("he got in","06b",.3,3.4,F_("Princeton, 1989 to 1991")),
  ("den he got","08b",.3,3.2,F_("Harvard","Cambridge, Massachusetts")),
  ("START","08c",.4,3.2,F_("Princeton again","1996")),
  ("START","09b",.4,3.2,F_("Aspen Mountain","Colorado, 2016")),
