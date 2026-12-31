@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep",
+      "WebFetch",
+      "WebSearch",
+      "mcp__Composio",
+      "mcp__ElevenLabs",
+      "mcp__vidIQ",
+      "mcp__Higgsfield",
+      "mcp__Adobe",
+      "mcp__claude-code-remote",
+      "mcp__Shutterstock",
+      "mcp__Tella",
+      "mcp__Claude_Docs"
+    ]
+  }
+}
