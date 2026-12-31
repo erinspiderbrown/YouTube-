@@ -198,7 +198,7 @@ def timeline():
         d = dict(v); d["T"] = round(FT(v["t"]), 3); seq.append(d)
     for s in SOUNDBITES:
         seq.append(dict(T=round(SB_START(s), 3), src=s["src"], ss=round(s["ss"] - PAD, 3), tag=s["tag"], sb=1, _sbend=round(s["ss"] + s["dur"], 3),
-                        **{k: s[k] for k in ("en", "vsrc", "vss", "quote", "who", "qtone", "crop", "name", "subs", "tr", "subfix", "lb", "bw", "slow", "rec", "fit", "vmax", "fin", "fout", "cuts") if k in s}))
+                        **{k: s[k] for k in ("en", "eny", "vsrc", "vss", "quote", "who", "qtone", "crop", "name", "subs", "tr", "subfix", "lb", "bw", "slow", "rec", "fit", "vmax", "fin", "fout", "cuts") if k in s}))
     seq.sort(key=lambda x: x["T"])
     # no flash cuts: drop any non-soundbite shot shorter than 0.9 s (the previous shot runs on instead)
     keep = []
@@ -405,7 +405,7 @@ def render_shot(i, sh, T1, OV):
         vf.append(f"[{k}:v]setpts=PTS-STARTPTS,format=rgba[o{k}];[b{k - 1}][o{k}]overlay=0:0:eof_action=pass[b{k}]")
     if sh.get("en"):
         ws = en_words(sh["en"], sh.get("_ass", sh["ss"]), dur, sh.get("_sbend"))
-        mov = ov_mov(("subs", ws), dur); k += 1; ins += ["-i", mov]
+        mov = ov_mov(("subs", ws, 42, sh["eny"]) if sh.get("eny") else ("subs", ws), dur); k += 1; ins += ["-i", mov]
         vf.append(f"[{k}:v]setpts=PTS-STARTPTS,format=rgba[o{k}];[b{k - 1}][o{k}]overlay=0:0:eof_action=pass[b{k}]")
     elif sh.get("subs"):
         ws = sub_words(sh.get("_asrc", src), sh.get("_ass", sh["ss"]), dur, sh.get("_sbend"), sh.get("subfix"))

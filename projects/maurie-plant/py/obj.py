@@ -48,7 +48,7 @@ def still(a):
         p.stdin.write(fr.tobytes())
     p.stdin.close(); p.wait(); return kind
 if __name__=="__main__":
-    A=[("sign","s_plant"),("sign","s_norman"),("sign","s_freeman"),("bib","bib"),("report","report")]+[(n,n) for n in "bottle chair room medal hand flush shelf phone".split()]
+    A=[("sign","s_plant"),("sign","s_norman"),("sign","s_freeman"),("bib","bib"),("report","report")]+[(n,n) for n in "bottle chair room medal hand flush shelf phone javelin locker stall empty letter board hall files kit podium cash spikes".split()]
     A=[a for a in A if not sys.argv[1:] or a[1] in sys.argv[1:]]
     with ProcessPoolExecutor(3) as ex:
         for f in ex.map(still,A): print(f,end=" ",flush=True)
