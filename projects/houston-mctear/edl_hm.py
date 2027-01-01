@@ -44,7 +44,7 @@ B={
  "05b":[("START","brussels",66,H),("he ran 6","rep76",202.5,H),("you know when","rc_o_watch_fast",.2,{}),("but they said","rc_o_watch0",0,{})],
  "05c":[("START","rc_h_crouch",2,{}),("and the president","rc_o_desk79",0,{})],
  "06a":[("START","rc_h_award",2,{}),("go back to","rc_j_1976",0,{}),("the boy 19","rc_h_clip75",0,{}),("he go into the","rc_h_close",2,{}),("and then his leg","rc_h_taping",0,{}),("watching it on","rc_o_tv",0,{})],
- "06b":[("START","rc_h_relay",0,{}),("a businessman named","sm84",2,H),("houston said that","rc_h_face",4,{}),("just another racehorse","rep76",183.1,H)],
+ "06b":[("START","rc_h_relay",0,{}),("a businessman named","sm84",3.4,H),("houston said that","rc_h_face",4,{}),("just another racehorse","rep76",183.1,H)],
  "06c":[("START","rc_h_aliair",2,{}),("the way harold","rc_h_harold1",1,{}),("he read ali","rc_o_shack",0,{}),("wrote a check","rc_o_check",.35,{}),("four bedroom","rc_o_brickhouse",0,{})],
  "06d":[("START","rc_o_shack",5,{}),("also walked him","rc_o_teller",2,{}),("both of them","rc_h_harold2",2,{})],
  "07a":[("START","rc_j_1975",0,{}),("winter park","rc_o_straight75",0,{}),("it's a heat","rc_h_taping",2,{}),("in the stands","rc_o_straight75",5,{})],
