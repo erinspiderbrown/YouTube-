@@ -477,7 +477,7 @@ def trans_cuts():
         if k == "none": k = "blur"
         if k == "dip" and shots[i - 1][0].get("sb"): xo_ = xo_ + 1; k = ("luma", "push", "bloom", "blur", "leak", "vpush", "zoom")[xo_ % 7]   # out of an interview: a different smooth move each time, no black blink
         elif k == "blur" and sh.get("sb"): xi_ = xi_ + 1; k = ("blur", "luma", "blur", "push")[xi_ % 4]
-        if sh.get("sb") and shots[i - 1][0].get("sb"): k = "dip"   # interview to interview: dip through black, never a hard cut
+        if sh.get("sb") and shots[i - 1][0].get("sb"): k = "zoom" if sh["src"] == shots[i - 1][0]["src"] else "dip"   # interview to interview: dip through black, never a hard cut
         if not k and not sh.get("sb") and i % 3 == 0: k = ROT[(i // 3) % len(ROT)]   # B-roll: a varied cut every ~3rd shot
         if sh.get("mid"): k = None   # hard cut: the mid-roll goes in exactly here
         if k: cuts.append((sh["T"], k))

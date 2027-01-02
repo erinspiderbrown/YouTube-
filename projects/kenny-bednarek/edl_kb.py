@@ -11,7 +11,7 @@ for k in "woman assault".split(): TAGS["rc_p_"+k]=PU2
 for k in "985 1952".split(): TAGS["rc_p_"+k]=WT
 for k in "race push replay walk".split(): TAGS["rc_s_"+k]=STA
 for k in "anon b_dedi b_disc b_humb b_resp bands bands2 bands3 bands4 dedi floor hand humb medals phone room".split(): TAGS["rc_o_"+k]=REC
-ME=cr(.86,.01,.10); XP=cr(.40,.275,.125); NW="crop=1080:608:0:700"
+ME=cr(.86,.01,.10); XP=cr(.40,.275,.125); NW="crop=1080:608:0:700"; NW2="crop=1080:608:0:610"
 CROPS_={"speakeasy":cr(.72,.277,.24),"semi25":"crop=1080:608:0:620","budfan2":"crop=900:506:160:272","gabtrain":cr(.8,.2,.02)}
 LAND=set(); VERTCROP=set(); SPLIT_AT={}
 BANNED_={"gold":[(249,289),(685,697)],"pursuit4":[(659,862),(996,1000),(1031,1099)],"rise":[(274,275),(303,316),(324,326),(335,338),(356,362)],"mom":[(3,7),(244,246),(255,257),(338,340)],"wqow":[(82,90),(96,101)],"noahwarm":[(216,228)],"knot":[(284,292)]}
@@ -38,10 +38,10 @@ SB_LIST=[   # the clip plays right BEFORE the named part
  L("20a","ncc",13.66,15.36,("Kenny Bednarek","Nightcap, September 2025","R"),lock=(.05,.3)),
  L("20a","ncc",18.00,21.50,lock=(.1,.1)),
  L("21a","speakeasy",149.90,154.9,("Noah Lyles","On the push","R"),subfix=JU),
- L("22a","citius",106.68,111.44,KB,lock=(.04,.1),subfix=[("got my number","He got my number")]),
+ L("22a","citius",106.73,111.44,KB,lock=(.06,.14),subfix=[("got my number","He got my number")]),
  L("24a","nca",3.34,8.40,("Kenny Bednarek","Nightcap, September 2025","R"),lock=(.04,.06),subfix=[("Right",""),("there","")]),
  L("25a","letsrun",239.5,243.8,("Kenny Bednarek","September 2026","R"),subfix=[("bad with","bag with")]),
- L("26a","letsrun",350.33,359.27,lock=(.03,.06),subfix=[("to be able to get a gold","To be able to get a gold")],cuts=[(4.3,6.9,"rc_o_medals",2,"")]),
+ L("26a","letsrun",350.33,359.50,lock=(.12,.3),subfix=[("to be able to get a gold","To be able to get a gold")],cuts=[(4.3,6.9,"rc_o_medals",2,"")]),
 ]
 H=dict(hold=1); Z=lambda s:dict(hold=1,slow=s)
 p=lambda n,t=0:("rc_p_"+n,t,{}); o_=lambda n,t=0:("rc_o_"+n,t,{}); s_=lambda n,t=0:("rc_s_"+n,t,{}); k_=lambda t:("lastprac",t,H); u=lambda t:("pursuit4",t,H)
@@ -57,21 +57,21 @@ B={
  "07a":[Q("START",o_("b_resp",6)),Q("so it was never",p("foxshove")),Q("7 weeks later",v("nca",.1))],
  "08a":[Q("START",k_(570)),Q("so he walked",s_("walk")),Q("and noah told",v("noahwarm",33)),Q("and he used",v("noahwarm",87))],
  "09a":[Q("START",o_("room",4)),Q("nobody need",p("assault")),Q("they both say",s_("walk",4)),Q("the headband still",o_("bands2"))],
- "10a":[Q("START",o_("b_humb")),Q("him and his twin",v("gold",607)),Q("and a single mama",v("mom",60)),Q("small town",v("gold",90)),Q("his grades",v("gold",527)),Q("so he went",v("rise",224.4)),Q("then he brought",o_("medals")),Q("and the local",v("wqow",4))],
+ "10a":[Q("START",o_("b_humb")),Q("him and his twin",v("gold",607)),Q("and a single mama",v("mom",210)),Q("small town",v("gold",90)),Q("his grades",v("gold",527)),Q("so he went",v("rise",224.4)),Q("then he brought",o_("medals")),Q("and the local",v("wqow",4))],
  "11a":[Q("START",v("mom",120)),Q("now this him",v("citius",20))],
  "12a":[Q("START",v("citius",180)),Q("and then at worlds",v("citm5",20)),Q("noah beat him",v("noahblk",11))],
  "12b":[Q("START",v("noahblk",296)),Q("he did give noah",v("citius",170)),Q("so i ain't",o_("bands3"))],
  "13a":[Q("START",o_("b_disc")),Q("cause discipline",k_(468)),Q("it's knowing",u(896))],
- "13b":[Q("START",o_("anon",2)),Q("most of it was",c("tsexp",815,XP)),Q("but they'd slide",o_("anon",7)),Q("one post asked",v("gabtrain",808)),Q("stuff like that",v("gabtrain",1060))],
+ "13b":[Q("START",o_("anon",2)),Q("most of it was",c("tsexp",822.6,XP)),Q("but they'd slide",o_("anon",7)),Q("one post asked",v("gabtrain",808)),Q("stuff like that",v("gabtrain",1060))],
  "14a":[Q("START",v("gabint",100)),Q("she said she did",p("gabby")),Q("and she was pretty",c("tsexp",97,XP)),Q("then she said",p("wink")),Q("philly had",k_(541)),Q("kenny was in it",k_(101)),Q("so was a whole",v("semi25",1.0))],
  "15a":[Q("START",v("knot",68)),Q("trying to be",p("jun")),Q("so whoever",v("knot",260))],
  "15b":[Q("START",p("gone")),Q("nobody put",o_("anon",5)),Q("so all of",c("tsexp",140,XP)),Q("and one name",c("tsexp",300,ME))],
  "16a":[Q("START",c("tsexp",310,ME)),Q("and the other",k_(9)),Q("cause somebody",o_("anon",2)),Q("and look what",c("tsexp",600,ME))],
- "17a":[Q("START",c("tsexp",640,ME)),Q("then it's the week",v("noahwarm",47)),Q("and noah williams",c("erinbeef",74,NW)),Q("he talking like",v("noahwarm",114))],
+ "17a":[Q("START",c("tsexp",640,ME)),Q("then it's the week",v("noahwarm",47)),Q("and noah williams",c("erinbeef",82.6,NW2)),Q("he talking like",v("noahwarm",114))],
  "18a":[Q("START",v("knot",132)),Q("and they said it",p("jun",2)),Q("3 days after",s_("push",1.2)),Q("so when shannon",v("ncc",.4))],
  "19a":[Q("START",u(945.1))],
- "20a":[Q("START",o_("anon",1)),Q("and nobody ever",k_(400)),Q("he been accused",k_(570)),Q("but somebody asked",v("noahwarm",422))],
- "21a":[Q("START",v("knot",4.6)),Q("so junelle say",p("jun",3)),Q("williams say",c("erinbeef",80,NW)),Q("kenny say it",k_(720)),Q("and noah say",p("woman")),Q("i think they all",o_("anon",6)),Q("that's just my",c("tsexp",700,ME))],
+ "20a":[Q("START",k_(420)),Q("and nobody ever",k_(400)),Q("he been accused",k_(570)),Q("but somebody asked",v("noahwarm",422))],
+ "21a":[Q("START",v("knot",4.6)),Q("so junelle say",p("jun",3)),Q("williams say",c("erinbeef",86.6,NW2)),Q("kenny say it",k_(720)),Q("and noah say",p("woman")),Q("i think they all",o_("anon",6)),Q("that's just my",c("tsexp",700,ME))],
  "21b":[Q("START",o_("b_disc",3)),Q("i can take",k_(762))],
  "22a":[Q("START",o_("phone")),Q("if you got a problem",p("call")),Q("and he right",u(540)),Q("but he had",o_("phone",5)),Q("he showed out",s_("replay",.6))],
  "22b":[Q("START",c("tsexp",740,ME)),Q("i ain't trippin",o_("anon",8)),Q("but he told",v("ncc",2)),Q("you don't block",u(896)),Q("discipline coming",o_("bands4"))],
