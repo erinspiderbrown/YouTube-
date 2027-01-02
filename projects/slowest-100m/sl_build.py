@@ -372,17 +372,17 @@ def render_shot(i, sh, T1, OV):
     if sb: base += f",scale='trunc(1920*(1+0.05*t/{dur:.3f})/2)*2':-2:eval=frame:flags=bicubic,crop=1920:1080"   # interviews never sit still
     vf = [base + ",fps=24,format=yuva420p[b0]"]; k = 0
     for c0, c1, csrc, css, ccrop in sh.get("cuts", ()):
-        c1 = min(c1, dur - .8)
+        c1 = min(c1, dur - .8) if c1 < 90 else dur + .3   # c1=99: the cutaway stays up to the end of the interview
         if c1 - c0 < 1: continue
         k += 1; ins += ["-ss", f"{css:.3f}", "-t", f"{c1 - c0:.3f}", "-i", f"{REAL}/{csrc}.mp4"]
         ff = (f"{ccrop}," if ccrop and ccrop != "ph" else "") + "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080" if ccrop != "ph" else \
              f"scale=478:992:force_original_aspect_ratio=increase:flags=lanczos,crop=478:992,format=yuv444p,pad=1920:1080:721:108:color=black[cp{k}];movie={CS}/frame_ph.png,format=rgba[cf{k}];[cp{k}][cf{k}]overlay=0:0:format=auto"
         vf.append(f"[{k}:v]setpts=PTS-STARTPTS,{ff},setsar=1,{GRADE_CG if csrc.startswith(('rc_', 'obj_')) else GRADE},fps=24,format=yuva420p{',fade=t=in:st=0:d=0.22:alpha=1' if c0 > 0 else ''},fade=t=out:st={c1 - c0 - .25:.3f}:d=0.22:alpha=1,setpts=PTS+{c0:.3f}/TB[c{k}];"
                   f"[b{k - 1}][c{k}]overlay=0:0:eof_action=pass:enable='between(t,{c0:.3f},{c1:.3f})'[b{k}]")
-    notag = "".join(f"*not(between(t,{c0:.3f},{min(c1, dur - .8):.3f}))" for c0, c1, *_ in sh.get("cuts", ()))
+    notag = "".join(f"*not(between(t,{c0:.3f},{min(c1, dur - .8) if c1 < 90 else dur + .3:.3f}))" for c0, c1, *_ in sh.get("cuts", ()))
     for c0, c1, csrc, *_ in sh.get("cuts", ()):
         lab = "Recreation" if csrc.startswith(("rc_o_",)) else _T.get(csrc, "")
-        c1 = min(c1, dur - .8)
+        c1 = min(c1, dur - .8) if c1 < 90 else dur + .3   # c1=99: the cutaway stays up to the end of the interview
         if not lab or c1 - c0 < 1: continue
         k += 1; ins += ["-loop", "1", "-t", f"{dur:.3f}", "-i", tag_png(lab)]
         vf.append(f"[{k}:v]format=rgba[o{k}];[b{k - 1}][o{k}]overlay=0:0:enable='between(t,{c0:.3f},{c1 - .1:.3f})'[b{k}]")
@@ -614,7 +614,7 @@ def stage_audio():
 
 def stage_mux():
     shots, ov, end = TL()
-    pic = f"{R}/picture_tr.mp4"
+    pic = f"{R}/picture_tr3.mp4"
     run(["ffmpeg", "-v", "error", "-y", "-i", pic, "-i", f"{R}/mix.wav", "-map", "0:v", "-map", "1:a",
          "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-t", f"{end:.2f}", "-movflags", "+faststart", OUT])
     print("wrote", OUT)

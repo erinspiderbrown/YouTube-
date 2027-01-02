@@ -24,15 +24,15 @@ export const SC={
 const SUIT={skin:'#5b3a29',top:'#20242c',sleeve:'#20242c',shorts:'#20242c',leg:'#20242c',shoe:'#0e0e10',hair:'#120e0c',man:{f:.075,b:.06}};
 const CAST=[NAS,{...SUIT,man:{f:.09,b:.07},top:'#b8375f',sleeve:'#b8375f',shorts:'#7d2544',leg:'#7d2544',hijab:'#d0517a',h:.93},{...SUIT,top:'#e9ecef',sleeve:'#e9ecef',shorts:'#3a4150',leg:'#3a4150'},{...SUIT}];
 const NM=[['Nasra',''],['The federation',''],['The universities',''],['The minister','']];
-function leg(i,close){return()=>{const a=person(CAST[i]),b=person(CAST[i+1]),s=baton();const X=18+i*24;return{dur:5.2,fr(t){
-  if(close)t+=1.2;const v=5.2,hx=X,T0=2.35;let xa=hx-1.18+(t-T0)*v;if(t>T0+.15)xa=hx-1.18+.15*v+(1-Math.exp(-(t-T0-.15)*1.9))*v/1.9;const ub=Math.max(0,t-(T0-1.0));const xb=t<T0-1?hx-1.9:(hx-1.9+ (ub<1?ub*ub*.5*3.8:1.9+(ub-1)*v*.98));
+function leg(i,close){return()=>{const a=person(CAST[i]),b=person(CAST[i+1]),s=baton();const X=18+i*24;return{dur:close?5.7:5.2,fr(t){
+  if(close)t=1.5+t*.42;const v=5.2,hx=X,T0=2.35;let xa=hx-1.18+(t-T0)*v;if(t>T0+.15)xa=hx-1.18+.15*v+(1-Math.exp(-(t-T0-.15)*1.9))*v/1.9;const ub=Math.max(0,t-(T0-1.0));const xb=t<T0-1?hx-1.9:(hx-1.9+ (ub<1?ub*ub*.5*3.8:1.9+(ub-1)*v*.98));
   const pa={x:xa,z:4.25,ry:Math.PI/2},pb={x:xb,z:4.75,ry:Math.PI/2};
   a.pose('run',t*1.05*(1));if(t>T0+1.1)a.pose('walk',t);a.put(pa);if(t<T0-1){b.pose('idle',t);}else b.pose('run',(t)*1.05+.3);b.put(pb);
   const ra=ez((t-(T0-.8))/.45)*(1-ez((t-T0-.15)/.4)),rb=ez((t-(T0-1.1))/.45)*(1-ez((t-T0-.15)/.35));
   arm(a,1,Math.PI/2,.86,-.18,ra);arm(b,-1,Math.PI/2,-.9,-.28,rb);
   const ha=a.B.LeftHand.getWorldPosition(new THREE.Vector3()),hb=b.B.RightHand.getWorldPosition(new THREE.Vector3());const u=ez((t-T0+.12)/.24);const q=(p,n)=>{const v=new THREE.Vector3(0,1,0).transformDirection(p.B[n+'Hand'].matrixWorld);return v;};
   const da=q(a,'Left'),db=q(b,'Right').negate();const d=da.lerp(db,u).normalize();s.position.copy(ha.lerp(hb,u)).addScaledVector(d,.07);s.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d);
-  const m=(Math.min(xa,hx+2)+xb)/2;const cx=t<T0?mix(hx-3.2,hx,ez(t/T0)):mix(hx,xb-.2,ez((t-T0)/1.3));const d_=key(t,[[0,8.2],[2.1,4.9],[2.9,4.7],[4.2,6.6],[6,6.9]])[0];if(close){const bx=hx-.55+(t-T0)*4.6;look([bx+.7,1.5,4.5+(t<T0?2.1:2.1+(t-T0)*.7)],[bx,1.3,4.5]);}else look([cx+1.6,1.45,4.5+d_],[cx,1.08,4.5]);fov(33);sunAt(cx,4.5,12);
+  const m=(Math.min(xa,hx+2)+xb)/2;const cx=t<T0?mix(hx-3.2,hx,ez(t/T0)):mix(hx,xb-.2,ez((t-T0)/1.3));const d_=key(t,[[0,8.2],[2.1,4.9],[2.9,4.7],[4.2,6.6],[6,6.9]])[0];if(close){const bx=mix(hx-.55+(t-T0)*(t<T0?4.6:1.2),xb-.4,ez((t-T0+.2)/.5));look([bx+.7,1.5,4.5+(t<T0?2.1:2.1+(t-T0)*.7)],[bx,1.3,4.5]);}else look([cx+1.6,1.45,4.5+d_],[cx,1.08,4.5]);fov(33);sunAt(cx,4.5,12);
   return()=>{if(close)return;label(head(a),NM[i][0],'',1-ez((t-T0-.5)/.5));label(head(b),NM[i+1][0],'',ez((t-T0-.1)/.4));}}}}}
 SC.hand=leg(0,1);SC.leg1=leg(0);SC.leg2=leg(1);SC.leg3=leg(2);
 SC.drop=()=>{const a=person(CAST[3]),s=baton();return{dur:7,fr(t){const X=62,v=1.35;const pa={x:X+t*v,z:4.3,ry:Math.PI/2};a.pose('walk',t);a.put(pa);const T=1.5;const h=a.B.LeftHand.getWorldPosition(new THREE.Vector3());
