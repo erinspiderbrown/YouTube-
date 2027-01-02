@@ -1,0 +1,11 @@
+# Facts: The Slowest 100m (Nasra Abukar Ali)
+- Women's 100m round 1, heat 3, World University Games, Chengdu, 1 Aug 2023. 11.58 Gabriela Silva Mourao, 11.98, 12.02, 12.02, 13.15, **21.81** Nasra. Next slowest in the whole round 13.64. She is in lane 4 (sticker and block number in the footage).
+- "Slowest ever" is the media's wording; nobody keeps that record (Wikipedia says it can't be confirmed).
+- Women's 200m world record 21.34 (1988). Average pace puts her about 53 m in when the winner finished.
+- 100m on hands and feet: men 14.55 (Ryusei Yonee, 2025), women 22.00. Women 85-89: 17.97 Kathy Bergen, July 2025.
+- Nasra's own account (TRT Afrika, 3 Aug 2023): no women came forward, "I volunteered"; about one month of training; pulled a muscle and finished; officials "saw me off"; "I am now the laughing stock because I did not win. Had I won, they would never have disowned me."
+- Federation chair told BBC Somali she had trained two years (via Wikipedia). Kinship is the minister's claim; the Telegraph said it "has not yet been confirmed". Chair didn't answer VOA.
+- Minister apologised, said the ministry didn't know, suspended the chair for "abuse of power, nepotism, and defaming the name of the nation". No registered Somali University Sports Association. Association of Somali Universities: sent no runners (Al Jazeera).
+- VOA: seen off at the airport by officials and the ambassador (state TV post).
+- No outcome of the promised legal action found (searched Jan 2027).
+- Samia Yusuf Omar: 200m at the 2008 Olympics, last in her heat, 32 s, about 8 s behind; shoes donated by another team; trained at a bombed-out stadium with potholes (Al Jazeera, Teresa Krug). Krug on the NYRR podcast: officials told her they picked the short race to limit her time on the track, and Samia wasn't told. Died crossing the sea in 2012, aged 21.
