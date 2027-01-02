@@ -291,8 +291,8 @@ def sub_words(src, ss, dur, end=None, fix=None):
     try: segs = json.load(open(f"{REAL}/{src}_words.json"))
     except FileNotFoundError: return []
     lim = min(ss + dur, end - 0.02) if end else ss + dur
-    ws = [[w["w"].strip(), round(w["s"] - ss, 2), round(w["e"] - ss, 2)] for sg in segs for w in sg["words"]
-          if w["s"] >= ss - 0.05 and w["s"] <= lim and w["w"].strip()]
+    ws = [[w["w"].strip(), round(max(0, w["s"] - ss), 2), round(w["e"] - ss, 2)] for sg in segs for w in sg["words"]
+          if (w["s"] >= ss - 0.05 or (w["s"] + w["e"]) / 2 > ss + 0.08) and w["s"] <= lim and w["w"].strip()]
     def norm(x): return "".join(c for c in x.lower() if c.isalnum())
     for old, new in list(fix or []) + SUBFIX:
         ot = [norm(x) for x in old.split()]; i = 0
@@ -302,7 +302,7 @@ def sub_words(src, ss, dur, end=None, fix=None):
                 nw = new.rstrip(".,!?") + trail
                 if nw != ws[i][0] or len(ot) > 1: ws[i] = [nw, ws[i][1], ws[i + len(ot) - 1][2]]; del ws[i + 1:i + len(ot)]
             i += 1
-    return [tuple(w) for w in ws]
+    return [tuple(w) for w in ws if any(c.isalnum() for c in w[0])]
 
 def en_words(en, ss, dur, end=None):
     """en: [(clip_t, English line), ...] -> words spread evenly over each line's span, relative to the shot start."""

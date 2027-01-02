@@ -60,7 +60,7 @@ It was a page on Twitter called Track Spice. Most of it was regular, clips and r
 
 ## Part 14
 
-May twenty twenty-five, Gabby got tired of it. She said she did some diggin' online and she was pretty sure who was behind it. Den she said she'd see one of 'em in Philly, and she put a wink on it. Philly had a big meet comin' up two weeks later. Kenny was in it. So was a whole lot of other people.
+May twenty twenty-five, Gabby Thomas got tired of it. She said she did some diggin' online and she was pretty sure who was behind it. Den she said she'd see one of 'em in Philly, and she put a wink on it. Philly had a big meet comin' up two weeks later. Kenny was in it. So was a whole lot of other people.
 
 ## Part 15
 
