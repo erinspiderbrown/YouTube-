@@ -50,6 +50,10 @@ So check da board. Too much to drink, sleep at somebody else house, wake up and 
 
 Third square, and it's only six days later. August twenty-third. Da letter about dat Sunday already been sent. It's eight thirty in da mornin', and dis time she home.
 
+[CLIP: come in / come with me]
+
+Da tester wasn't goin' to no TV studio. Ain't no tellin' if dey would even let 'em in da door.
+
 ## Part 9
 
 And I'ma give her dis one, 'cause most of it check out. Da tester side is da one who said do it later. She agreed to it, and she gave 'em da sample dat same day. And da ruling admit nobody told her it could still count against her. Dey put dat in a footnote, in da lil bitty letters at da bottom.
@@ -66,9 +70,9 @@ Last square. November fourteenth.
 
 If your family in da hospital, go to da hospital. I don't care what no app say. And dat's da only date left for it, so dat's where I got it.
 
-But she called dat her last one, like dat's da one dat got her. It ain't. Da ruling say da fourth one don't even count toward da ban. She already had three. Take da hospital off da board, and she still banned.
+But she called dat her last one, like dat's da one dat got her banned, and it ain't. Da ruling say da fourth one don't even count toward da ban.
 
-And den she said dis.
+She already had three. Take da hospital off da board, and she still banned. And she say da Family Feud one went all da way to court.
 
 ## Part 12
 

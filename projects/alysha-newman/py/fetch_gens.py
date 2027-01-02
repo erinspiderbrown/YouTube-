@@ -8,4 +8,12 @@ for g,l in M.items():
     o=f"{S}/vo2/{l}_{g}.mp3"
     if g in U and not os.path.exists(o): subprocess.run(["curl","-sSf","-o",o,U[g]])
     if not os.path.exists(o): print("missing",l,g)
+for g,l in json.load(open(S+"/sfx.json")).items():
+    o=f"{S}/sfx/{l}.mp3"
+    if g in U and not os.path.exists(o): subprocess.run(["curl","-sSf","-o",o,U[g]])
+    if not os.path.exists(o): print("missing sfx",l,g)
+for g,l in json.load(open(S+"/imgs.json")).items():
+    o=f"{S}/img/{l}.png"
+    if g in U and not os.path.exists(o): subprocess.run(["curl","-sSf","-o",o,U[g]])
+    if not os.path.exists(o): print("missing img",l,g)
 print(len(os.listdir(S+"/vo2")))

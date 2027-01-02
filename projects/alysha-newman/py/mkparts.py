@@ -6,6 +6,7 @@ for n,b in re.findall(r"## Part (\d+)\n(.*?)(?=\n## |\Z)",s,re.S):
         global cur,i
         if cur: out[f"{int(n):02d}{'abcdefgh'[i]}"]=cur; i+=1; cur=""
     for p in ps:
+        if p.startswith('[CLIP'): put(); continue
         if cur and len(cur)+len(p)>330: put()
         cur=(cur+" "+p).strip()
     put()
