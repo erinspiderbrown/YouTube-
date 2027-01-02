@@ -1,0 +1,47 @@
+<!doctype html><html><body style="margin:0;background:#000"><script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+<script type="module">
+import * as T from 'three'; import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js'; import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
+const W=1920,H=1080,r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true}); r.setSize(W,H); r.shadowMap.enabled=true; r.shadowMap.type=T.PCFSoftShadowMap; r.toneMapping=T.ACESFilmicToneMapping; r.toneMappingExposure=.95; document.body.append(r.domElement);
+const s=new T.Scene(); s.background=new T.Color(0x05070a); s.fog=new T.Fog(0x05070a,14,34);
+const pm=new T.PMREMGenerator(r); s.environment=pm.fromScene(new RoomEnvironment(),.04).texture; s.environmentIntensity=.16;
+const cam=new T.PerspectiveCamera(30,W/H,.1,80);
+const CW=[2.5,3.7,3.7],RH=1.05,G=.1,X=[]; {let x=-(CW.reduce((a,b)=>a+b)+G*2)/2; for(const w of CW){X.push(x+w/2);x+=w+G;}}
+const Y=i=>1.5*(RH+G)-i*(RH+G);
+const metal=new T.MeshStandardMaterial({color:0x15181c,metalness:.9,roughness:.38}), steel=new T.MeshStandardMaterial({color:0x8b9299,metalness:1,roughness:.3});
+const bx=(w,h,d,x,y,z,m,rr=.03)=>{const o=new T.Mesh(new RoundedBoxGeometry(w,h,d,3,rr),m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;s.add(o);return o};
+const TW=CW.reduce((a,b)=>a+b)+G*2, TH=4*RH+3*G;
+bx(TW+1.2,.34,.9,0,TH/2+.72,0,metal); bx(TW+1.2,.34,.9,0,-TH/2-.36,0,metal); bx(.36,TH+1.42,.9,-TW/2-.42,.18,0,metal); bx(.36,TH+1.42,.9,TW/2+.42,.18,0,metal); bx(TW+.9,TH+1,.1,0,.18,-.55,new T.MeshStandardMaterial({color:0x050608,roughness:.9}));
+// bulbs round the frame
+const bulbM=new T.MeshStandardMaterial({color:0xffffff,emissive:0xe9f1ff,emissiveIntensity:2.2,roughness:.3}),bg=new T.SphereGeometry(.055,14,10);
+const bulbs=[];for(let i=0;i<=26;i++){const x=-TW/2-.42+i*(TW+.84)/26;for(const y of[TH/2+.72,-TH/2-.36]){const b=new T.Mesh(bg,bulbM);b.position.set(x,y,.48);s.add(b);bulbs.push(b)}}
+for(let j=1;j<11;j++){const y=-TH/2-.36+j*(TH+1.08)/11;for(const x of[-TW/2-.42,TW/2+.42]){const b=new T.Mesh(bg,bulbM);b.position.set(x,y,.48);s.add(b)}}
+bx(.5,4,.5,-TW/2+1,-TH/2-2.4,-.2,metal);bx(.5,4,.5,TW/2-1,-TH/2-2.4,-.2,metal);
+const fl=new T.Mesh(new T.PlaneGeometry(60,40),new T.MeshStandardMaterial({color:0x0a0d11,metalness:.6,roughness:.28}));fl.rotation.x=-Math.PI/2;fl.position.y=-4.1;fl.receiveShadow=true;s.add(fl);
+function tex(w,h,draw){const c=document.createElement('canvas');c.width=w*280;c.height=h*280;const g=c.getContext('2d');draw(g,c.width,c.height);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t}
+const FONT='"Liberation Sans"';
+const dark=(i,j)=>tex(CW[j],RH,(g,w,h)=>{const q=g.createLinearGradient(0,0,0,h);q.addColorStop(0,'#1b2530');q.addColorStop(1,'#0c1219');g.fillStyle=q;g.fillRect(0,0,w,h);if(j==0){g.strokeStyle='#8fa0b0';g.lineWidth=5;g.beginPath();g.arc(w/2,h/2,h*.3,0,7);g.stroke();g.fillStyle='#dfe7ee';g.font=`${h*.38}px ${FONT}`;g.textAlign='center';g.textBaseline='middle';g.fillText(i+1,w/2,h/2+6)}});
+const lit=(j,a,b)=>tex(CW[j],RH,(g,w,h)=>{const q=g.createRadialGradient(w/2,h/2,10,w/2,h/2,w*.62);q.addColorStop(0,'#f4f8fb');q.addColorStop(1,'#c9d5de');g.fillStyle=q;g.fillRect(0,0,w,h);g.fillStyle='#0c1014';g.textAlign='center';g.textBaseline='middle';let f=h*(b?.33:.36);g.font=`bold ${f}px ${FONT}`;while(g.measureText(a).width>w*.88){f*=.95;g.font=`bold ${f}px ${FONT}`}g.fillText(a,w/2,h*(b?.38:.52));if(b){g.font=`${h*.2}px ${FONT}`;g.fillStyle='#3a444d';g.fillText(b,w/2,h*.74)}});
+const gt=(()=>{const c=document.createElement('canvas');c.width=c.height=128;const g=c.getContext('2d'),q=g.createRadialGradient(64,64,2,64,64,64);q.addColorStop(0,'rgba(200,222,255,.55)');q.addColorStop(.3,'rgba(160,195,240,.16)');q.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=q;g.fillRect(0,0,128,128);return new T.CanvasTexture(c)})();
+s.children.filter(o=>o.material===bulbM).forEach(o=>{const p=new T.Sprite(new T.SpriteMaterial({map:gt,blending:T.AdditiveBlending,depthWrite:false,transparent:true}));p.position.copy(o.position);p.position.z+=.07;p.scale.setScalar(.62);s.add(p)});
+// header strip
+const hm=(j,t)=>{const o=new T.Mesh(new T.PlaneGeometry(CW[j],.4),new T.MeshBasicMaterial({transparent:true,toneMapped:false,map:tex(CW[j],.4,(g,w,h)=>{g.clearRect(0,0,w,h);g.fillStyle='#e8eef3';g.font=`${h*.56}px ${FONT}`;g.textAlign='center';g.textBaseline='middle';g.fillText(t,w/2,h/2)})}));o.position.set(X[j],TH/2+.28,.3);s.add(o)};
+hm(0,'The date');hm(1,'In writing');hm(2,'On the podcast');
+const P={};for(let i=0;i<4;i++)for(let j=0;j<3;j++){const p=new T.Group();p.position.set(X[j],Y(i),0);const side=new T.MeshStandardMaterial({color:0x222a32,metalness:.8,roughness:.4});
+ const b=new T.Mesh(new RoundedBoxGeometry(CW[j],RH,.2,3,.03),side);b.castShadow=b.receiveShadow=true;p.add(b);
+ const fm=new T.MeshPhysicalMaterial({map:dark(i,j),roughness:.22,metalness:.1,clearcoat:.8,clearcoatRoughness:.15});const f=new T.Mesh(new T.PlaneGeometry(CW[j]-.07,RH-.07),fm);f.position.z=.104;p.add(f);
+ const km=new T.MeshStandardMaterial({color:0x000000,emissive:0xffffff,emissiveIntensity:.8,roughness:.9,envMapIntensity:0});const k=new T.Mesh(new T.PlaneGeometry(CW[j]-.07,RH-.07),km);k.position.z=-.104;k.rotation.x=Math.PI;p.add(k);s.add(p);P[i+'_'+j]={p,km,f,t:{}}}
+const key=new T.SpotLight(0xf2f7ff,260,40,.6,.6,1.6);key.position.set(-6,8,11);key.target.position.set(0,0,0);key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.bias=-.0004;s.add(key,key.target);
+const rim=new T.SpotLight(0x9fc4e8,200,40,.7,.8,1.6);rim.position.set(9,5,5);s.add(rim,rim.target);
+const beam=(x,c)=>{const g=new T.ConeGeometry(2.1,13,40,1,true);const m=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,side:T.DoubleSide,uniforms:{c:{value:new T.Color(c)}},vertexShader:'varying vec2 u;varying vec3 n,v;void main(){u=uv;n=normalMatrix*normal;vec4 p=modelViewMatrix*vec4(position,1.);v=-p.xyz;gl_Position=projectionMatrix*p;}',fragmentShader:'uniform vec3 c;varying vec2 u;varying vec3 n,v;void main(){float e=pow(abs(dot(normalize(n),normalize(v))),2.2);gl_FragColor=vec4(c,e*pow(u.y,1.6)*.16);}'});const o=new T.Mesh(g,m);o.position.set(x,3.2,-4);o.rotation.z=x*.035;s.add(o)};
+[-9,-4.5,4.5,9].forEach(x=>beam(x,0xbfd6ee));
+const ez=x=>{x=Math.min(1,Math.max(0,x));return x*x*x*(x*(6*x-15)+10)};
+// shot: {cam:[[t,x,y,z,lx,ly]], cells:{"i_j":{text:[a,b], t:flipstart or -9 (already up)}}}
+window.setShot=q=>{window.Q=q;for(const k in P){const c=q.cells[k];P[k].seq=c?(Array.isArray(c[0])?c:[c]):[];}};
+window.frame=t=>{const q=window.Q;for(const k in P){const o=P[k],j=+k[2];let a=0,cur=null;for(const c of o.seq){const e=ez((t-c[2])/.62);const u=(t-c[2])/.62;if(u>0){const bounce=u>1?Math.exp(-(u-1)*5)*Math.sin((u-1)*14)*.05:0;
+   if(c[0]===null){a=Math.PI*(1+e);cur=u<.5?cur:null}else if(!cur){a=Math.PI*e+bounce;cur=c}else{a=Math.PI*(1+2*e)+bounce;if(u>.5)cur=c}}}
+  if(cur){const id=cur[0]+'|'+(cur[1]||'');if(!o.t[id])o.t[id]=lit(j,cur[0],cur[1]);if(o.km.emissiveMap!==o.t[id]){o.km.emissiveMap=o.t[id];o.km.needsUpdate=true}}
+  o.p.rotation.x=-a;const dimmed=q.focus&&q.focus.length&&!q.focus.includes(k);o.km.emissiveIntensity=dimmed?.8-.55*ez((t-(q.focusT||0))/.6):.8}
+ const C=q.cam;let c=C[C.length-1].slice(1);for(let i=0;i<C.length-1;i++)if(t<=C[i+1][0]){const e=ez((t-C[i][0])/(C[i+1][0]-C[i][0]));c=C[i].slice(1).map((v,n)=>v+(C[i+1][n+1]-v)*e);break}
+ if(t<C[0][0])c=C[0].slice(1);cam.position.set(c[0],c[1],c[2]);cam.lookAt(c[3],c[4],0);r.render(s,cam)};
+window.ready=1;
+</script></body></html>
