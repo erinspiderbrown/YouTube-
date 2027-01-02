@@ -86,7 +86,7 @@ Fred Kerley missed his, and they gave him the whole two years. Christian Coleman
 
 ## Part 17
 
-And she got a point. I been said how I feel about anti-doping, I think most of it is for show. Nobody in this whole case ever said she took nothin'. The ruling say it ain't no sign she was hidin' from 'em. They told her she could leave, she came back and did the test, and they still hit her with it.
+And she got a point. I been said how I feel about anti-doping, I think most of it just a show. Nobody in this whole case ever said she took nothin'. The ruling say it ain't no sign she was hidin' from 'em. They told her she could leave, she came back and did the test, and they still hit her with it.
 
 But you can't tell me the system is broke, and then tell the system one thing and the podcast another.
 

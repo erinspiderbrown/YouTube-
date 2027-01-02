@@ -15,7 +15,7 @@ for a,t1 in shots:
         T=a["T"]; stop=a["_sbend"]; bites.append((adj(T),adj(T)+t1-T))
         for i,(c,tx) in enumerate(a["en"]): cues.append((adj(T)+c-a["ss"],adj(T)+(a["en"][i+1][0] if i+1<len(a["en"]) else stop)-a["ss"],tx))
         continue
-    if not a.get("subs"): continue
+    if not (a.get("sb") or a.get("subs")): continue
     T=a["T"]; ws=M.sub_words(a["src"],a["ss"],t1-T,a.get("_sbend"),a.get("subfix")); bites.append((adj(T),adj(T)+t1-T))
     cur=[]
     for w in ws:
@@ -31,6 +31,7 @@ for c in open("/tmp/claude-0/s/851109951036/scratchpad/an/vo.srt").read().split(
         if a<x<b:
             if b>y: a=y+.05
             else: b=x-.05
+        elif x-.1<=a<y: d=y+.05-a; a+=d; b=max(b,a+.6)
     cues.append((a,b," ".join(l[2:])))
 cues=[(a,b,re.sub(r'\s+',' ',t).strip()) for a,b,t in cues if t.strip()]; cues.sort(); out=[]
 cues=[(x,MR_T if x<MR_T-.3 and y>MR_T else y,t) if x<MR_T-.3 else (max(x,MR_T+MR) if x<MR_T+MR else x,y,t) for x,y,t in cues]

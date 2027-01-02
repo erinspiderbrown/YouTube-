@@ -100,7 +100,7 @@ Fred Kerley missed his, and dey gave him da whole two years. Christian Coleman g
 
 ## Part 17
 
-And she got a point. I been said how I feel about anti-doping, I think most of it is for show. Nobody in dis whole case ever said she took nothin'. Da ruling say it ain't no sign she was hidin' from 'em. Dey told her she could leave, she came back and did da test, and dey still hit her wit it.
+And she got a point. I been said how I feel about anti-doping, I think most of it just a show. Nobody in dis whole case ever said she took nothin'. Da ruling say it ain't no sign she was hidin' from 'em. Dey told her she could leave, she came back and did da test, and dey still hit her wit it.
 
 But you can't tell me da system is broke, and den tell da system one thing and da podcast another.
 
