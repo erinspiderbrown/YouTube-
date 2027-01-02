@@ -16,23 +16,23 @@ def L(part,src,a,b,nm=None,**o):
     if src not in("feud","resp"): o.setdefault("subs",1)
     if nm: o["name"]=nm
     return ((("END",) if part=="END" else ("^",part)),src,a,b,TAGS[src],o)
-PRE_SB=("gracie",1452.72,1457.0,AAH,dict(fin=.05,fout=.18,subs=1,subfix=[("8 30","8:30")],name=("Alysha Newman","Olympic bronze medalist, pole vault","R")))
+PRE_SB=("gracie",1452.56,1457.0,AAH,dict(fin=.05,fout=.18,subs=1,subfix=[("8 30","8:30")],name=("Alysha Newman","Olympic bronze medalist, pole vault","R")))
 SB_LIST=[   # the clip plays right BEFORE the named part
  L("03a","feud",26.82,32.11,lock=(0.05,0.3),vmax=5.2),
  L("04a","cbcof",106.53,112.5,lock=(0.1,0.3),vsrc="poles",vss=12.2,),
- L("05a","resp",72.05,78.72,lock=(0.03,0.05)),
+ L("05a","resp",71.90,78.72,lock=(0.09,0.05)),
  L("06a","gracie",1265.04,1270.36,("Alysha Newman",AAH,"R"),lock=(0.03,0.05),vmax=3.4,cuts=[(3.3,4.45,"rc_o_knock",7,"")]),
  L("08b","gracie",1463.31,1466.22,lock=(0.05,0.06),cuts=[(0,1.2,"rc_o_glass",6,"")]),
- L("09a","gracie",1487.81,1493.02,lock=(0.03,0.3)),
- L("10a","resp",80.19,86.96,lock=(0.03,0.06)),
+ L("09a","gracie",1487.56,1493.02,lock=(0.06,0.3)),
+ L("10a","resp",79.72,86.96,lock=(0.14,0.06)),
  L("11a","gracie",1564.59,1570.15,lock=(0.08,0.2),vmax=3.7),
- L("12a","gracie",1062.34,1068.0,lock=(0.03,0.3),vmax=4.2),
+ L("12a","gracie",1062.205,1067.75,lock=(0.03,0.3),vmax=4.2),
  L("14a","gracie",1011.32,1016.19,lock=(0.05,0.2)),
- L("15a","gracie",690.8,694.55,lock=(0.04,0.2),vmax=3.3),
- L("16a","paris",125.34,131.31,lock=(0.04,0.2),vsrc="poles",vss=3.0),
+ L("15a","gracie",690.60,694.55,lock=(0.03,0.2),vmax=3.3),
+ L("16a","paris",125.30,131.31,lock=(0.09,0.2),vsrc="poles",vss=3.0),
  L("17a","gracie",1703.53,1706.5,lock=(0.03,0.08)),
- L("17b","gracie",1695.69,1697.78,lock=(0.05,0.12),cuts=[(0,1.05,"poles",102,"")]),
- L("END","resp",100.31,102.84,lock=(0.03,0.06)),
+ L("17b","gracie",1695.78,1697.78,lock=(0.03,0.12),cuts=[(0,1.05,"poles",102,"")]),
+ L("END","resp",100.21,102.84,lock=(0.09,0.06)),
 ]
 H=dict(hold=1); Z=lambda s:dict(hold=1,slow=s)
 b=lambda n,t=0:("rc_b_"+n,t,{}); p=lambda n,t=0:("rc_p_"+n,t,{}); o_=lambda n,t=0:("rc_o_"+n,t,{}); g=lambda t:("gracie",t,H); s=lambda t,**k:("sit",t,dict(hold=1,**k))

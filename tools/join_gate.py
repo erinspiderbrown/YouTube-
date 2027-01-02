@@ -14,7 +14,9 @@ def main():
     def edge(d, a, b, where):   # d over [a,b] s: speech level, level right at the outer edge, first/last loud frame
         s = d[max(0, int(a * 100)):int(b * 100)]
         if len(s) < 10: return None
-        sp = np.percentile(s, 80); on = np.where(s > sp - 22)[0]
+        sp = np.percentile(s, 80)
+        if sp < -60: return None   # that stem is silent here (no narration after the last clip): no edge to judge
+        on = np.where(s > sp - 22)[0]
         if not len(on): return None
         k = on[0] if where == "start" else on[-1]; rim = s[max(0, k - 3):k + 1].min() if where == "start" else s[k:k + 4].min()
         raw = s[:3].max() if where == "start" else s[-3:].max()
